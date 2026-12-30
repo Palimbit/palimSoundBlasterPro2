@@ -1,0 +1,227 @@
+{
+  "date": "2026-10-17",
+  "tests": [
+    {
+      "result": "pass",
+      "summary": "PASS MCU firmware=2.1 clock=50000000 checks=78",
+      "core_commit": "f64dbe2fd4a93df954d74248bf65b4abe8d97a57",
+      "core_license": "GPL-3.0-or-later",
+      "clock_hz": 50000000,
+      "firmware": {
+        "file_sha256": "2174ce7def44c6db44f81855e4332d05fb635b6ec55c1bad2ac688ce532ef29d",
+        "version_observed": "2.1",
+        "published": false
+      },
+      "source_hashes": {
+        "reference/jtcores/modules/jt8051/hdl/jt8051.v": "9df4fc226a51d356f1319de24b0eda6c5cde99fce7a7ca96169a08db1e80f429",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_alu.v": "05902227f8a70957272872e8fc1ebea94abdb5fbd3f523bcb9d75279f290f24e",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_ctrl.v": "2f79a61355728072e670140a59d28e619276e45a0f4648eb843b8b0e6b52a3af",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_periph.v": "e11b5b5591a43bd0ddeb1000614300c337a2250731df86bed620b5556d6850cf",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_regs.v": "6197e2defe920db1104ca653b10c2bae1610ff853050f8154ac4ba7f13e23d21",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_serial.v": "e15b523910eea759cc15d271989e9af6cfdb2842c6b2110902255309119d1869",
+        "rtl/mcu/sb_mcu.sv": "53d766090f7e04f72749c77c8890753765b808248182d96502837b9a17a869aa",
+        "rtl/mcu/sb_mcu_bridge.sv": "f062057e291497c04ce35518b42bcc374534d17126e4b53162913991a41d33a8",
+        "tests/sb_mcu_tb.sv": "ad512e2d9df1e32d56b4f7b84307322b8d7a222103d3a0d5902eebb5f233cc8c",
+        "tools/test_mcu.py": "dc745d3677851c3e93f2e78e6572a69dbb369d559dfd810c6481b00fe52556be",
+        "tools/firmware_identity.py": "a4578262f605dbbcdd3c0ffdc56835111134a7ca6e72271555c73ea6bb4a5fa6"
+      },
+      "generated_hashes": {
+        "jt8051.vh": "cd4d7bc8b5024eec1fb121168143ea1e93aad72bc41d25215e1da8d997d30e08",
+        "jt8051_param.vh": "f70d3e42c85f54cb4623d0001459df6cea8178203dcf78f400759fa7c0d7ec56",
+        "jt8051.uc": "0dfcd34958469026ea0ab7bf19cb96000be32605b0cdaa187a93dd57422ea4df"
+      },
+      "hardware_test": false,
+      "cycle_fidelity_validated_against_silicon": false
+    },
+    {
+      "result": "pass",
+      "summary": "PASS MCU firmware=2.1 clock=28125000 checks=78",
+      "core_commit": "f64dbe2fd4a93df954d74248bf65b4abe8d97a57",
+      "core_license": "GPL-3.0-or-later",
+      "clock_hz": 28125000,
+      "firmware": {
+        "file_sha256": "2174ce7def44c6db44f81855e4332d05fb635b6ec55c1bad2ac688ce532ef29d",
+        "version_observed": "2.1",
+        "published": false
+      },
+      "source_hashes": {
+        "reference/jtcores/modules/jt8051/hdl/jt8051.v": "9df4fc226a51d356f1319de24b0eda6c5cde99fce7a7ca96169a08db1e80f429",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_alu.v": "05902227f8a70957272872e8fc1ebea94abdb5fbd3f523bcb9d75279f290f24e",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_ctrl.v": "2f79a61355728072e670140a59d28e619276e45a0f4648eb843b8b0e6b52a3af",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_periph.v": "e11b5b5591a43bd0ddeb1000614300c337a2250731df86bed620b5556d6850cf",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_regs.v": "6197e2defe920db1104ca653b10c2bae1610ff853050f8154ac4ba7f13e23d21",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_serial.v": "e15b523910eea759cc15d271989e9af6cfdb2842c6b2110902255309119d1869",
+        "rtl/mcu/sb_mcu.sv": "53d766090f7e04f72749c77c8890753765b808248182d96502837b9a17a869aa",
+        "rtl/mcu/sb_mcu_bridge.sv": "f062057e291497c04ce35518b42bcc374534d17126e4b53162913991a41d33a8",
+        "tests/sb_mcu_tb.sv": "ad512e2d9df1e32d56b4f7b84307322b8d7a222103d3a0d5902eebb5f233cc8c",
+        "tools/test_mcu.py": "dc745d3677851c3e93f2e78e6572a69dbb369d559dfd810c6481b00fe52556be",
+        "tools/firmware_identity.py": "a4578262f605dbbcdd3c0ffdc56835111134a7ca6e72271555c73ea6bb4a5fa6"
+      },
+      "generated_hashes": {
+        "jt8051.vh": "cd4d7bc8b5024eec1fb121168143ea1e93aad72bc41d25215e1da8d997d30e08",
+        "jt8051_param.vh": "f70d3e42c85f54cb4623d0001459df6cea8178203dcf78f400759fa7c0d7ec56",
+        "jt8051.uc": "0dfcd34958469026ea0ab7bf19cb96000be32605b0cdaa187a93dd57422ea4df"
+      },
+      "hardware_test": false,
+      "cycle_fidelity_validated_against_silicon": false
+    },
+    {
+      "result": "pass",
+      "summary": "PASS MCU firmware=2.2 clock=50000000 checks=78",
+      "core_commit": "f64dbe2fd4a93df954d74248bf65b4abe8d97a57",
+      "core_license": "GPL-3.0-or-later",
+      "clock_hz": 50000000,
+      "firmware": {
+        "file_sha256": "993ff1e228433339b7f239cd8d147dfa9a258f73e4167bd6b9d3cf70a4693635",
+        "version_observed": "2.2",
+        "published": false
+      },
+      "source_hashes": {
+        "reference/jtcores/modules/jt8051/hdl/jt8051.v": "9df4fc226a51d356f1319de24b0eda6c5cde99fce7a7ca96169a08db1e80f429",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_alu.v": "05902227f8a70957272872e8fc1ebea94abdb5fbd3f523bcb9d75279f290f24e",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_ctrl.v": "2f79a61355728072e670140a59d28e619276e45a0f4648eb843b8b0e6b52a3af",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_periph.v": "e11b5b5591a43bd0ddeb1000614300c337a2250731df86bed620b5556d6850cf",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_regs.v": "6197e2defe920db1104ca653b10c2bae1610ff853050f8154ac4ba7f13e23d21",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_serial.v": "e15b523910eea759cc15d271989e9af6cfdb2842c6b2110902255309119d1869",
+        "rtl/mcu/sb_mcu.sv": "53d766090f7e04f72749c77c8890753765b808248182d96502837b9a17a869aa",
+        "rtl/mcu/sb_mcu_bridge.sv": "f062057e291497c04ce35518b42bcc374534d17126e4b53162913991a41d33a8",
+        "tests/sb_mcu_tb.sv": "ad512e2d9df1e32d56b4f7b84307322b8d7a222103d3a0d5902eebb5f233cc8c",
+        "tools/test_mcu.py": "dc745d3677851c3e93f2e78e6572a69dbb369d559dfd810c6481b00fe52556be",
+        "tools/firmware_identity.py": "a4578262f605dbbcdd3c0ffdc56835111134a7ca6e72271555c73ea6bb4a5fa6"
+      },
+      "generated_hashes": {
+        "jt8051.vh": "cd4d7bc8b5024eec1fb121168143ea1e93aad72bc41d25215e1da8d997d30e08",
+        "jt8051_param.vh": "f70d3e42c85f54cb4623d0001459df6cea8178203dcf78f400759fa7c0d7ec56",
+        "jt8051.uc": "0dfcd34958469026ea0ab7bf19cb96000be32605b0cdaa187a93dd57422ea4df"
+      },
+      "hardware_test": false,
+      "cycle_fidelity_validated_against_silicon": false
+    },
+    {
+      "result": "pass",
+      "summary": "PASS MCU firmware=2.2 clock=28125000 checks=78",
+      "core_commit": "f64dbe2fd4a93df954d74248bf65b4abe8d97a57",
+      "core_license": "GPL-3.0-or-later",
+      "clock_hz": 28125000,
+      "firmware": {
+        "file_sha256": "993ff1e228433339b7f239cd8d147dfa9a258f73e4167bd6b9d3cf70a4693635",
+        "version_observed": "2.2",
+        "published": false
+      },
+      "source_hashes": {
+        "reference/jtcores/modules/jt8051/hdl/jt8051.v": "9df4fc226a51d356f1319de24b0eda6c5cde99fce7a7ca96169a08db1e80f429",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_alu.v": "05902227f8a70957272872e8fc1ebea94abdb5fbd3f523bcb9d75279f290f24e",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_ctrl.v": "2f79a61355728072e670140a59d28e619276e45a0f4648eb843b8b0e6b52a3af",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_periph.v": "e11b5b5591a43bd0ddeb1000614300c337a2250731df86bed620b5556d6850cf",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_regs.v": "6197e2defe920db1104ca653b10c2bae1610ff853050f8154ac4ba7f13e23d21",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_serial.v": "e15b523910eea759cc15d271989e9af6cfdb2842c6b2110902255309119d1869",
+        "rtl/mcu/sb_mcu.sv": "53d766090f7e04f72749c77c8890753765b808248182d96502837b9a17a869aa",
+        "rtl/mcu/sb_mcu_bridge.sv": "f062057e291497c04ce35518b42bcc374534d17126e4b53162913991a41d33a8",
+        "tests/sb_mcu_tb.sv": "ad512e2d9df1e32d56b4f7b84307322b8d7a222103d3a0d5902eebb5f233cc8c",
+        "tools/test_mcu.py": "dc745d3677851c3e93f2e78e6572a69dbb369d559dfd810c6481b00fe52556be",
+        "tools/firmware_identity.py": "a4578262f605dbbcdd3c0ffdc56835111134a7ca6e72271555c73ea6bb4a5fa6"
+      },
+      "generated_hashes": {
+        "jt8051.vh": "cd4d7bc8b5024eec1fb121168143ea1e93aad72bc41d25215e1da8d997d30e08",
+        "jt8051_param.vh": "f70d3e42c85f54cb4623d0001459df6cea8178203dcf78f400759fa7c0d7ec56",
+        "jt8051.uc": "0dfcd34958469026ea0ab7bf19cb96000be32605b0cdaa187a93dd57422ea4df"
+      },
+      "hardware_test": false,
+      "cycle_fidelity_validated_against_silicon": false
+    },
+    {
+      "result": "negative-rejected",
+      "summary": "REJECTED MCU irq: IRQ read acknowledgement",
+      "core_commit": "f64dbe2fd4a93df954d74248bf65b4abe8d97a57",
+      "core_license": "GPL-3.0-or-later",
+      "clock_hz": 50000000,
+      "firmware": {
+        "file_sha256": "2174ce7def44c6db44f81855e4332d05fb635b6ec55c1bad2ac688ce532ef29d",
+        "version_observed": "2.1",
+        "published": false
+      },
+      "source_hashes": {
+        "reference/jtcores/modules/jt8051/hdl/jt8051.v": "9df4fc226a51d356f1319de24b0eda6c5cde99fce7a7ca96169a08db1e80f429",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_alu.v": "05902227f8a70957272872e8fc1ebea94abdb5fbd3f523bcb9d75279f290f24e",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_ctrl.v": "2f79a61355728072e670140a59d28e619276e45a0f4648eb843b8b0e6b52a3af",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_periph.v": "e11b5b5591a43bd0ddeb1000614300c337a2250731df86bed620b5556d6850cf",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_regs.v": "6197e2defe920db1104ca653b10c2bae1610ff853050f8154ac4ba7f13e23d21",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_serial.v": "e15b523910eea759cc15d271989e9af6cfdb2842c6b2110902255309119d1869",
+        "rtl/mcu/sb_mcu.sv": "53d766090f7e04f72749c77c8890753765b808248182d96502837b9a17a869aa",
+        "build/mcu-final/negative-irq/mutant_sb_mcu_bridge.sv": "2588d2eb3a3ab2b4017c2da9bc4aee87e1e57787e069c4a3cfbaaf3da4b9e2be",
+        "tests/sb_mcu_tb.sv": "ad512e2d9df1e32d56b4f7b84307322b8d7a222103d3a0d5902eebb5f233cc8c",
+        "tools/test_mcu.py": "dc745d3677851c3e93f2e78e6572a69dbb369d559dfd810c6481b00fe52556be",
+        "tools/firmware_identity.py": "a4578262f605dbbcdd3c0ffdc56835111134a7ca6e72271555c73ea6bb4a5fa6"
+      },
+      "generated_hashes": {
+        "jt8051.vh": "cd4d7bc8b5024eec1fb121168143ea1e93aad72bc41d25215e1da8d997d30e08",
+        "jt8051_param.vh": "f70d3e42c85f54cb4623d0001459df6cea8178203dcf78f400759fa7c0d7ec56",
+        "jt8051.uc": "0dfcd34958469026ea0ab7bf19cb96000be32605b0cdaa187a93dd57422ea4df"
+      },
+      "hardware_test": false,
+      "cycle_fidelity_validated_against_silicon": false
+    },
+    {
+      "result": "negative-rejected",
+      "summary": "REJECTED MCU movx-live: response got e8 expected 5a",
+      "core_commit": "f64dbe2fd4a93df954d74248bf65b4abe8d97a57",
+      "core_license": "GPL-3.0-or-later",
+      "clock_hz": 50000000,
+      "firmware": {
+        "file_sha256": "2174ce7def44c6db44f81855e4332d05fb635b6ec55c1bad2ac688ce532ef29d",
+        "version_observed": "2.1",
+        "published": false
+      },
+      "source_hashes": {
+        "reference/jtcores/modules/jt8051/hdl/jt8051.v": "9df4fc226a51d356f1319de24b0eda6c5cde99fce7a7ca96169a08db1e80f429",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_alu.v": "05902227f8a70957272872e8fc1ebea94abdb5fbd3f523bcb9d75279f290f24e",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_ctrl.v": "2f79a61355728072e670140a59d28e619276e45a0f4648eb843b8b0e6b52a3af",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_periph.v": "e11b5b5591a43bd0ddeb1000614300c337a2250731df86bed620b5556d6850cf",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_regs.v": "6197e2defe920db1104ca653b10c2bae1610ff853050f8154ac4ba7f13e23d21",
+        "reference/jtcores/modules/jt8051/hdl/jt8051_serial.v": "e15b523910eea759cc15d271989e9af6cfdb2842c6b2110902255309119d1869",
+        "build/mcu-final/negative-movx/mutant_sb_mcu.sv": "ffd37e89346e4a5154b16c552faa60c83283a2a26f2e1ef398bba0b2c0dc8cbf",
+        "rtl/mcu/sb_mcu_bridge.sv": "f062057e291497c04ce35518b42bcc374534d17126e4b53162913991a41d33a8",
+        "tests/sb_mcu_tb.sv": "ad512e2d9df1e32d56b4f7b84307322b8d7a222103d3a0d5902eebb5f233cc8c",
+        "tools/test_mcu.py": "dc745d3677851c3e93f2e78e6572a69dbb369d559dfd810c6481b00fe52556be",
+        "tools/firmware_identity.py": "a4578262f605dbbcdd3c0ffdc56835111134a7ca6e72271555c73ea6bb4a5fa6"
+      },
+      "generated_hashes": {
+        "jt8051.vh": "cd4d7bc8b5024eec1fb121168143ea1e93aad72bc41d25215e1da8d997d30e08",
+        "jt8051_param.vh": "f70d3e42c85f54cb4623d0001459df6cea8178203dcf78f400759fa7c0d7ec56",
+        "jt8051.uc": "0dfcd34958469026ea0ab7bf19cb96000be32605b0cdaa187a93dd57422ea4df"
+      },
+      "hardware_test": false,
+      "cycle_fidelity_validated_against_silicon": false
+    }
+  ],
+  "synthesis": {
+    "cv": {
+      "logic": 2006,
+      "unit": "estimated ALMs",
+      "registers": 401,
+      "memory_bits": 1024,
+      "arithmetic_blocks": 1,
+      "arithmetic_unit": "DSP blocks",
+      "program_rom_included": false,
+      "fitted": false,
+      "timing_closed": false
+    },
+    "civ": {
+      "logic": 4149,
+      "unit": "synthesis LEs",
+      "registers": 401,
+      "memory_bits": 1024,
+      "arithmetic_blocks": 1,
+      "arithmetic_unit": "9-bit multiplier elements",
+      "program_rom_included": false,
+      "fitted": false,
+      "timing_closed": false
+    }
+  },
+  "limitations": [
+    "program ROM external and excluded from area",
+    "no physical board test",
+    "no comparison against silicon timing",
+    "no ADPCM/MIDI/ADC capture validation"
+  ]
+}

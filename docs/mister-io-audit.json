@@ -1,0 +1,543 @@
+{
+  "schema": "snark-mister-io-audit-v1",
+  "date": "2026-10-24",
+  "result": "inventory_verified_external_timing_pending",
+  "basis": "observed_local_reports_and_hash_identified_sources",
+  "timing_evidence_sha256": "b2d9134c92b04d675dbadd179b311e2afe5dd03809bdca564a3fe2124f6683f5",
+  "stage_receipt_sha256": "265968a819b3ed6efb3ad416845b1331325a30ec20c50a6a9c3184956f23f8d0",
+  "audit_tool_sha256": "22f163ea277b27577695744c893080830ec8912e6347e138d2ef617c905867f3",
+  "report_sha256": "c51d7aab8a6d24efaf3d87f9d79fa63f2a5f3926cf4001303a396edb61523bf7",
+  "baseline_report_sha256": "9a2b925fb1ead86c2cd4c6cc47b5c716cf2f587c96daad9751316117f09fb345",
+  "qsf_sha256": "4d718f6f2f0ce54bb409225edd31a32913d1c41bf13eb4dec9cff2874a0e4e51",
+  "rbf_sha256": "311f4e3cf1500092d2ca76e073d48a4fdea981eac34a484f18ee95150cc4ddb8",
+  "baseline_source_files_verified": 407,
+  "compiled_source_files_verified": 399,
+  "identical_to_baseline": true,
+  "pin_assignments_identical_to_baseline": true,
+  "counts": {
+    "input": 4,
+    "output": 50
+  },
+  "groups": {
+    "hdmi_video": {
+      "input": [],
+      "output": [
+        "HDMI_TX_CLK",
+        "HDMI_TX_DE",
+        "HDMI_TX_HS",
+        "HDMI_TX_VS",
+        "HDMI_TX_D[0]",
+        "HDMI_TX_D[1]",
+        "HDMI_TX_D[2]",
+        "HDMI_TX_D[3]",
+        "HDMI_TX_D[4]",
+        "HDMI_TX_D[5]",
+        "HDMI_TX_D[6]",
+        "HDMI_TX_D[7]",
+        "HDMI_TX_D[8]",
+        "HDMI_TX_D[9]",
+        "HDMI_TX_D[10]",
+        "HDMI_TX_D[11]",
+        "HDMI_TX_D[12]",
+        "HDMI_TX_D[13]",
+        "HDMI_TX_D[14]",
+        "HDMI_TX_D[15]",
+        "HDMI_TX_D[16]",
+        "HDMI_TX_D[17]",
+        "HDMI_TX_D[18]",
+        "HDMI_TX_D[19]",
+        "HDMI_TX_D[20]",
+        "HDMI_TX_D[21]",
+        "HDMI_TX_D[22]",
+        "HDMI_TX_D[23]"
+      ],
+      "status": "external_clock_and_output_delays_pending"
+    },
+    "hdmi_audio": {
+      "input": [],
+      "output": [
+        "HDMI_MCLK",
+        "HDMI_SCLK",
+        "HDMI_LRCLK",
+        "HDMI_I2S"
+      ],
+      "status": "external_audio_clock_and_output_delays_pending"
+    },
+    "hps_hdmi_control": {
+      "input": [
+        "HDMI_I2C_SDA",
+        "HDMI_TX_INT"
+      ],
+      "output": [
+        "HDMI_I2C_SCL",
+        "HDMI_I2C_SDA"
+      ],
+      "status": "hps_interface_boundary_review_pending"
+    },
+    "io_expander": {
+      "input": [
+        "IO_SDA"
+      ],
+      "output": [
+        "IO_SCL",
+        "IO_SDA"
+      ],
+      "status": "i2c_external_delay_and_sampling_review_pending"
+    },
+    "board_leds": {
+      "input": [],
+      "output": [
+        "LED[0]",
+        "LED[2]",
+        "LED[6]"
+      ],
+      "status": "human_visible_indicators_exception_candidate"
+    },
+    "card_detect_spdif": {
+      "input": [
+        "SDCD_SPDIF"
+      ],
+      "output": [
+        "SDCD_SPDIF"
+      ],
+      "status": "mode_dependent_input_or_audio_output_pending"
+    },
+    "secondary_sd_video": {
+      "input": [],
+      "output": [
+        "SDIO_CLK",
+        "SDIO_CMD",
+        "SDIO_DAT[0]",
+        "SDIO_DAT[1]",
+        "SDIO_DAT[2]",
+        "SDIO_DAT[3]"
+      ],
+      "status": "secondary_spi_disabled_video_mux_still_present"
+    },
+    "secondary_sd_select": {
+      "input": [],
+      "output": [
+        "SD_SPI_CS"
+      ],
+      "status": "secondary_spi_disabled_shared_control_mux_review_pending"
+    },
+    "user_audio": {
+      "input": [],
+      "output": [
+        "USER_IO[2]",
+        "USER_IO[4]",
+        "USER_IO[5]"
+      ],
+      "status": "user_bus_released_optional_i2s_output_pending"
+    }
+  },
+  "ports": [
+    {
+      "port": "HDMI_I2C_SDA",
+      "direction": "input",
+      "pin": "PIN_AA4",
+      "group": "hps_hdmi_control",
+      "timequest_comment": "No input delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_INT",
+      "direction": "input",
+      "pin": "PIN_AF11",
+      "group": "hps_hdmi_control",
+      "timequest_comment": "No input delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "IO_SDA",
+      "direction": "input",
+      "pin": "PIN_AG9",
+      "group": "io_expander",
+      "timequest_comment": "No input delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "SDCD_SPDIF",
+      "direction": "input",
+      "pin": "PIN_AH7",
+      "group": "card_detect_spdif",
+      "timequest_comment": "No input delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_I2C_SCL",
+      "direction": "output",
+      "pin": "PIN_U10",
+      "group": "hps_hdmi_control",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_I2C_SDA",
+      "direction": "output",
+      "pin": "PIN_AA4",
+      "group": "hps_hdmi_control",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_I2S",
+      "direction": "output",
+      "pin": "PIN_T13",
+      "group": "hdmi_audio",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_LRCLK",
+      "direction": "output",
+      "pin": "PIN_T11",
+      "group": "hdmi_audio",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_MCLK",
+      "direction": "output",
+      "pin": "PIN_U11",
+      "group": "hdmi_audio",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_SCLK",
+      "direction": "output",
+      "pin": "PIN_T12",
+      "group": "hdmi_audio",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_CLK",
+      "direction": "output",
+      "pin": "PIN_AG5",
+      "group": "hdmi_video",
+      "timequest_comment": "Partially constrained"
+    },
+    {
+      "port": "HDMI_TX_DE",
+      "direction": "output",
+      "pin": "PIN_AD19",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_D[0]",
+      "direction": "output",
+      "pin": "PIN_AD12",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_D[10]",
+      "direction": "output",
+      "pin": "PIN_AE9",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_D[11]",
+      "direction": "output",
+      "pin": "PIN_AB4",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_D[12]",
+      "direction": "output",
+      "pin": "PIN_AE7",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_D[13]",
+      "direction": "output",
+      "pin": "PIN_AF6",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_D[14]",
+      "direction": "output",
+      "pin": "PIN_AF8",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_D[15]",
+      "direction": "output",
+      "pin": "PIN_AF5",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_D[16]",
+      "direction": "output",
+      "pin": "PIN_AE4",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_D[17]",
+      "direction": "output",
+      "pin": "PIN_AH2",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_D[18]",
+      "direction": "output",
+      "pin": "PIN_AH4",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_D[19]",
+      "direction": "output",
+      "pin": "PIN_AH5",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_D[1]",
+      "direction": "output",
+      "pin": "PIN_AE12",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_D[20]",
+      "direction": "output",
+      "pin": "PIN_AH6",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_D[21]",
+      "direction": "output",
+      "pin": "PIN_AG6",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_D[22]",
+      "direction": "output",
+      "pin": "PIN_AF9",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_D[23]",
+      "direction": "output",
+      "pin": "PIN_AE8",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_D[2]",
+      "direction": "output",
+      "pin": "PIN_W8",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_D[3]",
+      "direction": "output",
+      "pin": "PIN_Y8",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_D[4]",
+      "direction": "output",
+      "pin": "PIN_AD11",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_D[5]",
+      "direction": "output",
+      "pin": "PIN_AD10",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_D[6]",
+      "direction": "output",
+      "pin": "PIN_AE11",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_D[7]",
+      "direction": "output",
+      "pin": "PIN_Y5",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_D[8]",
+      "direction": "output",
+      "pin": "PIN_AF10",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_D[9]",
+      "direction": "output",
+      "pin": "PIN_Y4",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_HS",
+      "direction": "output",
+      "pin": "PIN_T8",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "HDMI_TX_VS",
+      "direction": "output",
+      "pin": "PIN_V13",
+      "group": "hdmi_video",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "IO_SCL",
+      "direction": "output",
+      "pin": "PIN_U14",
+      "group": "io_expander",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "IO_SDA",
+      "direction": "output",
+      "pin": "PIN_AG9",
+      "group": "io_expander",
+      "timequest_comment": "No output delay, min/max delays, false-path exceptions, or max skew assignments found"
+    },
+    {
+      "port": "LED[0]",
+      "direction": "output",
+      "pin": "PIN_W15",
+      "group": "board_leds",
+      "timequest_comment": "Partially constrained"
+    },
+    {
+      "port": "LED[2]",
+      "direction": "output",
+      "pin": "PIN_V16",
+      "group": "board_leds",
+      "timequest_comment": "Partially constrained"
+    },
+    {
+      "port": "LED[6]",
+      "direction": "output",
+      "pin": "PIN_Y16",
+      "group": "board_leds",
+      "timequest_comment": "Partially constrained"
+    },
+    {
+      "port": "SDCD_SPDIF",
+      "direction": "output",
+      "pin": "PIN_AH7",
+      "group": "card_detect_spdif",
+      "timequest_comment": "Partially constrained"
+    },
+    {
+      "port": "SDIO_CLK",
+      "direction": "output",
+      "pin": "PIN_AH26",
+      "group": "secondary_sd_video",
+      "timequest_comment": "Partially constrained"
+    },
+    {
+      "port": "SDIO_CMD",
+      "direction": "output",
+      "pin": "PIN_AF27",
+      "group": "secondary_sd_video",
+      "timequest_comment": "Partially constrained"
+    },
+    {
+      "port": "SDIO_DAT[0]",
+      "direction": "output",
+      "pin": "PIN_AF25",
+      "group": "secondary_sd_video",
+      "timequest_comment": "Partially constrained"
+    },
+    {
+      "port": "SDIO_DAT[1]",
+      "direction": "output",
+      "pin": "PIN_AF23",
+      "group": "secondary_sd_video",
+      "timequest_comment": "Partially constrained"
+    },
+    {
+      "port": "SDIO_DAT[2]",
+      "direction": "output",
+      "pin": "PIN_AD26",
+      "group": "secondary_sd_video",
+      "timequest_comment": "Partially constrained"
+    },
+    {
+      "port": "SDIO_DAT[3]",
+      "direction": "output",
+      "pin": "PIN_AF28",
+      "group": "secondary_sd_video",
+      "timequest_comment": "Partially constrained"
+    },
+    {
+      "port": "SD_SPI_CS",
+      "direction": "output",
+      "pin": "PIN_AE15",
+      "group": "secondary_sd_select",
+      "timequest_comment": "Partially constrained"
+    },
+    {
+      "port": "USER_IO[2]",
+      "direction": "output",
+      "pin": "PIN_AH12",
+      "group": "user_audio",
+      "timequest_comment": "Partially constrained"
+    },
+    {
+      "port": "USER_IO[4]",
+      "direction": "output",
+      "pin": "PIN_AG16",
+      "group": "user_audio",
+      "timequest_comment": "Partially constrained"
+    },
+    {
+      "port": "USER_IO[5]",
+      "direction": "output",
+      "pin": "PIN_AF15",
+      "group": "user_audio",
+      "timequest_comment": "Partially constrained"
+    }
+  ],
+  "group_endpoint_counts": {
+    "board_leds": 3,
+    "card_detect_spdif": 2,
+    "hdmi_audio": 4,
+    "hdmi_video": 28,
+    "hps_hdmi_control": 4,
+    "io_expander": 3,
+    "secondary_sd_select": 1,
+    "secondary_sd_video": 6,
+    "user_audio": 3
+  },
+  "negative_controls": [
+    {
+      "case": "unknown_port",
+      "result": "rejected"
+    },
+    {
+      "case": "missing_pin",
+      "result": "rejected"
+    },
+    {
+      "case": "missing_timing_panels",
+      "result": "rejected"
+    }
+  ],
+  "constraints_modified": false,
+  "new_fitting_run": false,
+  "board_test": false,
+  "scope": "classification is not a waiver, complete CDC audit, external timing closure or board qualification"
+}

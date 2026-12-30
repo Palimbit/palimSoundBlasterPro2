@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "firmware_included": false,
+  "external_sources_included": false,
+  "hash_convention": "SHA-256 of complete files; LF/CRLF are separate text representations; image hash is decoded 4096-byte address space padded with FF",
+  "firmware": {
+    "anchor": {
+      "repository": "https://github.com/schlae/snark-barker",
+      "commit": "56ed836bd18a120ae084216a1a2f9f8f1fc77076",
+      "version": "2.01",
+      "hex": {
+        "path": "firmware/sb.hex",
+        "bytes_lf": 11286,
+        "sha256_lf": "73092d156c4b96cb01decbcbbe5a036725e90558590fd44ba821aac9f58320ce",
+        "bytes_crlf": 11544,
+        "sha256_crlf": "2174ce7def44c6db44f81855e4332d05fb635b6ec55c1bad2ac688ce532ef29d"
+      },
+      "populated_bytes": 4095,
+      "sha256_image_4k_ff": "b1aa3b2bcd0747dd61a68bbd626559d780ae7440dc758789351acbeccb051ad4"
+    },
+    "creative": {
+      "repository": "https://github.com/schlae/sb-firmware",
+      "commit": "a45580807f0aaec4469977e6b8a9d32f060319c9",
+      "version": "2.02",
+      "source": {
+        "path": "sbv202.asm",
+        "bytes_lf": 59477,
+        "sha256_lf": "e4c4a659976f87dd708dfac60f08384a62388009507851e2e8e589042d320d34",
+        "bytes_crlf": 61912,
+        "sha256_crlf": "5ab5fb8f571765c5483c3756ad20240acf16847d48b0281183470da94496e20c"
+      },
+      "hex": {
+        "path": "sbv202.hex",
+        "origin": "assembled locally from the pinned source using AS31",
+        "bytes_crlf": 11546,
+        "sha256_crlf": "993ff1e228433339b7f239cd8d147dfa9a258f73e4167bd6b9d3cf70a4693635",
+        "bytes_lf": 11288,
+        "sha256_lf": "06d055cbc5d8316c1eef09bef9d7f3cb0f0c1c1ec1ae9b1a13f00749adb402fc"
+      },
+      "populated_bytes": 4096,
+      "sha256_image_4k_ff": "ca043adee25ca2414d810fe5678d1c08522ab2035b466dc5ecad072a6d133cf2"
+    }
+  },
+  "assembler": {
+    "repository": "https://github.com/igormichalak/as31",
+    "commit": "9ec8aae078b27f3f0efb10aca2f28eb210a29d4f",
+    "version_reported": "AS31 2.0b3 (beta), March 20, 2001",
+    "sources": [
+      {
+        "path": "as31.c",
+        "bytes_lf": 1881,
+        "sha256_lf": "9ae3929ca02d4a6f53bee79e7f4fa22faf97b353855ffb3b1b265d90dc0a4a9e",
+        "bytes_crlf": 1964,
+        "sha256_crlf": "84556b43c609525a79d09f4c82e5da826530b2f7856bb0937ca28516da9a7d76"
+      },
+      {
+        "path": "as31.h",
+        "bytes_lf": 4833,
+        "sha256_lf": "7c4943ec60413900e834537d885fe214fea5aa39015a7d1efcb805933c1fe9e3",
+        "bytes_crlf": 5025,
+        "sha256_crlf": "b8d61b821e610842d8ec13142d0caa338600b083902cac58db2b6b8de6076ec6"
+      },
+      {
+        "path": "emitter.c",
+        "bytes_lf": 13762,
+        "sha256_lf": "852ca063ed520c8fc0539f5b757f598c86b5bb1da711922273e7cbf558344bec",
+        "bytes_crlf": 14388,
+        "sha256_crlf": "66c048ea8dc02aad5b02175b8f6a20935dd4cf6385f715cbdf9b9ea7182aaccb"
+      },
+      {
+        "path": "lexer.c",
+        "bytes_lf": 8581,
+        "sha256_lf": "2aa483f4249457e74f1a800d4566c62faf4cf8987a43115dc6d6f3dce832b2b5",
+        "bytes_crlf": 8972,
+        "sha256_crlf": "cc421de30d320747060c83006d96e864fa710209e559c0845c4853bcf246cdb7"
+      },
+      {
+        "path": "parser.y",
+        "bytes_lf": 22168,
+        "sha256_lf": "a5d5e6af574cc06b2ade8805a76edd79eb6e3125666b5bbb70347dca50496e76",
+        "bytes_crlf": 23295,
+        "sha256_crlf": "00d1638e45217346d7559cb8391010cd3fb0717768070ae85c334f2ff7708e88"
+      },
+      {
+        "path": "run.c",
+        "bytes_lf": 3558,
+        "sha256_lf": "79a31614332c7a39aff757c87250f474fc9eb8ed638f6cbee4d11c5820b67ccb",
+        "bytes_crlf": 3744,
+        "sha256_crlf": "cc8c1cfe1f0650c2166c3639fabfbc4df48b43ccfd987f7d28e4505c98f57b98"
+      },
+      {
+        "path": "symbol.c",
+        "bytes_lf": 11895,
+        "sha256_lf": "f3fa965e2e4266988db23a6f00a7988ea24b9cbf99df9664f26c5f234cbf3611",
+        "bytes_crlf": 12328,
+        "sha256_crlf": "4a346d42da6d12646c4f735fe18ac47d016ab37d7586097f06bf4909d8d80bc9"
+      }
+    ]
+  },
+  "reproduction_check": {
+    "date": "2026-10-20",
+    "platform": "Windows / MSYS2 UCRT64",
+    "gcc": "16.1.0",
+    "bison": "3.8.2",
+    "creative_hex_reassembled": true,
+    "output_matches_historical_hex_byte_for_byte": true,
+    "firmware_executed": false,
+    "board_programmed": false
+  }
+}

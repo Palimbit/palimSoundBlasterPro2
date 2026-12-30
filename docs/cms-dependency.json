@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/MiSTer-devel/SAM-Coupe_MiSTer",
+  "commit": "9888045b41b0a9a51cf6a1c56dc7fde6d3e9d264",
+  "files": {
+    "saa1099.sv": "84a9025e1f9409c7ab9794d577b30244b69700e6861ec1ace49dbef846e1a95d",
+    "LICENSE": "c03cea027b4b40e4402fabd08557736727ec3d5bc54ad64ab6472de432198cad"
+  },
+  "license": "GPL-2.0-or-later, explicit in saa1099.sv header; compatible composition uses GPL-3.0-or-later",
+  "unmodified": true,
+  "firmware": false,
+  "local_dependency_only": true
+}

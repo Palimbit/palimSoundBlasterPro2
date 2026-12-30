@@ -1,0 +1,246 @@
+{
+  "result": {
+    "result": "pass",
+    "source_hashes": {
+      "tools/characterize_power_stage.py": "12486384045bf0f03d390fd90b1d6d55567fc6d3fd2e8188cfb2784ac6785656",
+      "tools/volume_reference.py": "8ad553dfd35304cfd5298b7de1ffdeb30dc2c2367896097b733ddeed50b02df8",
+      "tools/switched_reference.py": "06fa1253e289e4de551068461765639b2d82f818283bca0c5d82e6e4ef7daff9",
+      "tools/dac_volume_model.py": "29f731e7b137b64ebd9c4e0bf68e8b275ff3e480274c190f1b3759f9e97f9e6c",
+      "tools/dac_switched_model.py": "6cb9558f93acc193c839ef77384c08bf66cf5916c6e70fee341a892e3f1d534b",
+      "tools/dac_linear_model.py": "e2165688438f4cc36ebcacfd8893beecbd2b614ff37ade246e375fe0f3440aed",
+      "tools/dac_topology.py": "01f425b96f39ea0b950605b2fa086cd0a149506bc4b191fc65242679f754ce56",
+      "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+      "config/fidelity-scope.json": "b3171ea443c48792ca10eaf7efaced00909ff9d9410b650e151d5db9f99b9625",
+      "docs/dac-volume-sources.json": "c281428b75afba1b0ffd709c29c846918140467a832208ace637d03606e7ed8b"
+    },
+    "reference": {
+      "prior_volume": {
+        "result": "pass",
+        "prior": {
+          "result": "pass",
+          "prior_topology": {
+            "result": "pass",
+            "connected_groups_checked": 11,
+            "reference_rails_checked": 2,
+            "distinct_nets_checked": 11,
+            "components": {
+              "R38": "2.70K 1%",
+              "R18": "1.5K 1%",
+              "R10": "39K",
+              "R11": "68K",
+              "R12": "470K",
+              "C51": "2200p",
+              "C35": "330p",
+              "R22": "27K",
+              "R25": "27K",
+              "R23": "10K",
+              "R24": "10K",
+              "C49": "1000p",
+              "C54": "1000p",
+              "U5": "LM324",
+              "U11": "NJM3403A"
+            },
+            "reference_commit": "56ed836bd18a120ae084216a1a2f9f8f1fc77076",
+            "reference_intact": true,
+            "source_hashes": {
+              "SnarkBarker.sch": "87b345abdb15a5c743ec1454f8f7e80957cc0e9c7f4a18706737c7076396c4e9",
+              "SnarkBarker-cache.lib": "ed959c42a0aa0549bf8655ec40570324158b82eb1dc6e37485a62022eccd5903",
+              "SnarkBarker.csv": "d45bbbcce606efabc89350973b5333bf5a14d39514e4a632d55fd8dfd8ac0bd8"
+            },
+            "recipe_sha256": "01f425b96f39ea0b950605b2fa086cd0a149506bc4b191fc65242679f754ce56",
+            "scope": "selected DAC/filter/DSP mixer branch; not a complete electrical design audit"
+          },
+          "pcb_groups": 7,
+          "pcb_sha256": "cb458c35d7d5ba8fa10f7f85f98d08c5a088fe7dea6a3d13039b16a156e5d15b",
+          "spectral_max_error": 3.497202527569243e-15,
+          "nodal_max_error": 3.3306690738754696e-16,
+          "load_ohms": 10000,
+          "load_status": "explicit assumed termination; S2 total resistance not established here",
+          "components": {
+            "C42": "10uF 16V",
+            "R4": "10K",
+            "C36": "1000p",
+            "R27": "27K",
+            "C52": "330p",
+            "T1": "2N3904"
+          },
+          "numpy_version": "2.5.4",
+          "source_sha256": "06fa1253e289e4de551068461765639b2d82f818283bca0c5d82e6e4ef7daff9"
+        },
+        "pcb_groups": 5,
+        "components": {
+          "C1": "10uF 16V",
+          "C14": "10uF 16V",
+          "S2": "ALPS_RK08H_DUAL",
+          "U4": "TEA2025B"
+        },
+        "part": "RK08H12100F3",
+        "pot_ohms": 10000,
+        "pot_status": "nominal catalogue interpretation; no measured part or angular calibration",
+        "input_ohms": 30000,
+        "input_status": "typical small-signal impedance at 9V/25C; not a guaranteed linear resistor",
+        "fractions": [
+          0.0,
+          0.25,
+          0.5,
+          1.0
+        ],
+        "spectral_max_error": 6.369904603786836e-15,
+        "nodal_max_error": 1.1631705747361534e-16,
+        "poles": {
+          "0-0": [
+            -200005.00012499996,
+            -100000.0000000001,
+            -12393.478444792603,
+            -12393.478444792603,
+            -4.9998749999999745,
+            -3.333333333333333
+          ],
+          "0-1": [
+            -200005.00012500002,
+            -99999.99999999999,
+            -51010.7331133614,
+            -4.999875000000079,
+            -3.333333333333333
+          ],
+          "1-0": [
+            -201965.76635157128,
+            -100000.00000000003,
+            -12393.478444792585,
+            -12393.478444792585,
+            -5.1232154872653695,
+            -3.032001568747461
+          ],
+          "1-1": [
+            -201965.76635157145,
+            -99999.99999999999,
+            -51010.7331133614,
+            -5.123215487265351,
+            -3.032001568747477
+          ],
+          "2-0": [
+            -207697.23658378393,
+            -99999.99999999997,
+            -12393.478444792567,
+            -12393.478444792567,
+            -5.409359014435658,
+            -2.7386725863244203
+          ],
+          "2-1": [
+            -207697.23658378402,
+            -99999.99999999999,
+            -51010.7331133614,
+            -5.409359014435705,
+            -2.738672586324406
+          ],
+          "3-0": [
+            -233338.09533138975,
+            -100000.00000000007,
+            -12393.478444792607,
+            -12393.478444792607,
+            -6.305945927497696,
+            -2.265389349196556
+          ],
+          "3-1": [
+            -233338.09533138998,
+            -99999.99999999999,
+            -51010.7331133614,
+            -6.305945927497665,
+            -2.2653893491966057
+          ]
+        },
+        "numpy_version": "2.5.4",
+        "source_sha256": "8ad553dfd35304cfd5298b7de1ffdeb30dc2c2367896097b733ddeed50b02df8"
+      },
+      "pcb_groups": 14,
+      "components": {
+        "R1": "270",
+        "R2": "270",
+        "C2": "47uF 16V",
+        "C13": "47uF 16V",
+        "C3": "100uF 16V",
+        "C12": "100uF 16V",
+        "C4": "470uF 16V",
+        "C11": "470uF 16V",
+        "C5": "0.1u",
+        "C6": "0.1u",
+        "C9": "0.1u",
+        "C10": "0.1u",
+        "L1": "BEAD",
+        "L2": "BEAD",
+        "U4": "TEA2025B",
+        "S1": "OUT",
+        "P2": "L7809"
+      },
+      "reference_sha256": "cb458c35d7d5ba8fa10f7f85f98d08c5a088fe7dea6a3d13039b16a156e5d15b",
+      "connector": "S1 OUT is after U4 and output capacitors/ferrite beads; pre-U4 is an internal tap",
+      "external_load_status": "assumed comparison cases only",
+      "input_branch": "right channel U4.10 -> U4.15 -> C4 -> L2 -> S1.2"
+    },
+    "formula": {
+      "independent_max_error": 3.552713678800501e-15,
+      "negative_controls": [
+        {
+          "name": "ignore-board-R270",
+          "result": "rejected",
+          "assertion": "independent pole/magnitude form"
+        },
+        {
+          "name": "wrong-output-cap-x10",
+          "result": "rejected",
+          "assertion": "independent pole/magnitude form"
+        },
+        {
+          "name": "substitute-line-load-for-speaker",
+          "result": "rejected",
+          "assertion": "independent pole/magnitude form"
+        }
+      ],
+      "approximate_midband_gain": 31.25,
+      "approximate_midband_db": 29.897000433601878,
+      "feedback_pole_hz": 10.582110577918574,
+      "recommendation_boundary_db": 36,
+      "below_recommended_gain": true,
+      "output_pole_hz": {
+        "4": 84.65688462334859,
+        "8": 42.328442311674294,
+        "10000": 0.033862753849339434
+      }
+    },
+    "response_sha256": "7f23f2bd2fc093dd107662f4101a667b93751812bae290750d782ee5bccffcf0",
+    "scope": "nominal approximate transfer only, not a validated TEA2025B or S1 behavioral model",
+    "source_pdf_sha256": "b12c990f54a3008a472a3fb6d2c963f13942df68b5ca63d2bb1a9191c3acbfcc",
+    "source_url": "https://www.st.com/resource/en/datasheet/tea2025.pdf",
+    "source_sections": [
+      "figure 1",
+      "2.3.1",
+      "2.4"
+    ],
+    "rtl_changed": false,
+    "firmware_used": false,
+    "board_test": false,
+    "not_modelled": [
+      "closed-loop stability",
+      "unity gain term",
+      "bootstrap dynamics",
+      "clipping",
+      "output impedance",
+      "ferrite impedance",
+      "parallel stability capacitors with nonzero driver impedance",
+      "noise",
+      "speaker impedance versus frequency",
+      "thermal behavior",
+      "supply ramp"
+    ]
+  },
+  "chart_sha256": "070339d63f195c402d8fd3847e06e9e0a5b02c7ea72004acf384100618ab9d61",
+  "packager_sha256": "dfab74b4c88625105507d4ce1d8689fe5ce917ae497c87e8f59197ece71ee64b",
+  "scope_sha256": "6065c535785810c11231b9bdcbe517c6ddf6739fc437c91fab954cc6490afe97",
+  "rtl_changed": false,
+  "new_synthesis_run": false,
+  "evidence_hashes": {
+    "inputs.json": "4fdae2e90468ba1a625e49d83991090a333fc41c9013f18e3235d72c300c264c",
+    "response.csv": "7f23f2bd2fc093dd107662f4101a667b93751812bae290750d782ee5bccffcf0",
+    "result.json": "17d4a35a2a3229eeba3b1f20bedd92f9b934418a6d160828df2968f4347b4272"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schema": "snark-private-ftp-receipt-v1",
+  "started_utc": "2026-10-25T09:33:41.969820+00:00",
+  "transfer_only": true,
+  "remote_core_started": false,
+  "board_test": false,
+  "private": true,
+  "files": [
+    {
+      "remote": "/media/fat/_Computer/OlivettiPCS86_Snark_20261025.rbf",
+      "bytes": 4314388,
+      "sha256": "311f4e3cf1500092d2ca76e073d48a4fdea981eac34a484f18ee95150cc4ddb8",
+      "readback_verified": true,
+      "action": "uploaded_new"
+    },
+    {
+      "remote": "/media/fat/games/PCS86RW/Snark_20261025/anchor201.bin",
+      "bytes": 4096,
+      "sha256": "b1aa3b2bcd0747dd61a68bbd626559d780ae7440dc758789351acbeccb051ad4",
+      "readback_verified": true,
+      "action": "uploaded_new"
+    },
+    {
+      "remote": "/media/fat/games/PCS86RW/Snark_20261025/creative202.bin",
+      "bytes": 4096,
+      "sha256": "ca043adee25ca2414d810fe5678d1c08522ab2035b466dc5ecad072a6d133cf2",
+      "readback_verified": true,
+      "action": "uploaded_new"
+    },
+    {
+      "remote": "/media/fat/games/PCS86RW/Snark_20261025/LEEME.txt",
+      "bytes": 1353,
+      "sha256": "688c580ef7b3691de477b58b7681f66aca13d0fa43ecb43abdd7f9f223ca011e",
+      "readback_verified": true,
+      "action": "uploaded_new"
+    },
+    {
+      "remote": "/media/fat/games/PCS86RW/Snark_20261025/SBPROBE.COM",
+      "bytes": 786,
+      "sha256": "dfc02298316bfda3e3d1e77e251a0a70bfeef5ace456985f91c87dd50f827880",
+      "readback_verified": true,
+      "action": "uploaded_new"
+    },
+    {
+      "remote": "/media/fat/games/PCS86RW/Snark_20261025/SBPROBE_20261025.img",
+      "bytes": 737280,
+      "sha256": "0cb8f381603e65cffc783bd12464acf98d628f3386e93cc2dcf695456258ce20",
+      "readback_verified": true,
+      "action": "uploaded_new"
+    }
+  ],
+  "stable_core_before_sha256": "f3efb0777c9b74b2ac7d502eba0bac1f2168f2826583fbe7c8f1937490df25f4",
+  "stable_core_after_sha256": "f3efb0777c9b74b2ac7d502eba0bac1f2168f2826583fbe7c8f1937490df25f4",
+  "result": "all_files_readback_verified",
+  "finished_utc": "2026-10-25T09:33:47.529780+00:00",
+  "private_receipt_sha256": "08a7fc92698d7a38902526eaf344b6df952d2c2a6d0972d0cf91f1251ee63cf6",
+  "basis": "observed FTP readback; no FPGA start or physical card test",
+  "qualified_rbf_evidence": "docs/mister-timing-validation.json"
+}

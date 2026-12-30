@@ -1,0 +1,31 @@
+{
+  "scope": "Research checkpoint only. No new validated circuit result, no RTL change, no FPGA synthesis. Research is not a prerequisite for digital capture/peripheral compatibility.",
+  "files": [
+    {
+      "local_path": "work/agc-research/central-2N3904.LIB",
+      "url": "https://my.centralsemi.com/docs/CSM/2N3904.LIB",
+      "sha256": "97764c845cad8e3c2becc9fdb7fb05dd69ac26e55259ba381660d05116788e6c",
+      "status": "Downloaded intact, not yet qualified; explicit no redistribution/no modification; BR is specified; local simulation only",
+      "redistribute": false
+    },
+    {
+      "local_path": "work/agc-research/sglm009.zip",
+      "url": "https://www.ti.com/lit/zip/sglm009",
+      "sha256": "dfdae2b8f22ad13d2ca34bd4647e9c83a8f7b4da825a9c47d9053ae4a986f901",
+      "status": "Downloaded; legacy LM324 macro; unit and circuit probes failed operating-point/finite-data checks under ngspice; not a qualified reference",
+      "redistribute": false
+    },
+    {
+      "local_path": "work/agc-research/ti-lmx24_lm2902.lib",
+      "url": "https://www.ti.com/lit/zip/sglm009",
+      "sha256": "816b9a73a5cdd5986c783000acfc276dcbf8f2e6427e3a26fcc148f026c337ec",
+      "status": "Unmodified local archive member lmx24_lm2902.lib; do not distribute",
+      "redistribute": false
+    }
+  ],
+  "failed_probe_folders": [
+    "build/lm324-vendor-probe",
+    "build/lm324-unit-probe"
+  ],
+  "rejected_as_validation": "ngspice returned exit 0 but no finite complete output; never treat exit status alone as pass"
+}

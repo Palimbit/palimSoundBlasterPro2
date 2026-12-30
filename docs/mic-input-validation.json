@@ -1,0 +1,667 @@
+{
+  "result": "pass",
+  "source_hashes": {
+    "rtl/analog/sb_mic_linear.sv": "602f9a5511dd2509fe214b7c5bdea04f76a47f57bf8ae2c94a513e3d47da7514",
+    "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+    "rtl/analog/sb_mic_linear_coeffs.svh": "516845467c2a747167652203bbf6081a1770f78c0488b26d5f7b98fbdb611bce",
+    "tests/sb_mic_linear_tb.sv": "afef4a6a3313231497a8b085643dcc61f481273fb0ce2c6521b42f85dbdc2f04",
+    "tools/mic_model.py": "5ad524c6624d991b27d2764f9c715492b2d74112c08775fccf22fb14020e94e0",
+    "tools/audio_output_model.py": "dddc03b2aaa8d5a9f7eec49809333c5e357081e31f79972949dbdb23903852a5",
+    "tools/dac_volume_model.py": "29f731e7b137b64ebd9c4e0bf68e8b275ff3e480274c190f1b3759f9e97f9e6c",
+    "tools/dac_switched_model.py": "6cb9558f93acc193c839ef77384c08bf66cf5916c6e70fee341a892e3f1d534b",
+    "tools/dac_linear_model.py": "e2165688438f4cc36ebcacfd8893beecbd2b614ff37ade246e375fe0f3440aed",
+    "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+    "tools/build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0",
+    "tools/low_disk_make.mk": "95e3bbaed0d8ba5da4032cf0fd93cd275a56281d08f6c30b3dfc2a924780c01d",
+    "tools/qualify_mic_linear.py": "4b733d5d9b84e6f2e42714558e1d4c0eed56095f36df032f99ac95a85e00dadd",
+    "tools/qualify_mic_four_state.py": "deefc9419b8f850e4f3e3dfd4582c16757459473819337769d44d135f44fb9f1",
+    "tools/characterize_mic.py": "c751d07831ab0b047f6d444df5d475684d2200a241093e70e9f3ce5b5fc4e7be",
+    "tools/mic_reference.py": "c82f53004095cd351812810e39527fd50b2252ea688a7bb550eb9920f6526ea2",
+    "tools/switched_reference.py": "06fa1253e289e4de551068461765639b2d82f818283bca0c5d82e6e4ef7daff9",
+    "tools/dac_topology.py": "01f425b96f39ea0b950605b2fa086cd0a149506bc4b191fc65242679f754ce56",
+    "tools/check_mic_open_transistor.py": "926ff8f6080e8c5135e5364dc964fb4f246fef8c233bf43e956de3f036a0c8e6",
+    "synth/mic_linear_area.tcl": "043862c511a17220d9641869d60f757b9659a1ffea15bae47d7abf3bb7345623",
+    "tools/synthesize_mic_linear.py": "def29c794c9e9cecb43342ce1e4912c51d1e339eb2ce58063077f2bcf00a5fc9",
+    "rtl\\sb_dsp.sv": "274b26a8651ebe1ce605ff5c571618b5ab1cc94e5f5f1550ac54c086f1c1cd07",
+    "rtl\\sb_byte_bus.sv": "5bf3798ffb9f0378cdfbb2ce878f8aefd1fbe6a912caf443d123b9fbd25be4b1",
+    "tests\\sb_dsp_tb.sv": "cbea9a63395981e127911bc7c1fd014c825f5b181ea86f35487dabcadd6a2bd8",
+    "tests\\sb_byte_bus_tb.sv": "e31d100b6a354ae38c5e89243d85052cf954d119d85919312dd30988693e0bbc",
+    "tools\\simulate.py": "9d74b9e710497e9884d3cb3dc4cef20876cacdf1fff9ff9a0cf1b61c58eb9cee",
+    "tools\\build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0"
+  },
+  "linear": {
+    "result": "pass",
+    "probe": false,
+    "source_hashes": {
+      "rtl/analog/sb_mic_linear.sv": "602f9a5511dd2509fe214b7c5bdea04f76a47f57bf8ae2c94a513e3d47da7514",
+      "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+      "rtl/analog/sb_mic_linear_coeffs.svh": "516845467c2a747167652203bbf6081a1770f78c0488b26d5f7b98fbdb611bce",
+      "tests/sb_mic_linear_tb.sv": "afef4a6a3313231497a8b085643dcc61f481273fb0ce2c6521b42f85dbdc2f04",
+      "tools/mic_model.py": "5ad524c6624d991b27d2764f9c715492b2d74112c08775fccf22fb14020e94e0",
+      "tools/audio_output_model.py": "dddc03b2aaa8d5a9f7eec49809333c5e357081e31f79972949dbdb23903852a5",
+      "tools/dac_volume_model.py": "29f731e7b137b64ebd9c4e0bf68e8b275ff3e480274c190f1b3759f9e97f9e6c",
+      "tools/dac_switched_model.py": "6cb9558f93acc193c839ef77384c08bf66cf5916c6e70fee341a892e3f1d534b",
+      "tools/dac_linear_model.py": "e2165688438f4cc36ebcacfd8893beecbd2b614ff37ade246e375fe0f3440aed",
+      "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+      "tools/build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0",
+      "tools/low_disk_make.mk": "95e3bbaed0d8ba5da4032cf0fd93cd275a56281d08f6c30b3dfc2a924780c01d",
+      "tools/qualify_mic_linear.py": "4b733d5d9b84e6f2e42714558e1d4c0eed56095f36df032f99ac95a85e00dadd"
+    },
+    "tools": {
+      "<repo>/work/toolchain/ucrt64/bin/verilator_bin.exe": "8987e8fbc4c0e884e4df18bc716c4bfced2973f84ff124ba63f1a747e8191c10",
+      "C:\\msys64\\ucrt64\\bin\\mingw32-make.exe": "ba75039b69c8029fda062fef9f34a142e369e9253bc22940cf6df79f39f62619"
+    },
+    "runs": [
+      {
+        "name": "50000000",
+        "clock_hz": 50000000,
+        "result": "pass",
+        "analysis": {
+          "fine_frames": 66560,
+          "integer_states_exact": true,
+          "adc_scaling_exact": true,
+          "adc_clipped_frames": 7282,
+          "max_numeric_error_volts": 1.2887269676964408e-06,
+          "peak_state_volts": 1.839726779377088,
+          "quiet_adc_code": 129,
+          "represented_close_to_output_cycles": 30,
+          "clean_restart_frames": 1024,
+          "agc_implemented": false
+        },
+        "assertion": null,
+        "mutant_sha256": null,
+        "artifact_hashes": {
+          "build.log": "72fdf186cefe86f0087b241b0e597c632bd33e60cef9df9576eb16dcfe0cf436",
+          "compile.log": "d4f77b98a035999a8fba2442f4bf3fff1c3a9cca73cae1f7a54abc6ef6d055cb",
+          "events.csv": "156cf9d333705be30e1a11c28b71d318b93b88c6eac8a51291db26db39491ce4",
+          "simulation.log": "6c1ac5c5d95c95bbc7c5770d0746586b363756e08c1edd294ba3b47c338ba97a",
+          "trace.csv": "f5c7698ec670642e0fe8b5a8056adb1433b9bb6a0262c8979236371da9e4f769"
+        }
+      },
+      {
+        "name": "28125000",
+        "clock_hz": 28125000,
+        "result": "pass",
+        "analysis": {
+          "fine_frames": 66560,
+          "integer_states_exact": true,
+          "adc_scaling_exact": true,
+          "adc_clipped_frames": 7282,
+          "max_numeric_error_volts": 2.0838803255207594e-06,
+          "peak_state_volts": 1.8397476621321402,
+          "quiet_adc_code": 129,
+          "represented_close_to_output_cycles": 30,
+          "clean_restart_frames": 1024,
+          "agc_implemented": false
+        },
+        "assertion": null,
+        "mutant_sha256": null,
+        "artifact_hashes": {
+          "build.log": "347c50d02e5709ae0155890b535a938892de113e6b61af14b322e7ca4f95d486",
+          "compile.log": "a55e3289173cd2323809c9f8995d0e463f7a1944f7f557a9eace8c007c0cb216",
+          "events.csv": "dfbe77362dd5576995ee4eaec821857299c948c1369954ad23a492ddbfbfded1",
+          "simulation.log": "493de1933f8ea2eda0b77ed089429fb03682bc949df036c791e0af3b5af4b537",
+          "trace.csv": "6442aa037cc235d3629c50c864a57a59732abfbe2c32404163540cfe3554e47c"
+        }
+      },
+      {
+        "name": "negative-retention",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "analysis": null,
+        "assertion": "microphone integer states",
+        "mutant_sha256": "dff0dd10da7cb43b70ebc98e77430058ef4fab10d64279327197c3ba1eafb6e6",
+        "artifact_hashes": {
+          "build.log": "e805be80cf662347b06690863448b549b6d20e0c46cfca8008cda1481e3eb46e",
+          "compile.log": "b04c98eabd6fbeb61ef6a0ce4ef6173042ba10c1275b985733ef2540893a9e15",
+          "events.csv": "156cf9d333705be30e1a11c28b71d318b93b88c6eac8a51291db26db39491ce4",
+          "simulation.log": "fa379eec6967ec508bc14e63e8c0b6e8a265a20b034d1dca75b8a3a86fb7a16e",
+          "trace.csv": "42248150c4edf2484c1491c0a271f36250f6f8338457edf300576683ad702e1b"
+        }
+      },
+      {
+        "name": "negative-bias",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "analysis": null,
+        "assertion": "microphone voltage and ADC scaling",
+        "mutant_sha256": "bde3fec713a4643c0866c0faa5f5846c45e1a8ac80162067daae0485184faaef",
+        "artifact_hashes": {
+          "build.log": "a3ffd5cd7f8fb5fa662643ca536de66dd2599806ac152894571d990ee9037fee",
+          "compile.log": "d2352f97131860fe7285650c26f66ecd5bfeb896ffc12d8677ee6898ca783b68",
+          "events.csv": "156cf9d333705be30e1a11c28b71d318b93b88c6eac8a51291db26db39491ce4",
+          "simulation.log": "fb35864faa46e76819b0da2d0ae66461c5791bb51d94aa0998879f088f49f862",
+          "trace.csv": "c99ee853247d419960e0e65922647f2c8a488e9525632d55174d6b1725ba350a"
+        }
+      }
+    ],
+    "firmware_used": false,
+    "agc_implemented": false,
+    "integrated_with_adc": false,
+    "board_test": false,
+    "fitter_run": false
+  },
+  "four_state": {
+    "result": "pass",
+    "source_hashes": {
+      "rtl/analog/sb_mic_linear.sv": "602f9a5511dd2509fe214b7c5bdea04f76a47f57bf8ae2c94a513e3d47da7514",
+      "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+      "tests/sb_mic_linear_tb.sv": "afef4a6a3313231497a8b085643dcc61f481273fb0ce2c6521b42f85dbdc2f04",
+      "rtl/analog/sb_mic_linear_coeffs.svh": "516845467c2a747167652203bbf6081a1770f78c0488b26d5f7b98fbdb611bce",
+      "tools/qualify_mic_linear.py": "4b733d5d9b84e6f2e42714558e1d4c0eed56095f36df032f99ac95a85e00dadd",
+      "tools/mic_model.py": "5ad524c6624d991b27d2764f9c715492b2d74112c08775fccf22fb14020e94e0",
+      "tools/qualify_mic_four_state.py": "deefc9419b8f850e4f3e3dfd4582c16757459473819337769d44d135f44fb9f1"
+    },
+    "tools": {
+      "<repo>/work/icarus/ucrt64/bin/iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+      "<repo>/work/icarus/ucrt64/bin/vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+    },
+    "runs": [
+      {
+        "name": "50000000",
+        "clock_hz": 50000000,
+        "result": "pass",
+        "analysis": {
+          "fine_frames": 66560,
+          "integer_states_exact": true,
+          "adc_scaling_exact": true,
+          "adc_clipped_frames": 7282,
+          "max_numeric_error_volts": 1.2887269676964408e-06,
+          "peak_state_volts": 1.839726779377088,
+          "quiet_adc_code": 129,
+          "represented_close_to_output_cycles": 30,
+          "clean_restart_frames": 1024,
+          "agc_implemented": false
+        },
+        "artifact_hashes": {
+          "compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "events.csv": "156cf9d333705be30e1a11c28b71d318b93b88c6eac8a51291db26db39491ce4",
+          "simulation.log": "98400b903e08bc9ed049991c789814ceaaf477b02aea6b3eb8b9c65a131b86ab",
+          "trace.csv": "f5c7698ec670642e0fe8b5a8056adb1433b9bb6a0262c8979236371da9e4f769"
+        }
+      },
+      {
+        "name": "28125000",
+        "clock_hz": 28125000,
+        "result": "pass",
+        "analysis": {
+          "fine_frames": 66560,
+          "integer_states_exact": true,
+          "adc_scaling_exact": true,
+          "adc_clipped_frames": 7282,
+          "max_numeric_error_volts": 2.0838803255207594e-06,
+          "peak_state_volts": 1.8397476621321402,
+          "quiet_adc_code": 129,
+          "represented_close_to_output_cycles": 30,
+          "clean_restart_frames": 1024,
+          "agc_implemented": false
+        },
+        "artifact_hashes": {
+          "compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "events.csv": "dfbe77362dd5576995ee4eaec821857299c948c1369954ad23a492ddbfbfded1",
+          "simulation.log": "814324e061f34aed2c13b1ef3b5afffcb77db639093b5fb5cfc7340f43dabd93",
+          "trace.csv": "6442aa037cc235d3629c50c864a57a59732abfbe2c32404163540cfe3554e47c"
+        }
+      }
+    ]
+  },
+  "model": {
+    "result": "pass",
+    "probe": false,
+    "source_hashes": {
+      "tools/characterize_mic.py": "c751d07831ab0b047f6d444df5d475684d2200a241093e70e9f3ce5b5fc4e7be",
+      "tools/mic_model.py": "5ad524c6624d991b27d2764f9c715492b2d74112c08775fccf22fb14020e94e0",
+      "tools/mic_reference.py": "c82f53004095cd351812810e39527fd50b2252ea688a7bb550eb9920f6526ea2",
+      "tools/switched_reference.py": "06fa1253e289e4de551068461765639b2d82f818283bca0c5d82e6e4ef7daff9",
+      "tools/dac_topology.py": "01f425b96f39ea0b950605b2fa086cd0a149506bc4b191fc65242679f754ce56",
+      "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+      "tools/audio_output_model.py": "dddc03b2aaa8d5a9f7eec49809333c5e357081e31f79972949dbdb23903852a5",
+      "tools/dac_volume_model.py": "29f731e7b137b64ebd9c4e0bf68e8b275ff3e480274c190f1b3759f9e97f9e6c",
+      "tools/dac_switched_model.py": "6cb9558f93acc193c839ef77384c08bf66cf5916c6e70fee341a892e3f1d534b",
+      "tools/dac_linear_model.py": "e2165688438f4cc36ebcacfd8893beecbd2b614ff37ade246e375fe0f3440aed"
+    },
+    "reference": {
+      "components": {
+        "R5": "470K",
+        "R6": "68K",
+        "R7": "68K",
+        "R8": "10K",
+        "R9": "470K",
+        "R13": "39.0K 1%",
+        "R14": "100.0K 1%",
+        "R15": "470",
+        "R16": "470",
+        "R17": "33K",
+        "C30": "10uF 16V",
+        "C31": "1000p",
+        "C32": "330p",
+        "C38": "10uF 16V",
+        "C39": "10uF 16V",
+        "C40": "100uF 16V",
+        "C41": "47p",
+        "C89": "0.1u",
+        "T2": "2N3904",
+        "D1": "1N4148",
+        "D2": "1N4148",
+        "R_BODGE1": "4.7K",
+        "U5": "LM324",
+        "U6": "LM393"
+      },
+      "schematic_and_pcb_groups_checked": 17,
+      "bodge": "schematic and README U5 pins 4..14, no PCB footprint",
+      "reference_commit": "56ed836bd18a120ae084216a1a2f9f8f1fc77076",
+      "reference_intact": true,
+      "source_hashes": {
+        "SnarkBarker.sch": "87b345abdb15a5c743ec1454f8f7e80957cc0e9c7f4a18706737c7076396c4e9",
+        "SnarkBarker-cache.lib": "ed959c42a0aa0549bf8655ec40570324158b82eb1dc6e37485a62022eccd5903",
+        "SnarkBarker.kicad_pcb": "cb458c35d7d5ba8fa10f7f85f98d08c5a088fe7dea6a3d13039b16a156e5d15b",
+        "SnarkBarker.csv": "d45bbbcce606efabc89350973b5333bf5a14d39514e4a632d55fd8dfd8ac0bd8",
+        "README.md": "000ec3f94d45880d02ab5052cf789876619308aa0da57f1f76f9a17d0c696ebb"
+      }
+    },
+    "linear_impedance_max_error": 4.0194366942304644e-14,
+    "nonlinear_jacobian_max_relative_error": 4.166151115150115e-09,
+    "response_sha256": "5a20e8145e72be6427ec9275b6cb652eb6e3e7b0336858e46ff23a2c71f92da5",
+    "runs": [
+      {
+        "name": "nominal-assumptions",
+        "analysis": {
+          "rate_hz": 192000,
+          "parameters": {},
+          "max_newton_iterations": 3,
+          "high_window_ac_gain_change_db": 0.04287630576622084,
+          "high_window_output_mean_volts": 1.2019601813953817,
+          "high_window_envelope_volts": 1.0544335659349584,
+          "low_window_output_mean_volts": 1.4335093504591527,
+          "late_envelope_volts": 0.7576002589728008,
+          "minimum_output_volts": -0.6496576115531283,
+          "maximum_output_volts": 2.862941451638804,
+          "adc_range_exceeded_samples": 9894,
+          "scope": "Uncalibrated piecewise-diode/Ebers-Moll reference, ideal op amps and precharged DC point; not original AGC fidelity."
+        },
+        "csv_sha256": "c8ff65514ec28ff8e9e8af3ba4a6d0a716b990cc110c6e7d7934eab2079f7a9d"
+      },
+      {
+        "name": "diode-045",
+        "analysis": {
+          "rate_hz": 192000,
+          "parameters": {
+            "vd": 0.45
+          },
+          "max_newton_iterations": 4,
+          "high_window_ac_gain_change_db": 0.0013066358610836417,
+          "high_window_output_mean_volts": 1.3683205238768925,
+          "high_window_envelope_volts": 1.4773860869344382,
+          "low_window_output_mean_volts": 1.426260993892422,
+          "late_envelope_volts": 0.8793565834451372,
+          "minimum_output_volts": -0.7978272796068995,
+          "maximum_output_volts": 2.862941449509716,
+          "adc_range_exceeded_samples": 10286,
+          "scope": "Uncalibrated piecewise-diode/Ebers-Moll reference, ideal op amps and precharged DC point; not original AGC fidelity."
+        },
+        "csv_sha256": "3bb9d4a9f98363f21f8da1a8f27b453900218cff4f5d93a11797221ca0db66ac"
+      },
+      {
+        "name": "diode-075",
+        "analysis": {
+          "rate_hz": 192000,
+          "parameters": {
+            "vd": 0.75
+          },
+          "max_newton_iterations": 3,
+          "high_window_ac_gain_change_db": 0.011032693269373221,
+          "high_window_output_mean_volts": 1.0029454792666426,
+          "high_window_envelope_volts": 0.7013224887388858,
+          "low_window_output_mean_volts": 1.4466162586531617,
+          "late_envelope_volts": 0.6007470217372716,
+          "minimum_output_volts": -0.5009166480325111,
+          "maximum_output_volts": 2.86294145320091,
+          "adc_range_exceeded_samples": 9238,
+          "scope": "Uncalibrated piecewise-diode/Ebers-Moll reference, ideal op amps and precharged DC point; not original AGC fidelity."
+        },
+        "csv_sha256": "52ef1ba159ef76c573b8612e45cb33a433bf0f3b6b3cbe819376c9bd5381e412"
+      },
+      {
+        "name": "reverse-gain-10",
+        "analysis": {
+          "rate_hz": 192000,
+          "parameters": {
+            "br": 10.0
+          },
+          "max_newton_iterations": 3,
+          "high_window_ac_gain_change_db": -0.04126277868623581,
+          "high_window_output_mean_volts": 1.402380090007891,
+          "high_window_envelope_volts": 1.1242369554264533,
+          "low_window_output_mean_volts": 1.404079685339361,
+          "late_envelope_volts": 0.7687630628611778,
+          "minimum_output_volts": -0.32372480707498363,
+          "maximum_output_volts": 2.8629414557297226,
+          "adc_range_exceeded_samples": 7545,
+          "scope": "Uncalibrated piecewise-diode/Ebers-Moll reference, ideal op amps and precharged DC point; not original AGC fidelity."
+        },
+        "csv_sha256": "3a3af77ccecfb849b65f7f5024bf08e22991f287176a46fabff04fe9943b145e"
+      },
+      {
+        "name": "reverse-gain-50",
+        "analysis": {
+          "rate_hz": 192000,
+          "parameters": {
+            "br": 50.0
+          },
+          "max_newton_iterations": 4,
+          "high_window_ac_gain_change_db": -0.31095801471837503,
+          "high_window_output_mean_volts": 1.4028307588812055,
+          "high_window_envelope_volts": 1.0622634177593124,
+          "low_window_output_mean_volts": 1.4029675900215917,
+          "late_envelope_volts": 0.7661712397165942,
+          "minimum_output_volts": -0.18025434293784426,
+          "maximum_output_volts": 2.86294145609336,
+          "adc_range_exceeded_samples": 5951,
+          "scope": "Uncalibrated piecewise-diode/Ebers-Moll reference, ideal op amps and precharged DC point; not original AGC fidelity."
+        },
+        "csv_sha256": "98decb3403aa15190e527b2668d8d7b64d58f6d754ade663c07be841dc3bdff2"
+      },
+      {
+        "name": "refine-384",
+        "analysis": {
+          "rate_hz": 384000,
+          "parameters": {},
+          "max_newton_iterations": 3,
+          "high_window_ac_gain_change_db": 0.04284200829702642,
+          "high_window_output_mean_volts": 1.201951800772655,
+          "high_window_envelope_volts": 1.0544334943483984,
+          "low_window_output_mean_volts": 1.4335089011411992,
+          "late_envelope_volts": 0.7576054445693505,
+          "minimum_output_volts": -0.649726011349461,
+          "maximum_output_volts": 2.8631263427800286,
+          "adc_range_exceeded_samples": 19802,
+          "scope": "Uncalibrated piecewise-diode/Ebers-Moll reference, ideal op amps and precharged DC point; not original AGC fidelity."
+        },
+        "csv_sha256": "a9ace32c9f74b085d56cbcce5d2e19c31b6d4cf47a2067d4aa47359e4aebaa46"
+      },
+      {
+        "name": "refine-768",
+        "analysis": {
+          "rate_hz": 768000,
+          "parameters": {},
+          "max_newton_iterations": 3,
+          "high_window_ac_gain_change_db": 0.04282246127176092,
+          "high_window_output_mean_volts": 1.201947695816024,
+          "high_window_envelope_volts": 1.0544291918487245,
+          "low_window_output_mean_volts": 1.4335088502499447,
+          "late_envelope_volts": 0.7576056839482034,
+          "minimum_output_volts": -0.6497605272482974,
+          "maximum_output_volts": 2.8631271793122197,
+          "adc_range_exceeded_samples": 39592,
+          "scope": "Uncalibrated piecewise-diode/Ebers-Moll reference, ideal op amps and precharged DC point; not original AGC fidelity."
+        },
+        "csv_sha256": "563701b8b4cbafa4a4f79753e6f58153cbf82b0ef08dcaa8108d65a52150397b"
+      }
+    ],
+    "negative_controls": [
+      {
+        "name": "ignore-follower-loading",
+        "result": "rejected",
+        "assertion": "microphone state vs nodal impedance"
+      },
+      {
+        "name": "ignore-C41",
+        "result": "rejected",
+        "assertion": "microphone state vs nodal impedance"
+      }
+    ],
+    "nonlinear_refinement": [
+      {
+        "rate_hz": 384000,
+        "difference_from_192000_max_volts": 8.634251162575879e-05
+      },
+      {
+        "rate_hz": 768000,
+        "difference_from_192000_max_volts": 0.00010733395995776718
+      }
+    ],
+    "bias_volts": 1.4028776978417266,
+    "nominal_quiet_adc": 129,
+    "gain_at_1000_hz": 36.474356636168736,
+    "bias_rc_seconds": 0.002805755395683453,
+    "nominal_R17_C39_seconds": 0.33,
+    "semiconductor_assumptions": {
+      "diode_drop_volts": 0.6,
+      "transistor_is_a": 1e-14,
+      "beta_forward": 100,
+      "beta_reverse": 1,
+      "thermal_volts": 0.02585
+    },
+    "datasheet_sources": [
+      {
+        "url": "https://www.ti.com/lit/ds/symlink/lm324.pdf",
+        "revision": "SLOS066AE, September 2025",
+        "sections": [
+          "5",
+          "6.7"
+        ]
+      },
+      {
+        "url": "https://www.ti.com/lit/an/sloa277b/sloa277b.pdf",
+        "revision": "SLOA277B, July 2023",
+        "sections": [
+          "4.3",
+          "4.4",
+          "5.2"
+        ]
+      },
+      {
+        "url": "https://www.onsemi.com/download/data-sheet/pdf/2n3904-d.pdf",
+        "sections": [
+          "on characteristics",
+          "typical performance"
+        ]
+      },
+      {
+        "url": "https://www.vishay.com/docs/81857/1n4148.pdf",
+        "sections": [
+          "electrical characteristics"
+        ]
+      }
+    ],
+    "datasheet_parameters_fitted": false,
+    "nonlinear_agc_rtl": false,
+    "board_test": false,
+    "firmware_used": false
+  },
+  "open_transistor": {
+    "result": "pass",
+    "source_hashes": {
+      "tools/check_mic_open_transistor.py": "926ff8f6080e8c5135e5364dc964fb4f246fef8c233bf43e956de3f036a0c8e6",
+      "tools/mic_model.py": "5ad524c6624d991b27d2764f9c715492b2d74112c08775fccf22fb14020e94e0",
+      "tools/audio_output_model.py": "dddc03b2aaa8d5a9f7eec49809333c5e357081e31f79972949dbdb23903852a5",
+      "tools/dac_switched_model.py": "6cb9558f93acc193c839ef77384c08bf66cf5916c6e70fee341a892e3f1d534b"
+    },
+    "runs": [
+      {
+        "rate_hz": 192000,
+        "max_difference_volts": 2.157247685552477e-05
+      },
+      {
+        "rate_hz": 384000,
+        "max_difference_volts": 5.379517027837011e-06
+      },
+      {
+        "rate_hz": 768000,
+        "max_difference_volts": 1.3477499669622972e-06
+      }
+    ],
+    "scope": "Numerical equation check with IS=0. Does not calibrate the conducting transistor or certify AGC."
+  },
+  "area": [
+    {
+      "target": "cv",
+      "clock_hz": 50000000,
+      "registers": 830,
+      "memory_bits": 0,
+      "estimated_alm": 932,
+      "dsp_blocks": 22
+    },
+    {
+      "target": "cv",
+      "clock_hz": 28125000,
+      "registers": 828,
+      "memory_bits": 0,
+      "estimated_alm": 936,
+      "dsp_blocks": 22
+    },
+    {
+      "target": "civ",
+      "clock_hz": 50000000,
+      "registers": 830,
+      "memory_bits": 0,
+      "logic_elements": 3358,
+      "multiplier_9bit_elements": 58
+    },
+    {
+      "target": "civ",
+      "clock_hz": 28125000,
+      "registers": 828,
+      "memory_bits": 0,
+      "logic_elements": 3346,
+      "multiplier_9bit_elements": 58
+    }
+  ],
+  "hdl_regression": {
+    "result": "pass",
+    "tests": [
+      {
+        "name": "dsp-50000000",
+        "clock_hz": 50000000,
+        "result": "pass",
+        "summary": "PASS DSP clock=50000000 checks=196734 samples=65549"
+      },
+      {
+        "name": "dsp-28125000",
+        "clock_hz": 28125000,
+        "result": "pass",
+        "summary": "PASS DSP clock=28125000 checks=196734 samples=65549"
+      },
+      {
+        "name": "dsp-12000000",
+        "clock_hz": 12000000,
+        "result": "pass",
+        "summary": "PASS DSP clock=12000000 checks=196734 samples=65549"
+      },
+      {
+        "name": "bus",
+        "clock_hz": null,
+        "result": "pass",
+        "summary": "PASS BYTE BUS: reset, response, stalls, absent card, OPL passthrough, aliases"
+      },
+      {
+        "name": "negative-length",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "summary": "REJECTED negative-length: middle DMA byte"
+      },
+      {
+        "name": "negative-irq",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "summary": "REJECTED negative-irq: reading data does not acknowledge IRQ"
+      }
+    ],
+    "physical_board": false,
+    "provenance": "No third-party HDL, firmware, DOS executables or audio assets",
+    "sources": {
+      "rtl\\sb_dsp.sv": "274b26a8651ebe1ce605ff5c571618b5ab1cc94e5f5f1550ac54c086f1c1cd07",
+      "rtl\\sb_byte_bus.sv": "5bf3798ffb9f0378cdfbb2ce878f8aefd1fbe6a912caf443d123b9fbd25be4b1",
+      "tests\\sb_dsp_tb.sv": "cbea9a63395981e127911bc7c1fd014c825f5b181ea86f35487dabcadd6a2bd8",
+      "tests\\sb_byte_bus_tb.sv": "e31d100b6a354ae38c5e89243d85052cf954d119d85919312dd30988693e0bbc",
+      "tools\\simulate.py": "9d74b9e710497e9884d3cb3dc4cef20876cacdf1fff9ff9a0cf1b61c58eb9cee",
+      "tools\\build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0"
+    }
+  },
+  "reference_intact": true,
+  "nonlinear_agc_rtl": false,
+  "integrated_with_adc": false,
+  "firmware_used": false,
+  "fitter_run": false,
+  "timing_closed": false,
+  "board_test": false,
+  "evidence_hashes": {
+    "linear-result.json": "5901f0f03eceb4374ad31acffe57e5356a3787ce595befe048c002290703087c",
+    "linear-inputs.json": "3b35f69a7585965716de015981c3d02c384ca69c2ef83fc3809ec9104b3d6ee5",
+    "four-state-result.json": "a098a5acd7456a0ab8417b254c7f96c40952a5346edc3f439b5cf4e2ff611feb",
+    "four-state-inputs.json": "fda6634c58737fa678dddb75ad78dcb24850a5eb94671c73738f64fadd344bb3",
+    "linear-50000000-build.log": "72fdf186cefe86f0087b241b0e597c632bd33e60cef9df9576eb16dcfe0cf436",
+    "linear-50000000-compile.log": "d4f77b98a035999a8fba2442f4bf3fff1c3a9cca73cae1f7a54abc6ef6d055cb",
+    "linear-50000000-events.csv": "156cf9d333705be30e1a11c28b71d318b93b88c6eac8a51291db26db39491ce4",
+    "linear-50000000-simulation.log": "6c1ac5c5d95c95bbc7c5770d0746586b363756e08c1edd294ba3b47c338ba97a",
+    "linear-50000000-trace.csv": "f5c7698ec670642e0fe8b5a8056adb1433b9bb6a0262c8979236371da9e4f769",
+    "linear-28125000-build.log": "347c50d02e5709ae0155890b535a938892de113e6b61af14b322e7ca4f95d486",
+    "linear-28125000-compile.log": "a55e3289173cd2323809c9f8995d0e463f7a1944f7f557a9eace8c007c0cb216",
+    "linear-28125000-events.csv": "dfbe77362dd5576995ee4eaec821857299c948c1369954ad23a492ddbfbfded1",
+    "linear-28125000-simulation.log": "493de1933f8ea2eda0b77ed089429fb03682bc949df036c791e0af3b5af4b537",
+    "linear-28125000-trace.csv": "6442aa037cc235d3629c50c864a57a59732abfbe2c32404163540cfe3554e47c",
+    "linear-negative-retention-build.log": "e805be80cf662347b06690863448b549b6d20e0c46cfca8008cda1481e3eb46e",
+    "linear-negative-retention-compile.log": "b04c98eabd6fbeb61ef6a0ce4ef6173042ba10c1275b985733ef2540893a9e15",
+    "linear-negative-retention-events.csv": "156cf9d333705be30e1a11c28b71d318b93b88c6eac8a51291db26db39491ce4",
+    "linear-negative-retention-simulation.log": "fa379eec6967ec508bc14e63e8c0b6e8a265a20b034d1dca75b8a3a86fb7a16e",
+    "linear-negative-retention-trace.csv": "42248150c4edf2484c1491c0a271f36250f6f8338457edf300576683ad702e1b",
+    "negative-retention-mutant.sv": "dff0dd10da7cb43b70ebc98e77430058ef4fab10d64279327197c3ba1eafb6e6",
+    "linear-negative-bias-build.log": "a3ffd5cd7f8fb5fa662643ca536de66dd2599806ac152894571d990ee9037fee",
+    "linear-negative-bias-compile.log": "d2352f97131860fe7285650c26f66ecd5bfeb896ffc12d8677ee6898ca783b68",
+    "linear-negative-bias-events.csv": "156cf9d333705be30e1a11c28b71d318b93b88c6eac8a51291db26db39491ce4",
+    "linear-negative-bias-simulation.log": "fb35864faa46e76819b0da2d0ae66461c5791bb51d94aa0998879f088f49f862",
+    "linear-negative-bias-trace.csv": "c99ee853247d419960e0e65922647f2c8a488e9525632d55174d6b1725ba350a",
+    "negative-bias-mutant.sv": "bde3fec713a4643c0866c0faa5f5846c45e1a8ac80162067daae0485184faaef",
+    "four-state-50000000-compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "four-state-50000000-events.csv": "156cf9d333705be30e1a11c28b71d318b93b88c6eac8a51291db26db39491ce4",
+    "four-state-50000000-simulation.log": "98400b903e08bc9ed049991c789814ceaaf477b02aea6b3eb8b9c65a131b86ab",
+    "four-state-50000000-trace.csv": "f5c7698ec670642e0fe8b5a8056adb1433b9bb6a0262c8979236371da9e4f769",
+    "four-state-28125000-compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "four-state-28125000-events.csv": "dfbe77362dd5576995ee4eaec821857299c948c1369954ad23a492ddbfbfded1",
+    "four-state-28125000-simulation.log": "814324e061f34aed2c13b1ef3b5afffcb77db639093b5fb5cfc7340f43dabd93",
+    "four-state-28125000-trace.csv": "6442aa037cc235d3629c50c864a57a59732abfbe2c32404163540cfe3554e47c",
+    "model-result.json": "3d29c9698c312586328d4ed58b73bf7f94bad53b527e1db6db3a49af81b7cb94",
+    "model-inputs.json": "f3cbadd7d5a94f406fb63855f25366a693f5efa6345d4f0892ab5ca983aa9175",
+    "model-response.csv": "5a20e8145e72be6427ec9275b6cb652eb6e3e7b0336858e46ff23a2c71f92da5",
+    "model-nominal-assumptions.csv": "c8ff65514ec28ff8e9e8af3ba4a6d0a716b990cc110c6e7d7934eab2079f7a9d",
+    "model-diode-045.csv": "3bb9d4a9f98363f21f8da1a8f27b453900218cff4f5d93a11797221ca0db66ac",
+    "model-diode-075.csv": "52ef1ba159ef76c573b8612e45cb33a433bf0f3b6b3cbe819376c9bd5381e412",
+    "model-reverse-gain-10.csv": "3a3af77ccecfb849b65f7f5024bf08e22991f287176a46fabff04fe9943b145e",
+    "model-reverse-gain-50.csv": "98decb3403aa15190e527b2668d8d7b64d58f6d754ade663c07be841dc3bdff2",
+    "model-refine-384.csv": "a9ace32c9f74b085d56cbcce5d2e19c31b6d4cf47a2067d4aa47359e4aebaa46",
+    "model-refine-768.csv": "563701b8b4cbafa4a4f79753e6f58153cbf82b0ef08dcaa8108d65a52150397b",
+    "open-transistor-result.json": "1c37acf33401e0d439e95aac07431d7974c4a930c64f77e2a04d47ef05c393f6",
+    "cv-50000000-sources.json": "22658110b6151d322da52f9aa75e92dc61bbaeac924feebde1b131f35a6f1332",
+    "cv-50000000-quartus.log": "25d3e135106b430a4f58a788ff8daddee477c374011d715ae9a235eb18cd1cbc",
+    "cv-50000000-sb_mic_linear_area.map.rpt": "7da117f8ffe8dd025a065e3e6c8181d0874eb41bf8123e546e339913e8e69267",
+    "cv-50000000-sb_mic_linear_area.map.summary": "ab040ff734e681bb98d41d041407fabfe30ae057762170a9bee6ef07e056461b",
+    "cv-28125000-sources.json": "bce5f240479811f1e15f528a367fedcdd0436f5589a931618b5aa115b6e66001",
+    "cv-28125000-quartus.log": "26c99130dbedf8e692604e4cbcc1d96e674a6ad95d4588738e79f6d1a7007266",
+    "cv-28125000-sb_mic_linear_area.map.rpt": "f47f02db0ff93508a476d8ef0325bc04d055945596332367203d13f6fdaa91f6",
+    "cv-28125000-sb_mic_linear_area.map.summary": "16e68400a53dbfba20abdbeb36ed87993143f053894adb1e24c3b9e06b29b173",
+    "civ-50000000-sources.json": "22658110b6151d322da52f9aa75e92dc61bbaeac924feebde1b131f35a6f1332",
+    "civ-50000000-quartus.log": "425d3811fe3614a25c87e6a9929e3f630473c01971ded36f0533d30df4c5be2f",
+    "civ-50000000-sb_mic_linear_area.map.rpt": "d1758a9a85ed9c92304b6912b038a769df74ae0ca2aaf182b5de37636b438844",
+    "civ-50000000-sb_mic_linear_area.map.summary": "4414af83de15851cb3fb0c0ee473afa96ec69bba8bf760c27a4472b0578c7ad1",
+    "civ-28125000-sources.json": "bce5f240479811f1e15f528a367fedcdd0436f5589a931618b5aa115b6e66001",
+    "civ-28125000-quartus.log": "031ec4463d5308a7f3e8af94732a972161d51a5bc5556d6e6cd7bc84e25b54dc",
+    "civ-28125000-sb_mic_linear_area.map.rpt": "7b926eef2824759d7eb15a5a1fb5e1f36c3116f7f4e2aaae7015880ac0958d07",
+    "civ-28125000-sb_mic_linear_area.map.summary": "27b0dda031ab7ea2282c60c6a901feba93a6d3f3b4fb16817d30dd465b41cad6",
+    "hdl-result.json": "b38f3b8b9a7bb47982732f23dd548dc61ba86d7deff44eb7853d1f45d74e1fc6",
+    "hdl-dsp-50000000-build.log": "6c6751a5ac6d8d27e742f5f282d0bee4d0fdc3047c318b7d3540c1f240d6de8f",
+    "hdl-dsp-50000000-simulation.log": "3fdb895584b4c838f2aa1f875ffa26517f82a840e7ec46117bb76aa824340f20",
+    "hdl-dsp-28125000-build.log": "49128531682d34a0b4f52025971ae56b0312c3953fe64638ec9fc47724469ccd",
+    "hdl-dsp-28125000-simulation.log": "aa5b8b6c5277bcbb6104bef7e4649eed75a9788a681ae9a29c44c71b00346259",
+    "hdl-dsp-12000000-build.log": "3e53b77206b8cd141c2a5cb78d89bef2d9d59942f60325deea5b37a7571d6a15",
+    "hdl-dsp-12000000-simulation.log": "433c6da182663e2ac5ed8b9e3a4b5cf080576cc012fb47eb96814125f0084c61",
+    "hdl-bus-build.log": "18cd711046583055b03f657126f5bce27ac9714f862052ba64a5ab2f8c9f0c68",
+    "hdl-bus-simulation.log": "a58776b5093f6287d49d3a8c9499d080b2768542f654e99c4d5ee6f6867f0e4b",
+    "hdl-negative-length-build.log": "190e2031413950d1def1b811d3860e389a41ea7090f501d3bf54c7baaeebfd59",
+    "hdl-negative-length-simulation.log": "cec9812997af2861f1e383a214fe1228737294e9286ad6322441127914283bc6",
+    "hdl-negative-irq-build.log": "47f59d1515b9057336b269192dd29a1b6e479cddf1bec2a9db3e43a103148c90",
+    "hdl-negative-irq-simulation.log": "7dfa886a8d71332bf7a39d6b7b307d6db784f3c8bc76cdffd9fa33ebf2882b0a"
+  },
+  "documentation_sha256": "41afc08f44ad820ed3d8d8dcf485ed9de2f4b5faa037cc0057798047e19efaf7",
+  "packager_sha256": "3635563cf1149288c732fce921616b8ad06f2f9afb01fdf9d21c8eba69fe938a",
+  "plot_sha256": "0bff82057f500d36a77f4f8537abe9c9da6c4b434117614738317b10e6d5250a"
+}

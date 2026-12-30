@@ -1,0 +1,150 @@
+SPDX-License-Identifier: LGPL-3.0-or-later
+
+Adaptations of gtaylormb/opl3_fpga (commit 491a4dc9bb25c33e0183caaf683102b9ce273bc1)
+used by the Sound Blaster Pro 2 work. The upstream files are copyright (C) 2014
+Greg Taylor, with the credits and LGPL-3.0-or-later notices in each upstream
+file header. These changes were made by the Palimbit project, following the
+ones it already applies to gtaylormb/opl2_fpga, and are distributed under the
+same license; see LICENSES/LGPL-3.0.txt and LICENSES/GPL-3.0.txt.
+
+Applied by tools/prepare_opl3.py to LF-normalized upstream files:
+- opl3_pkg: 28.125 MHz system clock, 16-bit DAC width, fixed divider 566.
+- channels, envelope_generator, operator, phase_generator: internal state
+  memories use mem_multi_bank_reset, cleared on soft reset/disable; the
+  reset is routed into phase_generator.
+- envelope_generator: defined default for requested_rate_p0 (no latch).
+
+diff --git a/opl3/channels.sv b/opl3/channels.sv
+--- a/opl3/channels.sv
++++ b/opl3/channels.sv
+@@ -152,7 +152,7 @@ module channels
+         .*
+     );
+ 
+-    mem_multi_bank #(
++    mem_multi_bank_reset #(
+         .DATA_WIDTH(OP_OUT_WIDTH),
+         .DEPTH(NUM_OPERATORS_PER_BANK),
+         .OUTPUT_DELAY(1),
+@@ -160,6 +160,7 @@ module channels
+         .NUM_BANKS(NUM_BANKS)
+     ) operator_out_mem (
+         .clk,
++        .reset(1'b0),.reset_mem(reset),.reset_mem_done_pulse(),
+         .wea(operator_out.valid),
+         .reb(signals.op_mem_rd),
+         .banka(operator_out.bank_num),
+diff --git a/opl3/envelope_generator.sv b/opl3/envelope_generator.sv
+--- a/opl3/envelope_generator.sv
++++ b/opl3/envelope_generator.sv
+@@ -183,7 +183,7 @@ module envelope_generator
+         .*
+     );
+ 
+-    mem_multi_bank #(
++    mem_multi_bank_reset #(
+         .DATA_WIDTH($bits(state_t)),
+         .DEPTH(NUM_OPERATORS_PER_BANK),
+         .OUTPUT_DELAY(0),
+@@ -191,6 +191,7 @@ module envelope_generator
+         .NUM_BANKS(NUM_BANKS)
+     ) state_mem (
+         .clk,
++        .reset(1'b0),.reset_mem(reset),.reset_mem_done_pulse(),
+         .wea(sample_clk_en_p[3]),
+         .reb(sample_clk_en),
+         .banka(bank_num_p[3]),
+@@ -203,6 +204,7 @@ module envelope_generator
+ 
+     always_comb begin
+         eg_reset_p0 = 0;
++        requested_rate_p0 = 0;
+ 
+         if (key_on_p0 && state_p0 == RELEASE) begin
+             eg_reset_p0 = 1;
+@@ -224,7 +226,7 @@ module envelope_generator
+         .*
+     );
+ 
+-    mem_multi_bank #(
++    mem_multi_bank_reset #(
+         .DATA_WIDTH(ENV_WIDTH),
+         .DEPTH(NUM_OPERATORS_PER_BANK),
+         .OUTPUT_DELAY(0),
+@@ -232,6 +234,7 @@ module envelope_generator
+         .NUM_BANKS(NUM_BANKS)
+     ) env_int_mem (
+         .clk,
++        .reset(1'b0),.reset_mem(reset),.reset_mem_done_pulse(),
+         .wea(sample_clk_en_p[3]),
+         .reb(sample_clk_en),
+         .banka(bank_num_p[3]),
+diff --git a/opl3/operator.sv b/opl3/operator.sv
+--- a/opl3/operator.sv
++++ b/opl3/operator.sv
+@@ -175,7 +175,7 @@ module operator
+         feedback_p6[1] = feedback_p[6][0];
+     end
+ 
+-    mem_multi_bank #(
++    mem_multi_bank_reset #(
+         .DATA_WIDTH(OP_OUT_WIDTH*2),
+         .DEPTH(NUM_OPERATORS_PER_BANK),
+         .OUTPUT_DELAY(1),
+@@ -183,6 +183,7 @@ module operator
+         .NUM_BANKS(NUM_BANKS)
+     ) feedback_mem (
+         .clk,
++        .reset(1'b0),.reset_mem(reset),.reset_mem_done_pulse(),
+         .wea(sample_clk_en_p[6]),
+         .reb(sample_clk_en),
+         .banka(bank_num_p[6]),
+diff --git a/opl3/opl3_pkg.sv b/opl3/opl3_pkg.sv
+--- a/opl3/opl3_pkg.sv
++++ b/opl3/opl3_pkg.sv
+@@ -52,14 +52,14 @@ package opl3_pkg;
+      * give us a 49.7148KHz sample clock. We don't have to worry about clock
+      * domain crossings.
+      */
+-    localparam CLK_FREQ = 12.727e6;
+-    localparam DAC_OUTPUT_WIDTH = 24;
++    localparam CLK_FREQ = 28125000;
++    localparam DAC_OUTPUT_WIDTH = 16;
+     localparam INSTANTIATE_TIMERS = 0; // set to 1 to use timers, 0 to save area
+     localparam NUM_LEDS = 4; // connected to kon bank 0 starting at 0
+     localparam INSTANTIATE_SAMPLE_SYNC_TO_DAC_CLK = 0;
+ 
+     localparam DESIRED_SAMPLE_FREQ = 49.7159e3;
+-    localparam CLK_DIV_COUNT = int'($ceil(CLK_FREQ/DESIRED_SAMPLE_FREQ)); // unsupported by Quartus 17, set manually
++    localparam CLK_DIV_COUNT = 566; // unsupported by Quartus 17, set manually
+     localparam ACTUAL_SAMPLE_FREQ = CLK_FREQ/CLK_DIV_COUNT;
+ 
+     localparam NUM_REG_PER_BANK = 'hF6;
+diff --git a/opl3/phase_generator.sv b/opl3/phase_generator.sv
+--- a/opl3/phase_generator.sv
++++ b/opl3/phase_generator.sv
+@@ -48,6 +48,7 @@ module phase_generator
+     import opl3_pkg::*;
+ (
+     input wire clk,
++    input wire reset,
+     input wire sample_clk_en,
+     input wire is_new,
+     input wire [BANK_NUM_WIDTH-1:0] bank_num,
+@@ -160,7 +161,7 @@ module phase_generator
+         .out(ws_post_opl_p)
+     );
+ 
+-    mem_multi_bank #(
++    mem_multi_bank_reset #(
+         .DATA_WIDTH(PHASE_ACC_WIDTH),
+         .DEPTH(NUM_OPERATORS_PER_BANK),
+         .OUTPUT_DELAY(2),
+@@ -168,6 +169,7 @@ module phase_generator
+         .NUM_BANKS(NUM_BANKS)
+     ) phase_acc_mem (
+         .clk,
++        .reset(1'b0),.reset_mem(reset),.reset_mem_done_pulse(),
+         .wea(sample_clk_en_p[3]),
+         .reb(sample_clk_en),
+         .banka(bank_num_p[3]),

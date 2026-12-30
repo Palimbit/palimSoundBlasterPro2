@@ -1,0 +1,254 @@
+{
+  "schema": "snark-dos-probe-validation-v1",
+  "date": "2026-10-25",
+  "result": "pass",
+  "source_hashes": {
+    "<repo>/reference/jtcores/modules/jt8051/hdl/jt8051.v": "9df4fc226a51d356f1319de24b0eda6c5cde99fce7a7ca96169a08db1e80f429",
+    "<repo>/reference/jtcores/modules/jt8051/hdl/jt8051_alu.v": "05902227f8a70957272872e8fc1ebea94abdb5fbd3f523bcb9d75279f290f24e",
+    "<repo>/reference/jtcores/modules/jt8051/hdl/jt8051_ctrl.v": "2f79a61355728072e670140a59d28e619276e45a0f4648eb843b8b0e6b52a3af",
+    "<repo>/reference/jtcores/modules/jt8051/hdl/jt8051_periph.v": "e11b5b5591a43bd0ddeb1000614300c337a2250731df86bed620b5556d6850cf",
+    "<repo>/reference/jtcores/modules/jt8051/hdl/jt8051_regs.v": "6197e2defe920db1104ca653b10c2bae1610ff853050f8154ac4ba7f13e23d21",
+    "<repo>/reference/jtcores/modules/jt8051/hdl/jt8051_serial.v": "e15b523910eea759cc15d271989e9af6cfdb2842c6b2110902255309119d1869",
+    "<repo>/rtl/card/sb_card_mcu.sv": "e3a93ed9b98cbfa5836da799db04fec9bb11a7389d2063758a3935069a907669",
+    "<repo>/rtl/card/sb_card_bridge.sv": "4102f508ba8e927b684078c278081efa4d0a295744d09263a39127c739688237",
+    "<repo>/rtl/mcu/sb_mcu_iram.sv": "c0dc7873b3224cc425c910e48d9367f0591fe57898ac0a41cfc828c61d13e8b5",
+    "<repo>/tests/sb_dos_probe_server.sv": "fad72594cac2aa3742a7b434b355ff768c626536327d74cd2fe0fef95304ce31",
+    "<repo>/tools/qualify_dos_probe.py": "bbf4ec2149e43413bf873e7780041e51e97bc7fa9b2ec2bd2638acdb484f83cb",
+    "<repo>/tools/build_dos_probe.py": "3cfce26d302f4265bd69df1491cb3ef2f9244a541032a2020093f650e88a244a",
+    "<repo>/tools/firmware_identity.py": "a4578262f605dbbcdd3c0ffdc56835111134a7ca6e72271555c73ea6bb4a5fa6",
+    "<repo>/tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+    "<repo>/tools/dos/sbprobe.asm": "fc5153bd91069e8f4fd6672b82fc4ac982fd77b6943b2411f93f84ea44fd5136"
+  },
+  "firmware": {
+    "creative": {
+      "image_sha256": "ca043adee25ca2414d810fe5678d1c08522ab2035b466dc5ecad072a6d133cf2",
+      "source_file_sha256": "993ff1e228433339b7f239cd8d147dfa9a258f73e4167bd6b9d3cf70a4693635"
+    },
+    "anchor": {
+      "image_sha256": "b1aa3b2bcd0747dd61a68bbd626559d780ae7440dc758789351acbeccb051ad4",
+      "source_file_sha256": "2174ce7def44c6db44f81855e4332d05fb635b6ec55c1bad2ac688ce532ef29d"
+    }
+  },
+  "cases": [
+    {
+      "profile": "creative",
+      "command_tail": " /C",
+      "fault": null,
+      "exit_code": 0,
+      "stdout": "SBPROBE 0.1 - DSP at 220h\r\nDSP version (hex): 02.02\r\nPASS: reset, version, 256 echoes, warm reset\r\n",
+      "io": 2899,
+      "echoes": 256,
+      "argument": false,
+      "echo_pending": false,
+      "corrupted": false,
+      "cycles": 727795
+    },
+    {
+      "profile": "anchor",
+      "command_tail": " /A",
+      "fault": null,
+      "exit_code": 0,
+      "stdout": "SBPROBE 0.1 - DSP at 220h\r\nDSP version (hex): 02.01\r\nPASS: reset, version, 256 echoes, warm reset\r\n",
+      "io": 2501,
+      "echoes": 256,
+      "argument": false,
+      "echo_pending": false,
+      "corrupted": false,
+      "cycles": 627897
+    },
+    {
+      "profile": "creative",
+      "command_tail": "",
+      "fault": null,
+      "exit_code": 0,
+      "stdout": "SBPROBE 0.1 - DSP at 220h\r\nDSP version (hex): 02.02\r\nPASS: reset, version, 256 echoes, warm reset\r\n",
+      "io": 2899,
+      "echoes": 256,
+      "argument": false,
+      "echo_pending": false,
+      "corrupted": false,
+      "cycles": 727795
+    },
+    {
+      "profile": "anchor",
+      "command_tail": "",
+      "fault": null,
+      "exit_code": 0,
+      "stdout": "SBPROBE 0.1 - DSP at 220h\r\nDSP version (hex): 02.01\r\nPASS: reset, version, 256 echoes, warm reset\r\n",
+      "io": 2501,
+      "echoes": 256,
+      "argument": false,
+      "echo_pending": false,
+      "corrupted": false,
+      "cycles": 627897
+    },
+    {
+      "profile": "help",
+      "command_tail": " /?",
+      "fault": null,
+      "exit_code": 0,
+      "stdout": "Usage: SBPROBE [/C | /A | /?]\r\n/C=Creative 2.02, /A=Anchor 2.01. Default accepts both.\r\n",
+      "io": 0,
+      "echoes": 0,
+      "argument": false,
+      "echo_pending": false,
+      "corrupted": false,
+      "cycles": 0
+    },
+    {
+      "profile": "usage",
+      "command_tail": " /X",
+      "fault": null,
+      "exit_code": 2,
+      "stdout": "Usage: SBPROBE [/C | /A | /?]\r\n/C=Creative 2.02, /A=Anchor 2.01. Default accepts both.\r\n",
+      "io": 0,
+      "echoes": 0,
+      "argument": false,
+      "echo_pending": false,
+      "corrupted": false,
+      "cycles": 0
+    },
+    {
+      "profile": "usage-tail",
+      "command_tail": " /C extra",
+      "fault": null,
+      "exit_code": 2,
+      "stdout": "Usage: SBPROBE [/C | /A | /?]\r\n/C=Creative 2.02, /A=Anchor 2.01. Default accepts both.\r\n",
+      "io": 0,
+      "echoes": 0,
+      "argument": false,
+      "echo_pending": false,
+      "corrupted": false,
+      "cycles": 0
+    }
+  ],
+  "negative_controls": [
+    {
+      "profile": "creative",
+      "command_tail": " /A",
+      "fault": null,
+      "exit_code": 4,
+      "stdout": "SBPROBE 0.1 - DSP at 220h\r\nDSP version (hex): 02.02\r\nFAIL: unexpected firmware version\r\n",
+      "io": 28,
+      "echoes": 0,
+      "argument": false,
+      "echo_pending": false,
+      "corrupted": false,
+      "cycles": 7174
+    },
+    {
+      "profile": "anchor",
+      "command_tail": " /C",
+      "fault": null,
+      "exit_code": 4,
+      "stdout": "SBPROBE 0.1 - DSP at 220h\r\nDSP version (hex): 02.01\r\nFAIL: unexpected firmware version\r\n",
+      "io": 25,
+      "echoes": 0,
+      "argument": false,
+      "echo_pending": false,
+      "corrupted": false,
+      "cycles": 6421
+    },
+    {
+      "profile": "creative",
+      "command_tail": " /C",
+      "fault": "busy",
+      "exit_code": 3,
+      "stdout": "SBPROBE 0.1 - DSP at 220h\r\nFAIL: bounded DSP I/O timeout\r\n",
+      "io": 65550,
+      "echoes": 0,
+      "argument": false,
+      "echo_pending": false,
+      "corrupted": false,
+      "cycles": 3911
+    },
+    {
+      "profile": "creative",
+      "command_tail": " /C",
+      "fault": "no-data",
+      "exit_code": 1,
+      "stdout": "SBPROBE 0.1 - DSP at 220h\r\nFAIL: reset response missing or not AA\r\n",
+      "io": 65537,
+      "echoes": 0,
+      "argument": false,
+      "echo_pending": false,
+      "corrupted": false,
+      "cycles": 648
+    },
+    {
+      "profile": "creative",
+      "command_tail": " /C",
+      "fault": "echo",
+      "exit_code": 5,
+      "stdout": "SBPROBE 0.1 - DSP at 220h\r\nDSP version (hex): 02.02\r\nFAIL: echo mismatch\r\n",
+      "io": 39,
+      "echoes": 1,
+      "argument": false,
+      "echo_pending": false,
+      "corrupted": true,
+      "cycles": 9935
+    },
+    {
+      "profile": "absent",
+      "command_tail": "",
+      "fault": "absent",
+      "exit_code": 1,
+      "stdout": "SBPROBE 0.1 - DSP at 220h\r\nFAIL: reset response missing or not AA\r\n",
+      "io": 4,
+      "echoes": 0,
+      "argument": false,
+      "echo_pending": false,
+      "corrupted": false,
+      "cycles": 0
+    }
+  ],
+  "binary": {
+    "path": "SBPROBE.COM",
+    "bytes": 786,
+    "sha256": "dfc02298316bfda3e3d1e77e251a0a70bfeef5ace456985f91c87dd50f827880"
+  },
+  "nasm": {
+    "version": "NASM version 2.16.03 compiled on Jun  3 2024",
+    "sha256": "52b00344d54c5e79ec8b501351246acd3efe285e73ae712ad6f976ced53f49a6"
+  },
+  "build_receipt_sha256": "490b13f07a1f9304b8dc1d85c094a9a36487adfbb27108abb62ec755872aaccd",
+  "generated_mcu_hashes": {
+    "jt8051.vh": "cd4d7bc8b5024eec1fb121168143ea1e93aad72bc41d25215e1da8d997d30e08",
+    "jt8051_param.vh": "f70d3e42c85f54cb4623d0001459df6cea8178203dcf78f400759fa7c0d7ec56",
+    "jt8051.uc": "0dfcd34958469026ea0ab7bf19cb96000be32605b0cdaa187a93dd57422ea4df"
+  },
+  "jt8051_commit": "f64dbe2fd4a93df954d74248bf65b4abe8d97a57",
+  "unicorn": {
+    "version": "2.1.4",
+    "upstream": "https://www.unicorn-engine.org/",
+    "file_hashes": {
+      "unicorn/arm64_const.py": "ddadd814eccd0a312bb43da7b4f2298690660bd5698c27edc306b1d981cff972",
+      "unicorn/arm_const.py": "ace0c3e49f61649034a1bec4279576b67e064df146ea8062c67e68dc14e6eb7b",
+      "unicorn/m68k_const.py": "af95f32f2810fe19888ac723db70c74c7fb1df2bc8ba3578ede0a28b8eca94a7",
+      "unicorn/mips_const.py": "087925a25a128662e095bb861af3c38a2a6c522fc21e222e31b71aeacaaa63d3",
+      "unicorn/ppc_const.py": "11e0c52a1c137874352119fb3d1621639079feda6574ee575271ef683a0a8f17",
+      "unicorn/riscv_const.py": "86e08d5f6327d154306d5d02899331892de6f44020ff86900a84d2b212205925",
+      "unicorn/s390x_const.py": "4f6194d1697d8684921782a81f494458dc859f8ebf2f78e30f673bd5f7cd590f",
+      "unicorn/sparc_const.py": "9dd58fa5aeab225a0f8186f653f5c8fc5fd161b75ccc6a541e5af79f36af2698",
+      "unicorn/tricore_const.py": "88310f61e12b731b2550031eb6423fbf815e66428b483132d3df47614c9d53ae",
+      "unicorn/unicorn.py": "2aed71e6d5bc60807198cdcc3ed43a485a7acae1f41f08d986137afc55df2029",
+      "unicorn/unicorn_const.py": "c21d7c49f62296591a5f09ed0119ef95083b82f5f3f66b829578784c7b164368",
+      "unicorn/unicorn_py2.py": "b82ccc7c00762e10f0326e8d8ad4381872cf531799d5e003ad52c9d7ac61ae42",
+      "unicorn/x86_const.py": "d7663db6425f52838f3e79e45a8fe22b6c02be7edb44367ea2118aec04ee5728",
+      "unicorn/__init__.py": "0e8ac7115c755994a968fa865bd1b2f2075edea715c17e91d62af2cc52c13392",
+      "unicorn/lib/unicorn.dll": "010d85dce84b8f6ffaec3d5420f1b5f7768f859eb831be574c7da23e656ee8f1",
+      "unicorn/unicorn_py3/unicorn.py": "b4de7d560790a587157b17edd71c83b4f2d2bade2447d1a5433c497468ac8aeb",
+      "unicorn/unicorn_py3/__init__.py": "2cd4a0d95ef236b5b9e3efb68b20fb6a6d1fb4190db2e9cc0a6447eb2c0aa755",
+      "unicorn/unicorn_py3/arch/arm.py": "d486ff4a9c3f797e5e57a5201a1e2304b97a54b6bc61e320062f1290f4e3dc33",
+      "unicorn/unicorn_py3/arch/arm64.py": "2e393f3f863da1576619e03abcbda2a2e2e54d673aac98979cf0b6caed8926b4",
+      "unicorn/unicorn_py3/arch/intel.py": "b3b8338a85ac74623e7a67dfb4f44dc9933786a329e64d772987490dbf751637",
+      "unicorn/unicorn_py3/arch/types.py": "525ed179db874a13291f9469bd6243e7293aba17454de9b10a9227106d093787",
+      "unicorn/unicorn_py3/arch/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "scope": "actual8086 diagnostic binary in Unicorn; DOS console/exit shim; actual production MCU RTL, unmodified JT8051 and private firmware; no complete PC/DOS kernel, DMA/PIC/loader or audio backend",
+  "post_access_idle_clock_cycles": 250,
+  "rtl_clock_hz": 50000000,
+  "x86_cycle_accuracy": false,
+  "board_test": false
+}

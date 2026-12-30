@@ -1,0 +1,63 @@
+{
+  "result": "pass",
+  "source_hashes": {
+    "reference/jtcores/modules/jt8051/hdl/jt8051.v": "9df4fc226a51d356f1319de24b0eda6c5cde99fce7a7ca96169a08db1e80f429",
+    "reference/jtcores/modules/jt8051/hdl/jt8051_alu.v": "05902227f8a70957272872e8fc1ebea94abdb5fbd3f523bcb9d75279f290f24e",
+    "reference/jtcores/modules/jt8051/hdl/jt8051_ctrl.v": "2f79a61355728072e670140a59d28e619276e45a0f4648eb843b8b0e6b52a3af",
+    "reference/jtcores/modules/jt8051/hdl/jt8051_periph.v": "e11b5b5591a43bd0ddeb1000614300c337a2250731df86bed620b5556d6850cf",
+    "reference/jtcores/modules/jt8051/hdl/jt8051_regs.v": "6197e2defe920db1104ca653b10c2bae1610ff853050f8154ac4ba7f13e23d21",
+    "reference/jtcores/modules/jt8051/hdl/jt8051_serial.v": "e15b523910eea759cc15d271989e9af6cfdb2842c6b2110902255309119d1869",
+    "rtl/card/sb_card.sv": "1b797ce72fc1de546835ea3988c066a6ec0e9c0f50417ab89dc278eb9f535c30",
+    "rtl/card/sb_card_audio.sv": "e54cd6fb5f5ae1136a7518965f3d36fad148125a0e7655bdc6db66b800164ded",
+    "rtl/card/sb_card_bridge.sv": "4102f508ba8e927b684078c278081efa4d0a295744d09263a39127c739688237",
+    "rtl/card/sb_card_isa.sv": "bbd9cc184c814b59dec2cfe485b054e0be73f74a0652703515d177f4746c5dfc",
+    "rtl/card/sb_card_mcu.sv": "8943f2534823f065ff5244c7b53c2861bf484f8664b1488324c0e3b35842308f",
+    "rtl/card/sb_cms_pair.sv": "ee6f3b41eeb6c133284eb2e0276bc6e4778916ed471c9d0eb271aaed63397523",
+    "rtl/card/sb_gameport.sv": "98c850834130a1a1352e4e43d8125630ba7bab9839a1a6cc4115e2033298289a",
+    "rtl/card/sb_isa_adapter.sv": "d414aada1c805b41f167f7c3495091e0f2f53fbb0bfcf27799c61fc86b782f60",
+    "reference/saa1099/saa1099.sv": "84a9025e1f9409c7ab9794d577b30244b69700e6861ec1ace49dbef846e1a95d",
+    "rtl/mcu/sb_mcu_iram.sv": "c0dc7873b3224cc425c910e48d9367f0591fe57898ac0a41cfc828c61d13e8b5",
+    "rtl/sb_dsp.sv": "274b26a8651ebe1ce605ff5c571618b5ab1cc94e5f5f1550ac54c086f1c1cd07",
+    "tests/sb_cms_tb.sv": "5116fa245b19fbcb25d0ac8ff156432902031adc99fb7a77598e93fcf0a2dae4",
+    "tools/qualify_cms.py": "84879e4d43dcf965f00a65004d7b8559693b94b00c8bd9da245f7f2b0f25c2d5",
+    "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+    "tools/build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0"
+  },
+  "dependency": {
+    "repository": "https://github.com/MiSTer-devel/SAM-Coupe_MiSTer",
+    "commit": "9888045b41b0a9a51cf6a1c56dc7fde6d3e9d264",
+    "files": {
+      "saa1099.sv": "84a9025e1f9409c7ab9794d577b30244b69700e6861ec1ace49dbef846e1a95d",
+      "LICENSE": "c03cea027b4b40e4402fabd08557736727ec3d5bc54ad64ab6472de432198cad"
+    },
+    "license": "GPL-2.0-or-later, explicit in saa1099.sv header; compatible composition uses GPL-3.0-or-later",
+    "unmodified": true,
+    "firmware": false,
+    "local_dependency_only": true
+  },
+  "runs": [
+    {
+      "clock_hz": 50000000,
+      "result": "pass",
+      "summary": "PASS CMS clock=50000000 cases=56 pitch_cases=48 noise_cases=8 checks=800300",
+      "trace_sha256": "f1e7222a0f5970742544e4fe74e6d5faca8350c84356595b6ee10fbd4c9e1da7"
+    },
+    {
+      "clock_hz": 28125000,
+      "result": "pass",
+      "summary": "PASS CMS clock=28125000 cases=56 pitch_cases=48 noise_cases=8 checks=450300",
+      "trace_sha256": "f1e7222a0f5970742544e4fe74e6d5faca8350c84356595b6ee10fbd4c9e1da7"
+    }
+  ],
+  "negative_controls": [
+    {
+      "name": "incorrect 8MHz CMS clock",
+      "result": "rejected",
+      "mutant_sha256": "4d279efc21da3b67de953a315e2603512eec2fa871ade4af15d3e7f93775606a"
+    }
+  ],
+  "firmware_used": false,
+  "board_test": false,
+  "envelopes_qualified": false,
+  "analog_gain_qualified": false
+}

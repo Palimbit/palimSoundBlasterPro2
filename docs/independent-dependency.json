@@ -1,0 +1,17 @@
+{
+  "url": "https://github.com/jarikomppa/emu8051",
+  "commit": "5dc681275151c4a5d7b85ec9ff4ceb1b25abd5a8",
+  "reviewed": "2026-10-18",
+  "use": "external simulation dependency; no production HDL, no UI, no third-party files in release",
+  "license": "MIT, individually verified in each compiled source/header",
+  "source_files": {
+    "core.c": "8601f85fd01c9d94dd65a1d90d7caa1ca7a5d684cf8175d5ecf8cdb037bcf2ac",
+    "opcodes.c": "594dcde46f40387a2a0b817877be5fa5562bcfc008f81c3390c4bf6ea8f12b96",
+    "disasm.c": "57383b6cd7685404e43e15bed2af599e7908495ddc557d8691715ec6d0270b43",
+    "emu8051.h": "d2bf331b624556d1674ea9e0c2f7ad1fdef06758c45a028440ea878d71a089e7",
+    "LICENSE": "100a7542c1afb18fed8089e9e5551523b8230594b1c783d302a137897509b405"
+  },
+  "unchanged": true,
+  "pin_cycle_exact": false,
+  "firmware_rights_granted": false
+}

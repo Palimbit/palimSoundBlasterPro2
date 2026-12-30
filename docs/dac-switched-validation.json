@@ -1,0 +1,449 @@
+{
+  "result": "pass",
+  "source_hashes": {
+    "rtl/analog/sb_dac_switched.sv": "50331c37ce5e1a898a02da13ec428f27a3909dba29592629c758d66042ddf813",
+    "tests/sb_dac_switched_tb.sv": "a2b308027271215e1de9212dfb80aee28d0a9198a140299d499382e6bb42fab8",
+    "rtl/analog/sb_dac_switched_coeffs.svh": "35584ff91e6fa4d4ce8c1c58f7eeb917d4c51dd23bacf154ee07b236f68b9086",
+    "tools/qualify_dac_switched.py": "708aa9ac354f01401d00182796856a2350dd6fc5ee22fcc3e296cdc56c7f9195",
+    "tools/dac_switched_model.py": "6cb9558f93acc193c839ef77384c08bf66cf5916c6e70fee341a892e3f1d534b",
+    "tools/switched_reference.py": "06fa1253e289e4de551068461765639b2d82f818283bca0c5d82e6e4ef7daff9",
+    "tools/dac_topology.py": "01f425b96f39ea0b950605b2fa086cd0a149506bc4b191fc65242679f754ce56",
+    "tools/dac_linear_model.py": "e2165688438f4cc36ebcacfd8893beecbd2b614ff37ade246e375fe0f3440aed",
+    "tools/build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0"
+  },
+  "reference": {
+    "result": "pass",
+    "prior_topology": {
+      "result": "pass",
+      "connected_groups_checked": 11,
+      "reference_rails_checked": 2,
+      "distinct_nets_checked": 11,
+      "components": {
+        "R38": "2.70K 1%",
+        "R18": "1.5K 1%",
+        "R10": "39K",
+        "R11": "68K",
+        "R12": "470K",
+        "C51": "2200p",
+        "C35": "330p",
+        "R22": "27K",
+        "R25": "27K",
+        "R23": "10K",
+        "R24": "10K",
+        "C49": "1000p",
+        "C54": "1000p",
+        "U5": "LM324",
+        "U11": "NJM3403A"
+      },
+      "reference_commit": "56ed836bd18a120ae084216a1a2f9f8f1fc77076",
+      "reference_intact": true,
+      "source_hashes": {
+        "SnarkBarker.sch": "87b345abdb15a5c743ec1454f8f7e80957cc0e9c7f4a18706737c7076396c4e9",
+        "SnarkBarker-cache.lib": "ed959c42a0aa0549bf8655ec40570324158b82eb1dc6e37485a62022eccd5903",
+        "SnarkBarker.csv": "d45bbbcce606efabc89350973b5333bf5a14d39514e4a632d55fd8dfd8ac0bd8"
+      },
+      "recipe_sha256": "01f425b96f39ea0b950605b2fa086cd0a149506bc4b191fc65242679f754ce56",
+      "scope": "selected DAC/filter/DSP mixer branch; not a complete electrical design audit"
+    },
+    "pcb_groups": 7,
+    "pcb_sha256": "cb458c35d7d5ba8fa10f7f85f98d08c5a088fe7dea6a3d13039b16a156e5d15b",
+    "spectral_max_error": 3.497202527569243e-15,
+    "nodal_max_error": 3.3306690738754696e-16,
+    "load_ohms": 10000,
+    "load_status": "explicit assumed termination; S2 total resistance not established here",
+    "components": {
+      "C42": "10uF 16V",
+      "R4": "10K",
+      "C36": "1000p",
+      "R27": "27K",
+      "C52": "330p",
+      "T1": "2N3904"
+    },
+    "numpy_version": "2.5.4",
+    "source_sha256": "06fa1253e289e4de551068461765639b2d82f818283bca0c5d82e6e4ef7daff9"
+  },
+  "runs": [
+    {
+      "name": "50000000-192000",
+      "clock_hz": 50000000,
+      "sample_hz": 192000,
+      "trace_sha256": "b0046cccc655844214c62f598f659552fc7d6ac1a428a3f1baa04a4ff2b470e7",
+      "analysis": {
+        "samples": 141952,
+        "counts": {
+          "0": 256,
+          "1": 9600,
+          "2": 9600,
+          "3": 9600,
+          "4": 4096,
+          "5": 4096,
+          "6": 4096,
+          "7": 4096,
+          "9": 96000,
+          "8": 256,
+          "10": 256
+        },
+        "max_float_error_volts": [
+          6.122137863329158e-08,
+          1.1211411843348174e-07,
+          4.247884244357181e-08,
+          9.411637233114334e-06,
+          4.69979934382414e-06
+        ],
+        "first_mute": {
+          "filtered": 463848197,
+          "mixed": -212080709,
+          "coupling_cap": -49528790,
+          "coupled": -85546784
+        },
+        "tail_ratio": 0.13534962199448602,
+        "tail_expected_ratio": 0.1353352832366127
+      }
+    },
+    {
+      "name": "50000000-384000",
+      "clock_hz": 50000000,
+      "sample_hz": 384000,
+      "trace_sha256": "5eb8add450dfb305d6337a39caf243e6a8570db20795cc7d5275e527673f3e55",
+      "analysis": {
+        "samples": 266752,
+        "counts": {
+          "0": 256,
+          "1": 19200,
+          "2": 19200,
+          "3": 19200,
+          "4": 4096,
+          "5": 4096,
+          "6": 4096,
+          "7": 4096,
+          "9": 192000,
+          "8": 256,
+          "10": 256
+        },
+        "max_float_error_volts": [
+          1.0699352048781918e-07,
+          1.2996978204782295e-07,
+          4.697571687195534e-08,
+          3.4474402275164184e-05,
+          1.723934426756113e-05
+        ],
+        "first_mute": {
+          "filtered": 529746065,
+          "mixed": -220671797,
+          "coupling_cap": -49523593,
+          "coupled": -87009812
+        },
+        "tail_ratio": 0.13533252737150275,
+        "tail_expected_ratio": 0.1353352832366127
+      }
+    },
+    {
+      "name": "28125000-192000",
+      "clock_hz": 28125000,
+      "sample_hz": 192000,
+      "trace_sha256": "b9c60a7f40cb03f7c75ab266b6eea9e7bb5d1dfc7e926b28763b4da518cda8e1",
+      "analysis": {
+        "samples": 141952,
+        "counts": {
+          "0": 256,
+          "1": 9600,
+          "2": 9600,
+          "3": 9600,
+          "4": 4096,
+          "5": 4096,
+          "6": 4096,
+          "7": 4096,
+          "9": 96000,
+          "8": 256,
+          "10": 256
+        },
+        "max_float_error_volts": [
+          6.122137863329158e-08,
+          1.1211411843348174e-07,
+          4.247884244357181e-08,
+          9.411637233114334e-06,
+          4.69979934382414e-06
+        ],
+        "first_mute": {
+          "filtered": 463848197,
+          "mixed": -212080709,
+          "coupling_cap": -49528790,
+          "coupled": -85546784
+        },
+        "tail_ratio": 0.13534962199448602,
+        "tail_expected_ratio": 0.1353352832366127
+      }
+    },
+    {
+      "name": "28125000-384000",
+      "clock_hz": 28125000,
+      "sample_hz": 384000,
+      "trace_sha256": "4c77e97b6c4005189ca1eb04a949ac4e6fa71be0faaf4f6699dea1dc3b9261fa",
+      "analysis": {
+        "samples": 266752,
+        "counts": {
+          "0": 256,
+          "1": 19200,
+          "2": 19200,
+          "3": 19200,
+          "4": 4096,
+          "5": 4096,
+          "6": 4096,
+          "7": 4096,
+          "9": 192000,
+          "8": 256,
+          "10": 256
+        },
+        "max_float_error_volts": [
+          1.0699352048781918e-07,
+          1.2996978204782295e-07,
+          4.697571687195534e-08,
+          3.4474402275164184e-05,
+          1.723934426756113e-05
+        ],
+        "first_mute": {
+          "filtered": 529746065,
+          "mixed": -220671797,
+          "coupling_cap": -49523593,
+          "coupled": -87009812
+        },
+        "tail_ratio": 0.13533252737150275,
+        "tail_expected_ratio": 0.1353352832366127
+      }
+    }
+  ],
+  "negative_controls": [
+    {
+      "name": "negative-zero-code",
+      "result": "rejected",
+      "assertion": "ideal clamp establishes C51=-C35",
+      "mutant_sha256": "b5ba542ddc637196923b521c6e1c2e14ebb5a08dced2c69f4ee9bf3e5fda5401",
+      "log_sha256": "ca3b219e1de82c6f86131349fd4d9292c2e0bcccb755e2ee6c53fe13b244a9ee"
+    },
+    {
+      "name": "negative-clear-state",
+      "result": "rejected",
+      "assertion": "state holds until valid commit",
+      "mutant_sha256": "d02408dd9347e6d9f3dc90f2bad4b0a5d4382990d46ba47f9c07a8495466551c",
+      "log_sha256": "618adb5b5cfdc7c97b227d8b27986fd9449259b65322ba7579d38e916650333e"
+    }
+  ],
+  "integrated_in_card": false,
+  "board_test": false,
+  "firmware_used": false,
+  "area": {
+    "cv-192000": {
+      "logic": 334,
+      "registers": 434,
+      "multipliers": 4,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_dac_switched.sv": "50331c37ce5e1a898a02da13ec428f27a3909dba29592629c758d66042ddf813",
+          "rtl/analog/sb_dac_switched_coeffs.svh": "35584ff91e6fa4d4ce8c1c58f7eeb917d4c51dd23bacf154ee07b236f68b9086",
+          "synth/dac_switched_area.tcl": "78c6afed1de033836af59a2eaa50b989d4cdef13c941e4202a542b3d9bada411",
+          "tools/dac_switched_model.py": "6cb9558f93acc193c839ef77384c08bf66cf5916c6e70fee341a892e3f1d534b",
+          "tools/synthesize_dac_switched.py": "f24514ed2950d93d9eba692f169b9475c003069258a107efb82cf69d5e8cfc22"
+        },
+        "top": "sb_dac_switched",
+        "sample_hz": 192000,
+        "firmware_used": false,
+        "scope": "isolated switched ideal DAC path with assumed 10k termination",
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false
+      }
+    },
+    "cv-384000": {
+      "logic": 334,
+      "registers": 434,
+      "multipliers": 4,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_dac_switched.sv": "50331c37ce5e1a898a02da13ec428f27a3909dba29592629c758d66042ddf813",
+          "rtl/analog/sb_dac_switched_coeffs.svh": "35584ff91e6fa4d4ce8c1c58f7eeb917d4c51dd23bacf154ee07b236f68b9086",
+          "synth/dac_switched_area.tcl": "78c6afed1de033836af59a2eaa50b989d4cdef13c941e4202a542b3d9bada411",
+          "tools/dac_switched_model.py": "6cb9558f93acc193c839ef77384c08bf66cf5916c6e70fee341a892e3f1d534b",
+          "tools/synthesize_dac_switched.py": "f24514ed2950d93d9eba692f169b9475c003069258a107efb82cf69d5e8cfc22"
+        },
+        "top": "sb_dac_switched",
+        "sample_hz": 384000,
+        "firmware_used": false,
+        "scope": "isolated switched ideal DAC path with assumed 10k termination",
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false
+      }
+    },
+    "civ-192000": {
+      "logic": 1148,
+      "registers": 434,
+      "multipliers": 8,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_dac_switched.sv": "50331c37ce5e1a898a02da13ec428f27a3909dba29592629c758d66042ddf813",
+          "rtl/analog/sb_dac_switched_coeffs.svh": "35584ff91e6fa4d4ce8c1c58f7eeb917d4c51dd23bacf154ee07b236f68b9086",
+          "synth/dac_switched_area.tcl": "78c6afed1de033836af59a2eaa50b989d4cdef13c941e4202a542b3d9bada411",
+          "tools/dac_switched_model.py": "6cb9558f93acc193c839ef77384c08bf66cf5916c6e70fee341a892e3f1d534b",
+          "tools/synthesize_dac_switched.py": "f24514ed2950d93d9eba692f169b9475c003069258a107efb82cf69d5e8cfc22"
+        },
+        "top": "sb_dac_switched",
+        "sample_hz": 192000,
+        "firmware_used": false,
+        "scope": "isolated switched ideal DAC path with assumed 10k termination",
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false
+      }
+    },
+    "civ-384000": {
+      "logic": 1146,
+      "registers": 434,
+      "multipliers": 8,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_dac_switched.sv": "50331c37ce5e1a898a02da13ec428f27a3909dba29592629c758d66042ddf813",
+          "rtl/analog/sb_dac_switched_coeffs.svh": "35584ff91e6fa4d4ce8c1c58f7eeb917d4c51dd23bacf154ee07b236f68b9086",
+          "synth/dac_switched_area.tcl": "78c6afed1de033836af59a2eaa50b989d4cdef13c941e4202a542b3d9bada411",
+          "tools/dac_switched_model.py": "6cb9558f93acc193c839ef77384c08bf66cf5916c6e70fee341a892e3f1d534b",
+          "tools/synthesize_dac_switched.py": "f24514ed2950d93d9eba692f169b9475c003069258a107efb82cf69d5e8cfc22"
+        },
+        "top": "sb_dac_switched",
+        "sample_hz": 384000,
+        "firmware_used": false,
+        "scope": "isolated switched ideal DAC path with assumed 10k termination",
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false
+      }
+    }
+  },
+  "hdl_regression": {
+    "result": "pass",
+    "tests": [
+      {
+        "name": "dsp-50000000",
+        "clock_hz": 50000000,
+        "result": "pass",
+        "summary": "PASS DSP clock=50000000 checks=196734 samples=65549"
+      },
+      {
+        "name": "dsp-28125000",
+        "clock_hz": 28125000,
+        "result": "pass",
+        "summary": "PASS DSP clock=28125000 checks=196734 samples=65549"
+      },
+      {
+        "name": "dsp-12000000",
+        "clock_hz": 12000000,
+        "result": "pass",
+        "summary": "PASS DSP clock=12000000 checks=196734 samples=65549"
+      },
+      {
+        "name": "bus",
+        "clock_hz": null,
+        "result": "pass",
+        "summary": "PASS BYTE BUS: reset, response, stalls, absent card, OPL passthrough, aliases"
+      },
+      {
+        "name": "negative-length",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "summary": "REJECTED negative-length: middle DMA byte"
+      },
+      {
+        "name": "negative-irq",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "summary": "REJECTED negative-irq: reading data does not acknowledge IRQ"
+      }
+    ],
+    "physical_board": false,
+    "provenance": "No third-party HDL, firmware, DOS executables or audio assets",
+    "sources": {
+      "rtl\\sb_dsp.sv": "274b26a8651ebe1ce605ff5c571618b5ab1cc94e5f5f1550ac54c086f1c1cd07",
+      "rtl\\sb_byte_bus.sv": "5bf3798ffb9f0378cdfbb2ce878f8aefd1fbe6a912caf443d123b9fbd25be4b1",
+      "tests\\sb_dsp_tb.sv": "cbea9a63395981e127911bc7c1fd014c825f5b181ea86f35487dabcadd6a2bd8",
+      "tests\\sb_byte_bus_tb.sv": "e31d100b6a354ae38c5e89243d85052cf954d119d85919312dd30988693e0bbc",
+      "tools\\simulate.py": "9d74b9e710497e9884d3cb3dc4cef20876cacdf1fff9ff9a0cf1b61c58eb9cee",
+      "tools\\build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0"
+    }
+  },
+  "transactions": {
+    "result": "pass",
+    "source_hashes": {
+      "rtl/analog/sb_dac_switched.sv": "50331c37ce5e1a898a02da13ec428f27a3909dba29592629c758d66042ddf813",
+      "tests/sb_dac_transaction_tb.sv": "08cb4f036ebeb5ec9880f0f7acbd70d604fab86e3cc520e34e2dd8891d634abf",
+      "rtl/analog/sb_dac_switched_coeffs.svh": "35584ff91e6fa4d4ce8c1c58f7eeb917d4c51dd23bacf154ee07b236f68b9086",
+      "tools/qualify_dac_transactions.py": "425dd39ce08395c8722b7811b305e93e3b8a862c278bd70732098e7372b9c7ae",
+      "tools/build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0"
+    },
+    "runs": [
+      {
+        "name": "192000",
+        "sample_hz": 192000,
+        "result": "pass",
+        "log_sha256": "48de654cf8f933139284c220fe9604d45507ac512cfceae6ee6fe059cf7cf06d",
+        "source_sha256": "50331c37ce5e1a898a02da13ec428f27a3909dba29592629c758d66042ddf813"
+      },
+      {
+        "name": "384000",
+        "sample_hz": 384000,
+        "result": "pass",
+        "log_sha256": "26c0bdbd5d00f1dd7a94550f8ac73eb2f44be397b140a32f338ded00e4219152",
+        "source_sha256": "50331c37ce5e1a898a02da13ec428f27a3909dba29592629c758d66042ddf813"
+      },
+      {
+        "name": "negative-live-mute",
+        "sample_hz": 192000,
+        "result": "rejected",
+        "log_sha256": "d6943131d0ecafe8530d745af614b476ec06b95dbbeb2d428724d4555a3b5e18",
+        "source_sha256": "8a9b17dfc6e93070d3bf1660a0c64e75a83bf1235049759c3b72f01e38ec04cd"
+      }
+    ]
+  },
+  "evidence_hashes": {
+    "50000000-192000-trace.csv": "b0046cccc655844214c62f598f659552fc7d6ac1a428a3f1baa04a4ff2b470e7",
+    "50000000-192000-simulation.log": "008401d6e52f25ee76cb27a88933486ee7a1d1907f11087b5a715d84ce1544a6",
+    "50000000-384000-trace.csv": "5eb8add450dfb305d6337a39caf243e6a8570db20795cc7d5275e527673f3e55",
+    "50000000-384000-simulation.log": "50971345983691538ad89ad090d8887041859f7a45b259646c89383cf7edebc1",
+    "28125000-192000-trace.csv": "b9c60a7f40cb03f7c75ab266b6eea9e7bb5d1dfc7e926b28763b4da518cda8e1",
+    "28125000-192000-simulation.log": "50b0388f2812fb7d83f9fb6ab1db37ce6e461661873e9a5f8075cb18a2f66966",
+    "28125000-384000-trace.csv": "4c77e97b6c4005189ca1eb04a949ac4e6fa71be0faaf4f6699dea1dc3b9261fa",
+    "28125000-384000-simulation.log": "e477e5db5adbfedcf1e5f4a969ba2abedb65f13aae9e26b950e4900710de10da",
+    "negative-zero-code.log": "ca3b219e1de82c6f86131349fd4d9292c2e0bcccb755e2ee6c53fe13b244a9ee",
+    "negative-clear-state.log": "618adb5b5cfdc7c97b227d8b27986fd9449259b65322ba7579d38e916650333e",
+    "suite.json": "c9884ea2ffb123831cb7eedbf24c9f950085bc4cea3766b65b13b90cdb7f19e8",
+    "inputs.json": "0a00d931f08fe021a6c25b7a6b5a07fd9dbe9e1e8223d5baf86409107ece5b6e",
+    "transaction-192000.log": "48de654cf8f933139284c220fe9604d45507ac512cfceae6ee6fe059cf7cf06d",
+    "transaction-384000.log": "26c0bdbd5d00f1dd7a94550f8ac73eb2f44be397b140a32f338ded00e4219152",
+    "transaction-negative-live-mute.log": "d6943131d0ecafe8530d745af614b476ec06b95dbbeb2d428724d4555a3b5e18",
+    "transactions.json": "9c6776ae7ad0730c8946d1e21e281da2001cb9e944319cb03263303dd11966bb",
+    "hdl-dsp-50000000.log": "e997b755ebcb8ed188ace64131c571e270657750c7d42e7b7605d62be5267a00",
+    "hdl-dsp-28125000.log": "4d73887711d6e030f5faf8fca7c0a7744b848ffb0935841cf1d3914c0d77e67c",
+    "hdl-dsp-12000000.log": "a742b5702ce709f79bc0facc14d850f7035f95fd238e88186cf75264db1246e7",
+    "hdl-bus.log": "a58776b5093f6287d49d3a8c9499d080b2768542f654e99c4d5ee6f6867f0e4b",
+    "hdl-negative-length.log": "cec9812997af2861f1e383a214fe1228737294e9286ad6322441127914283bc6",
+    "hdl-negative-irq.log": "7dfa886a8d71332bf7a39d6b7b307d6db784f3c8bc76cdffd9fa33ebf2882b0a",
+    "hdl.json": "b38f3b8b9a7bb47982732f23dd548dc61ba86d7deff44eb7853d1f45d74e1fc6",
+    "cv-192000-source_manifest.json": "2b1168211f45dd65714f0b08db7834c68fa26534b1f58eb9962da405117254b9",
+    "cv-192000-quartus.log": "d674ab7402bcb46a0dac15bf7ad6bb77cd2c9c57e44cded890ac21557e8a38a8",
+    "cv-192000-sb_dac_switched_area.map.rpt": "1084775b110ea38da2ba1753086d36e6db72b8b8d21c3682a2f586c9b2088866",
+    "cv-192000-sb_dac_switched_area.map.summary": "85362b1aa8c2fc841ee15f4be635894e85c3689323daf7f64df05c5ce5b44ff8",
+    "cv-384000-source_manifest.json": "4367e6558a636448bc796da05fa636dd9c6f7a1952ae6911bd681a868ee2fd89",
+    "cv-384000-quartus.log": "17edbddd4aa539313577467f382aca94c9a680f8942c4aaac943a55b2daa4db4",
+    "cv-384000-sb_dac_switched_area.map.rpt": "d177b67b4d9f083210d4240b451ad99133d262cb3cebe2406c8603755fd4ed54",
+    "cv-384000-sb_dac_switched_area.map.summary": "a02363eb853b47d930f7635284a4831d159bd9455e46dbefeadec739486fabf5",
+    "civ-192000-source_manifest.json": "2b1168211f45dd65714f0b08db7834c68fa26534b1f58eb9962da405117254b9",
+    "civ-192000-quartus.log": "59fce191a338229895131e960491bcd29193e7fbcc804cb87ec62804a95037b7",
+    "civ-192000-sb_dac_switched_area.map.rpt": "d7a21b4d1914f07f69a71307f02c25a7f9dd88371868cf3c6e9f5f401374f015",
+    "civ-192000-sb_dac_switched_area.map.summary": "3170dda350b992906514bccc38ee6b259c80bc347848ef0f577c312ea34931f0",
+    "civ-384000-source_manifest.json": "4367e6558a636448bc796da05fa636dd9c6f7a1952ae6911bd681a868ee2fd89",
+    "civ-384000-quartus.log": "d63dabb16a23be1edf95d1bca922db75ab2fab0d0c04b7c39a9fef0af2d3bdae",
+    "civ-384000-sb_dac_switched_area.map.rpt": "f058022e604e32055b7d2de511b96c22cd026b9e830e683430b0d105e8f38fd4",
+    "civ-384000-sb_dac_switched_area.map.summary": "60d9272280f227964151db0b7da741b16ae4c625effeafe85ae2210799545458"
+  },
+  "previous_sources_unchanged": true,
+  "chart_sha256": "f0ecca0dd79d3c4dacf1bc5a6f2404635199e2b853f2cb613176bb898ec30399",
+  "chart_recipe_sha256": "5049c0ae07d57bdad7cb3d005a5bf93cc107542b7f11d55a9d1bd35429c1e465",
+  "packager_sha256": "525cd0cbb2b46df1b0c531a8af957c262d4d2ff523428f043f50d41a3c3b42d8"
+}

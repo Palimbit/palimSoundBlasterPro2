@@ -1,0 +1,194 @@
+SPDX-License-Identifier: LGPL-3.0-or-later
+
+Adaptations of gtaylormb/opl2_fpga (commit e1abf4b83052be781d74b2e3e4c76bc641d7328e)
+used by palimSoundBlaster. The upstream files are copyright (C) 2014 Greg Taylor,
+with the credits and LGPL-3.0-or-later notices in each upstream file header.
+These changes were made by the Palimbit project (first in Palimbit/OlivettiPCS86,
+formerly fpgaMach) and are distributed under the same license; see
+LICENSES/LGPL-3.0.txt and LICENSES/GPL-3.0.txt.
+
+Applied by tools/prepare_opl.py to LF-normalized upstream files:
+- opl2_pkg: 28.125 MHz system clock, 16-bit DAC width, fixed divider 566.
+- mem_single_bank: explicit generate/endgenerate for Quartus 21.1.
+- channels, envelope_generator, operator, phase_generator: internal state
+  memories use mem_single_bank_reset, cleared on soft reset/disable; the
+  reset is routed into phase_generator.
+- envelope_generator: defined default for requested_rate_p0 (no latch).
+- control_operators: waveform select gated by register 01h bit 5 (WSE),
+  as described for the YM3812.
+
+diff --git a/opl2/channels.sv b/opl2/channels.sv
+--- a/opl2/channels.sv
++++ b/opl2/channels.sv
+@@ -110,13 +110,14 @@
+         .*
+     );
+ 
+-    mem_single_bank #(
++    mem_single_bank_reset #(
+         .DATA_WIDTH(OP_OUT_WIDTH),
+         .DEPTH(NUM_OPERATORS_PER_BANK),
+         .OUTPUT_DELAY(1),
+         .DEFAULT_VALUE(0)
+     ) operator_out_mem (
+         .clk,
++        .reset(1'b0),.reset_mem(reset),.reset_mem_done_pulse(),
+         .wea(operator_out.valid),
+         .reb(signals.op_mem_rd),
+         .addra(operator_out.op_num),
+diff --git a/opl2/control_operators.sv b/opl2/control_operators.sv
+--- a/opl2/control_operators.sv
++++ b/opl2/control_operators.sv
+@@ -86,7 +86,14 @@
+     logic [REG_ENV_WIDTH-1:0] dr;    // decay rate
+     logic [REG_ENV_WIDTH-1:0] sl;    // sustain level
+     logic [REG_ENV_WIDTH-1:0] rr;    // release rate
+-    logic [REG_WS_WIDTH-1:0] ws;     // waveform select
++    logic [REG_WS_WIDTH-1:0] ws;
++    logic [REG_WS_WIDTH-1:0] stored_ws;
++    logic ws_enabled = 0;
++    always_ff @(posedge clk)
++        if (reset) ws_enabled <= 0;
++        else if (opl2_reg_wr.valid && opl2_reg_wr.address == 1)
++            ws_enabled <= opl2_reg_wr.data[5];
++    always_comb ws = ws_enabled ? stored_ws : '0;     // waveform select
+     logic [$clog2('h16)-1:0] operator_mem_rd_address;
+ 
+     logic [REG_FNUM_WIDTH-1:0] fnum;   // f-number (scale data within the octave)
+@@ -203,7 +210,7 @@
+         .addra(opl2_reg_wr.address[$clog2('h16)-1:0]),
+         .addrb(operator_mem_rd_address),
+         .dia(opl2_reg_wr.data[REG_WS_WIDTH-1:0]),
+-        .dob(ws)
++        .dob(stored_ws)
+     );
+ 
+     always_comb begin
+diff --git a/opl2/envelope_generator.sv b/opl2/envelope_generator.sv
+--- a/opl2/envelope_generator.sv
++++ b/opl2/envelope_generator.sv
+@@ -172,13 +172,14 @@
+         .*
+     );
+ 
+-    mem_single_bank #(
++    mem_single_bank_reset #(
+         .DATA_WIDTH($bits(state_t)),
+         .DEPTH(NUM_OPERATORS_PER_BANK),
+         .OUTPUT_DELAY(0),
+         .DEFAULT_VALUE(RELEASE)
+     ) state_mem (
+         .clk,
++        .reset(1'b0),.reset_mem(reset),.reset_mem_done_pulse(),
+         .wea(sample_clk_en_p[3]),
+         .reb(sample_clk_en),
+         .addra(op_num_p[3]),
+@@ -189,6 +190,7 @@
+ 
+     always_comb begin
+         eg_reset_p0 = 0;
++        requested_rate_p0 = 0;
+ 
+         if (key_on_p0 && state_p0 == RELEASE) begin
+             eg_reset_p0 = 1;
+@@ -210,13 +212,14 @@
+         .*
+     );
+ 
+-    mem_single_bank #(
++    mem_single_bank_reset #(
+         .DATA_WIDTH(ENV_WIDTH),
+         .DEPTH(NUM_OPERATORS_PER_BANK),
+         .OUTPUT_DELAY(0),
+         .DEFAULT_VALUE(SILENCE)
+     ) env_int_mem (
+         .clk,
++        .reset(1'b0),.reset_mem(reset),.reset_mem_done_pulse(),
+         .wea(sample_clk_en_p[3]),
+         .reb(sample_clk_en),
+         .addra(op_num_p[3]),
+diff --git a/opl2/mem_single_bank.sv b/opl2/mem_single_bank.sv
+--- a/opl2/mem_single_bank.sv
++++ b/opl2/mem_single_bank.sv
+@@ -55,6 +55,7 @@
+     input wire [DATA_WIDTH-1:0] dia,
+     output logic [DATA_WIDTH-1:0] dob
+ );
++    generate
+     if (OUTPUT_DELAY == 0)
+         mem_simple_dual_port_async_read #(
+             .DATA_WIDTH(DATA_WIDTH),
+@@ -84,5 +85,6 @@
+             .dia,
+             .dob
+         );
++    endgenerate
+ endmodule
+ `default_nettype wire
+diff --git a/opl2/operator.sv b/opl2/operator.sv
+--- a/opl2/operator.sv
++++ b/opl2/operator.sv
+@@ -163,13 +163,14 @@
+         feedback_p6[1] = feedback_p[6][0];
+     end
+ 
+-    mem_single_bank #(
++    mem_single_bank_reset #(
+         .DATA_WIDTH(OP_OUT_WIDTH*2),
+         .DEPTH(NUM_OPERATORS_PER_BANK),
+         .OUTPUT_DELAY(1),
+         .DEFAULT_VALUE(0)
+     ) feedback_mem (
+         .clk,
++        .reset(1'b0),.reset_mem(reset),.reset_mem_done_pulse(),
+         .wea(sample_clk_en_p[6]),
+         .reb(sample_clk_en),
+         .addra(op_num_p[6]),
+diff --git a/opl2/opl2_pkg.sv b/opl2/opl2_pkg.sv
+--- a/opl2/opl2_pkg.sv
++++ b/opl2/opl2_pkg.sv
+@@ -52,14 +52,14 @@
+      * give us a 49.7148KHz sample clock. We don't have to worry about clock
+      * domain crossings.
+      */
+-    localparam CLK_FREQ = 12.727e6;
+-    localparam DAC_OUTPUT_WIDTH = 24;
++    localparam CLK_FREQ = 28125000;
++    localparam DAC_OUTPUT_WIDTH = 16;
+     localparam INSTANTIATE_TIMERS = 0; // set to 1 to use timers, 0 to save area
+     localparam NUM_LEDS = 4; // connected to kon bank 0 starting at 0
+     localparam INSTANTIATE_SAMPLE_SYNC_TO_DAC_CLK = 0;
+ 
+     localparam DESIRED_SAMPLE_FREQ = 49.7159e3;
+-    localparam CLK_DIV_COUNT = int'($ceil(CLK_FREQ/DESIRED_SAMPLE_FREQ)); // unsupported by Quartus 17, set manually
++    localparam CLK_DIV_COUNT = 566; // unsupported by Quartus 17, set manually
+     localparam ACTUAL_SAMPLE_FREQ = CLK_FREQ/CLK_DIV_COUNT;
+ 
+     localparam NUM_REG_PER_BANK = 'hF6;
+diff --git a/opl2/phase_generator.sv b/opl2/phase_generator.sv
+--- a/opl2/phase_generator.sv
++++ b/opl2/phase_generator.sv
+@@ -48,6 +48,7 @@
+     import opl2_pkg::*;
+ (
+     input wire clk,
++    input wire reset,
+     input wire sample_clk_en,
+     input wire [OP_NUM_WIDTH-1:0] op_num,
+     input wire [PHASE_ACC_WIDTH-1:0] phase_inc_p2,
+@@ -139,13 +140,14 @@
+         .out(ws_p)
+     );
+ 
+-    mem_single_bank #(
++    mem_single_bank_reset #(
+         .DATA_WIDTH(PHASE_ACC_WIDTH),
+         .DEPTH(NUM_OPERATORS_PER_BANK),
+         .OUTPUT_DELAY(2),
+         .DEFAULT_VALUE(0)
+     ) phase_acc_mem (
+         .clk,
++        .reset(1'b0),.reset_mem(reset),.reset_mem_done_pulse(),
+         .wea(sample_clk_en_p[3]),
+         .reb(sample_clk_en),
+         .addra(op_num_p[3]),

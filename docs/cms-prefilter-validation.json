@@ -1,0 +1,701 @@
+{
+  "result": "pass",
+  "source_hashes": {
+    "rtl/card/sb_cms_pair.sv": "ee6f3b41eeb6c133284eb2e0276bc6e4778916ed471c9d0eb271aaed63397523",
+    "reference/saa1099/saa1099.sv": "84a9025e1f9409c7ab9794d577b30244b69700e6861ec1ace49dbef846e1a95d",
+    "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+    "rtl/analog/sb_cms_prefilter.sv": "40d177f24670525a4003f81e78cf3364657a991a04710b2458cadef3314720a4",
+    "tests/sb_cms_prefilter_tb.sv": "9b472c8a1d9ab10b201401724ff2119fd469ad27e91b60c8ef228ee8b95ce681",
+    "rtl/analog/sb_cms_prefilter_coeffs.svh": "1b6b7515dc32ec798a2bf8702b783ed2178f499f5342e006773aba39a8cbea59",
+    "tools/qualify_cms_prefilter.py": "5ef432aa9d822d3c9522b328192c7436ea71666bf39c75e3727c045aa8eafc17",
+    "tools/cms_prefilter_model.py": "620eef89127002826bc3e5b7ff0fa9d7b8bd3a90c17813a1ef1cd48a3284a404",
+    "tools/cms_alias_model.py": "1259756621e2f7872d9c3dcdaa9700a676afe87df37b6d987476b21e03a8e69d",
+    "tools/mixer_model.py": "f4e4d940b4e894b6f4bc6ed9e3794fbd6587b07d0108947196d6e09b49f0674f",
+    "tools/dac_switched_model.py": "6cb9558f93acc193c839ef77384c08bf66cf5916c6e70fee341a892e3f1d534b",
+    "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+    "tools/qualify_audio_aperture.py": "86880d33c8bb349f19e91a6f86fb694ca55cb815584647b91951f621fa9c958b",
+    "tools/build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0"
+  },
+  "runs": [
+    {
+      "name": "native-50000000-192000",
+      "result": "pass",
+      "clock_hz": 50000000,
+      "rate": 192000,
+      "synthetic": false,
+      "analysis": {
+        "output_samples": 16384,
+        "fast_samples": 131072,
+        "exact_fast_mean": true,
+        "exact_six_states": true,
+        "integer_float_state_max_error_volts": 2.0028716352094023e-08,
+        "epochs": {
+          "0": 16384
+        },
+        "output_latency_cycles": 25,
+        "spectrum": {
+          "harmonic": 25,
+          "alias_hz": 17217.529296875,
+          "line_db": -84.93014086211026
+        },
+        "continuous_reference": {
+          "fast_windows": 131072,
+          "integer_float_max_error_volts": 1.5447829043724326e-08,
+          "reference": "continuous three-state network split at all observed clock-resolved source events",
+          "scope": "same ideal linear circuit; not physical amplitude calibration"
+        },
+        "continuous_max_error_volts": 3.12166349332333e-05,
+        "continuous_rms_error_volts": 6.567307119508563e-06
+      },
+      "artifact_hashes": {
+        "events.csv": "bddeb238ca790c8ab219084704b2f9534eebb0ef6cc9670bae11f22d0158d55c",
+        "fast.csv": "74409a67396bb94fd2798ebe12d88ed3a374b28cac01d2b4077871c9c8327695",
+        "trace.csv": "63ee7a5b581457530df3a03c02089d207c05fc2a30928175314b0516ee585e55",
+        "compile.log": "e0f9d57039078a4efc04d9c3ed6e1d3475f7d3ca6f5255bc1a20b1364680455b",
+        "simulation.log": "865d860c096c90bcf6b686c66ce2a8038cc123851e421292ce367762adc6d7d7"
+      }
+    },
+    {
+      "name": "native-50000000-384000",
+      "result": "pass",
+      "clock_hz": 50000000,
+      "rate": 384000,
+      "synthetic": false,
+      "analysis": {
+        "output_samples": 16384,
+        "fast_samples": 65536,
+        "exact_fast_mean": true,
+        "exact_six_states": true,
+        "integer_float_state_max_error_volts": 2.0028716352094023e-08,
+        "epochs": {
+          "0": 16384
+        },
+        "output_latency_cycles": 25,
+        "spectrum": {
+          "harmonic": 53,
+          "alias_hz": 13461.162109375,
+          "line_db": -110.6767913409142
+        },
+        "continuous_reference": {
+          "fast_windows": 65536,
+          "integer_float_max_error_volts": 1.5447829043724326e-08,
+          "reference": "continuous three-state network split at all observed clock-resolved source events",
+          "scope": "same ideal linear circuit; not physical amplitude calibration"
+        },
+        "continuous_max_error_volts": 3.116930150895425e-05,
+        "continuous_rms_error_volts": 6.569698699034492e-06
+      },
+      "artifact_hashes": {
+        "events.csv": "01a45808c94f397437235c2141c7a4b2eba1027d1f73fdb1f2e941855f942e03",
+        "fast.csv": "6a02ee9790e984d478c243f7b7c67d307ce2bc4227eb4153fdb40c2d9a6256df",
+        "trace.csv": "c7f1a26fc9af8cf9883e77da6fb00d392150fcb8b1e92cac8c8a0976b6f323cc",
+        "compile.log": "2dd41ec0363c1b20c355180438c2c2a9e1c2994888a079bc7b29528b40a63ae9",
+        "simulation.log": "13f872c7c663f4e8b7002446f0f7ffebd8630acaf28b5298d7827f6e942f3247"
+      }
+    },
+    {
+      "name": "native-28125000-192000",
+      "result": "pass",
+      "clock_hz": 28125000,
+      "rate": 192000,
+      "synthetic": false,
+      "analysis": {
+        "output_samples": 16384,
+        "fast_samples": 131072,
+        "exact_fast_mean": true,
+        "exact_six_states": true,
+        "integer_float_state_max_error_volts": 2.8822650266491223e-08,
+        "epochs": {
+          "0": 16384
+        },
+        "output_latency_cycles": 25,
+        "spectrum": {
+          "harmonic": 25,
+          "alias_hz": 17217.529296875,
+          "line_db": -84.89992391091654
+        },
+        "continuous_reference": {
+          "fast_windows": 131072,
+          "integer_float_max_error_volts": 1.505261687517745e-08,
+          "reference": "continuous three-state network split at all observed clock-resolved source events",
+          "scope": "same ideal linear circuit; not physical amplitude calibration"
+        },
+        "continuous_max_error_volts": 3.2742735860680217e-05,
+        "continuous_rms_error_volts": 6.589813448113595e-06
+      },
+      "artifact_hashes": {
+        "events.csv": "6bd9cfb99fd21dae04ee1e29794a511dc9e9db8abc1d7ae4b265b5f9be2da090",
+        "fast.csv": "ae9d32d008aa53904329ae6114cce9f230037312a1c0e3ef26f54e63b1576bbe",
+        "trace.csv": "8373e36b835ff69c190d1079d4794efd323258325dd85504c1c6927dd4729d8d",
+        "compile.log": "78f840fa2088b859e02172784c73137c5daf76fe0609926cf0f434dac0f305bb",
+        "simulation.log": "1d7a9abdbdbdfc4d1dfc8f7b9c273ee0a5d67b4889da65f82c9f44d754c53ac0"
+      }
+    },
+    {
+      "name": "native-28125000-384000",
+      "result": "pass",
+      "clock_hz": 28125000,
+      "rate": 384000,
+      "synthetic": false,
+      "analysis": {
+        "output_samples": 16384,
+        "fast_samples": 65536,
+        "exact_fast_mean": true,
+        "exact_six_states": true,
+        "integer_float_state_max_error_volts": 2.8822650266491223e-08,
+        "epochs": {
+          "0": 16384
+        },
+        "output_latency_cycles": 25,
+        "spectrum": {
+          "harmonic": 53,
+          "alias_hz": 13461.162109375,
+          "line_db": -109.97280049614724
+        },
+        "continuous_reference": {
+          "fast_windows": 65536,
+          "integer_float_max_error_volts": 1.3687019406738443e-08,
+          "reference": "continuous three-state network split at all observed clock-resolved source events",
+          "scope": "same ideal linear circuit; not physical amplitude calibration"
+        },
+        "continuous_max_error_volts": 3.268699691047483e-05,
+        "continuous_rms_error_volts": 6.593494642213681e-06
+      },
+      "artifact_hashes": {
+        "events.csv": "13a5e7ca76f6430a274c324fd15be1e0a10ba1b27dae1cf620aab413f19683c6",
+        "fast.csv": "24b9731855df03a1249c3968ca17a4861871d6d36c668389b63a4ecdccb4f2a1",
+        "trace.csv": "0cf0b68081f952b44861c1cfa8825c2525c5be4f2195241a8a6ffa51c72ffe4d",
+        "compile.log": "76d922fa6c3bd349109c15e8c817ef3a93125a59040f60ed56891366aa517f05",
+        "simulation.log": "2e7010ac332b0752b12a0a99af7be59ce6a6b6d50751eb8b439f1e8e68c745e1"
+      }
+    },
+    {
+      "name": "synthetic-50000000-384000",
+      "result": "pass",
+      "clock_hz": 50000000,
+      "rate": 384000,
+      "synthetic": true,
+      "analysis": {
+        "output_samples": 2560,
+        "fast_samples": 10240,
+        "exact_fast_mean": true,
+        "exact_six_states": true,
+        "integer_float_state_max_error_volts": 5.3440871283783054e-08,
+        "epochs": {
+          "0": 2048,
+          "1": 256,
+          "2": 256
+        },
+        "output_latency_cycles": 25
+      },
+      "artifact_hashes": {
+        "events.csv": "1f51b4354dd6c88a88368d36a8f540d28c5e310e9116996d86d15c8dbb887b09",
+        "fast.csv": "b2da8d6ab9254905e608507e8cda35d4ff6d97cb32a9d5466f42d95b919686c9",
+        "trace.csv": "14940e1f0e7f111ee2436f78b947286d02a35746b2d0c36db287b3ca46cc5295",
+        "compile.log": "322cce3764d77007d35883c1246b828cf9726495af0183e890dc8e34ee60b131",
+        "simulation.log": "32f4348d00656febd13b4fd905eabbb8ec50bebac71dfa6f98a8d717a30a6485"
+      }
+    },
+    {
+      "name": "synthetic-28125000-384000",
+      "result": "pass",
+      "clock_hz": 28125000,
+      "rate": 384000,
+      "synthetic": true,
+      "analysis": {
+        "output_samples": 2560,
+        "fast_samples": 10240,
+        "exact_fast_mean": true,
+        "exact_six_states": true,
+        "integer_float_state_max_error_volts": 1.479218703082097e-07,
+        "epochs": {
+          "0": 2048,
+          "1": 256,
+          "2": 256
+        },
+        "output_latency_cycles": 25
+      },
+      "artifact_hashes": {
+        "events.csv": "f35895782e183ef9ebf6d2a001126cca1e38acebca11172fba6d0ed87ed348ad",
+        "fast.csv": "49f183887212e7ed356d0dab443fb3c21c16fa41d40d65d20ccb8daf15b7a514",
+        "trace.csv": "c6a1021a192fa04e873cec565b977b14159039324dc934d2f420e94a3cb7c6b5",
+        "compile.log": "f3f52767fa17dd9e965bffa4f240b96ddfc435ea80f067bd16550fe7de739003",
+        "simulation.log": "c0308740e83eea4a7fc734c78aae1b55d57eaf681f2a6f0768a79f2d526becb0"
+      }
+    },
+    {
+      "name": "negative-snapshot",
+      "result": "rejected",
+      "assertion": "fast aperture event integration mismatch",
+      "mutant_sha256": "c856e2dc4860a7ae9303f37615a562591877b4b6c1559348d15c70b7d1257950",
+      "artifact_hashes": {
+        "events.csv": "1f51b4354dd6c88a88368d36a8f540d28c5e310e9116996d86d15c8dbb887b09",
+        "fast.csv": "460eeb6210d180683e34504f449a75c9cab4cb4f3d384a3b8ff3dc2e08b38629",
+        "trace.csv": "7a6b4e9b2d6d944605120e8ffa996fb8ee0415480c9c9e9269c5803fb92e8790",
+        "compile.log": "8bae1b83a7d3f3d2e0a59663c69119d75b9a44e0603fcd591d3e29d5cd9039d7",
+        "simulation.log": "d680ecf2ae039fa49d5feb75c5879625fccabba4c47d530d5c77f1032cd0d7dd",
+        "analysis.log": "bd0f43a818c2391d5d79ecbb2af34600e314356bdb445db5df20b66bc2b13a33"
+      }
+    },
+    {
+      "name": "negative-duration",
+      "result": "rejected",
+      "assertion": "actual interval coefficient duration",
+      "mutant_sha256": "be1798b12de16e21aa1c79ca696451d8d8d546361a5b9fc695b4915499e7ea9b",
+      "artifact_hashes": {
+        "events.csv": "1f51b4354dd6c88a88368d36a8f540d28c5e310e9116996d86d15c8dbb887b09",
+        "fast.csv": "d71d9e612fe97f99cdea421af9693da34e6e4efe699eaa2493d9bd2376ffa676",
+        "trace.csv": "366ebbf34d8dde0af3d706cb0b586a8cc97789631fcc97e611e68d725dd59421",
+        "compile.log": "ffc3f53ddcc334e034276f3ce41cb19c3040912762f95e573de2c3835229b379",
+        "simulation.log": "2ac3650e729dde7b61af231265a478a01753cb539cf9235b77911f381fb2bc50",
+        "analysis.log": "4388362a4fefb5173f3d33976ffa625c37fc876eacd88422ca01464aa6691c55"
+      }
+    },
+    {
+      "name": "negative-phase",
+      "result": "rejected",
+      "assertion": "reduced grid timestamp and latency",
+      "mutant_sha256": "83a94b7ecb20c8e7709ebe29681642ea7e0ac8dd8d1e0b654182d0ca29453945",
+      "artifact_hashes": {
+        "events.csv": "949f395467d655996de2a5b438a4bd1e7e655bc3987e0d07b9cbab8d06145b51",
+        "fast.csv": "6faf203f3bb55434385f98461597322a63500ead9ec99d521748a5a743036346",
+        "trace.csv": "c59b3eb7f5d5097b83fbedc581dedeba3a5d9635db91da09c926d6b05f9972e5",
+        "compile.log": "f4b509f44c82697f43088df390e988e88f7c7b943c12de677a8272da33d97b48",
+        "simulation.log": "92409ca0538afd0feb504bcd4f09525e8d38279b6023323dabc6e7fc7b7bb82c"
+      }
+    }
+  ],
+  "fast_hz": 1536000,
+  "scope": "isolated CMS branch; known native tone plus synthetic stress; not full-card fidelity or physical calibration",
+  "board_test": false,
+  "firmware_used": false,
+  "area": {
+    "cv-50000000-192000": {
+      "logic": 940,
+      "registers": 1010,
+      "multipliers": 6,
+      "memory_bits": 0,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_cms_prefilter.sv": "40d177f24670525a4003f81e78cf3364657a991a04710b2458cadef3314720a4",
+          "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+          "rtl/analog/sb_cms_prefilter_coeffs.svh": "1b6b7515dc32ec798a2bf8702b783ed2178f499f5342e006773aba39a8cbea59",
+          "synth/cms_prefilter_area.tcl": "5140d5d75d53ac5f99749fd54a9ec076765b24862ef12c52b1db3bef374d11be",
+          "tools/cms_prefilter_model.py": "620eef89127002826bc3e5b7ff0fa9d7b8bd3a90c17813a1ef1cd48a3284a404",
+          "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+          "tools/synthesize_cms_prefilter.py": "e9fe1807800f8f8c5564f686d982b6810949d42c821e076dac6bcfc5e27fbbb1"
+        },
+        "top": "sb_cms_prefilter",
+        "clock_hz": 50000000,
+        "output_hz": 192000,
+        "fast_hz": 1536000,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "scope": "isolated stereo CMS branch including fast averaging; no synthesizer or other audio branch"
+      }
+    },
+    "cv-50000000-384000": {
+      "logic": 940,
+      "registers": 1009,
+      "multipliers": 6,
+      "memory_bits": 0,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_cms_prefilter.sv": "40d177f24670525a4003f81e78cf3364657a991a04710b2458cadef3314720a4",
+          "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+          "rtl/analog/sb_cms_prefilter_coeffs.svh": "1b6b7515dc32ec798a2bf8702b783ed2178f499f5342e006773aba39a8cbea59",
+          "synth/cms_prefilter_area.tcl": "5140d5d75d53ac5f99749fd54a9ec076765b24862ef12c52b1db3bef374d11be",
+          "tools/cms_prefilter_model.py": "620eef89127002826bc3e5b7ff0fa9d7b8bd3a90c17813a1ef1cd48a3284a404",
+          "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+          "tools/synthesize_cms_prefilter.py": "e9fe1807800f8f8c5564f686d982b6810949d42c821e076dac6bcfc5e27fbbb1"
+        },
+        "top": "sb_cms_prefilter",
+        "clock_hz": 50000000,
+        "output_hz": 384000,
+        "fast_hz": 1536000,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "scope": "isolated stereo CMS branch including fast averaging; no synthesizer or other audio branch"
+      }
+    },
+    "cv-28125000-192000": {
+      "logic": 926,
+      "registers": 1005,
+      "multipliers": 6,
+      "memory_bits": 0,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_cms_prefilter.sv": "40d177f24670525a4003f81e78cf3364657a991a04710b2458cadef3314720a4",
+          "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+          "rtl/analog/sb_cms_prefilter_coeffs.svh": "1b6b7515dc32ec798a2bf8702b783ed2178f499f5342e006773aba39a8cbea59",
+          "synth/cms_prefilter_area.tcl": "5140d5d75d53ac5f99749fd54a9ec076765b24862ef12c52b1db3bef374d11be",
+          "tools/cms_prefilter_model.py": "620eef89127002826bc3e5b7ff0fa9d7b8bd3a90c17813a1ef1cd48a3284a404",
+          "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+          "tools/synthesize_cms_prefilter.py": "e9fe1807800f8f8c5564f686d982b6810949d42c821e076dac6bcfc5e27fbbb1"
+        },
+        "top": "sb_cms_prefilter",
+        "clock_hz": 28125000,
+        "output_hz": 192000,
+        "fast_hz": 1536000,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "scope": "isolated stereo CMS branch including fast averaging; no synthesizer or other audio branch"
+      }
+    },
+    "cv-28125000-384000": {
+      "logic": 925,
+      "registers": 1004,
+      "multipliers": 6,
+      "memory_bits": 0,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_cms_prefilter.sv": "40d177f24670525a4003f81e78cf3364657a991a04710b2458cadef3314720a4",
+          "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+          "rtl/analog/sb_cms_prefilter_coeffs.svh": "1b6b7515dc32ec798a2bf8702b783ed2178f499f5342e006773aba39a8cbea59",
+          "synth/cms_prefilter_area.tcl": "5140d5d75d53ac5f99749fd54a9ec076765b24862ef12c52b1db3bef374d11be",
+          "tools/cms_prefilter_model.py": "620eef89127002826bc3e5b7ff0fa9d7b8bd3a90c17813a1ef1cd48a3284a404",
+          "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+          "tools/synthesize_cms_prefilter.py": "e9fe1807800f8f8c5564f686d982b6810949d42c821e076dac6bcfc5e27fbbb1"
+        },
+        "top": "sb_cms_prefilter",
+        "clock_hz": 28125000,
+        "output_hz": 384000,
+        "fast_hz": 1536000,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "scope": "isolated stereo CMS branch including fast averaging; no synthesizer or other audio branch"
+      }
+    },
+    "civ-50000000-192000": {
+      "logic": 2861,
+      "registers": 1010,
+      "multipliers": 16,
+      "memory_bits": 0,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_cms_prefilter.sv": "40d177f24670525a4003f81e78cf3364657a991a04710b2458cadef3314720a4",
+          "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+          "rtl/analog/sb_cms_prefilter_coeffs.svh": "1b6b7515dc32ec798a2bf8702b783ed2178f499f5342e006773aba39a8cbea59",
+          "synth/cms_prefilter_area.tcl": "5140d5d75d53ac5f99749fd54a9ec076765b24862ef12c52b1db3bef374d11be",
+          "tools/cms_prefilter_model.py": "620eef89127002826bc3e5b7ff0fa9d7b8bd3a90c17813a1ef1cd48a3284a404",
+          "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+          "tools/synthesize_cms_prefilter.py": "e9fe1807800f8f8c5564f686d982b6810949d42c821e076dac6bcfc5e27fbbb1"
+        },
+        "top": "sb_cms_prefilter",
+        "clock_hz": 50000000,
+        "output_hz": 192000,
+        "fast_hz": 1536000,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "scope": "isolated stereo CMS branch including fast averaging; no synthesizer or other audio branch"
+      }
+    },
+    "civ-50000000-384000": {
+      "logic": 2866,
+      "registers": 1009,
+      "multipliers": 16,
+      "memory_bits": 0,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_cms_prefilter.sv": "40d177f24670525a4003f81e78cf3364657a991a04710b2458cadef3314720a4",
+          "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+          "rtl/analog/sb_cms_prefilter_coeffs.svh": "1b6b7515dc32ec798a2bf8702b783ed2178f499f5342e006773aba39a8cbea59",
+          "synth/cms_prefilter_area.tcl": "5140d5d75d53ac5f99749fd54a9ec076765b24862ef12c52b1db3bef374d11be",
+          "tools/cms_prefilter_model.py": "620eef89127002826bc3e5b7ff0fa9d7b8bd3a90c17813a1ef1cd48a3284a404",
+          "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+          "tools/synthesize_cms_prefilter.py": "e9fe1807800f8f8c5564f686d982b6810949d42c821e076dac6bcfc5e27fbbb1"
+        },
+        "top": "sb_cms_prefilter",
+        "clock_hz": 50000000,
+        "output_hz": 384000,
+        "fast_hz": 1536000,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "scope": "isolated stereo CMS branch including fast averaging; no synthesizer or other audio branch"
+      }
+    },
+    "civ-28125000-192000": {
+      "logic": 2831,
+      "registers": 1005,
+      "multipliers": 16,
+      "memory_bits": 0,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_cms_prefilter.sv": "40d177f24670525a4003f81e78cf3364657a991a04710b2458cadef3314720a4",
+          "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+          "rtl/analog/sb_cms_prefilter_coeffs.svh": "1b6b7515dc32ec798a2bf8702b783ed2178f499f5342e006773aba39a8cbea59",
+          "synth/cms_prefilter_area.tcl": "5140d5d75d53ac5f99749fd54a9ec076765b24862ef12c52b1db3bef374d11be",
+          "tools/cms_prefilter_model.py": "620eef89127002826bc3e5b7ff0fa9d7b8bd3a90c17813a1ef1cd48a3284a404",
+          "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+          "tools/synthesize_cms_prefilter.py": "e9fe1807800f8f8c5564f686d982b6810949d42c821e076dac6bcfc5e27fbbb1"
+        },
+        "top": "sb_cms_prefilter",
+        "clock_hz": 28125000,
+        "output_hz": 192000,
+        "fast_hz": 1536000,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "scope": "isolated stereo CMS branch including fast averaging; no synthesizer or other audio branch"
+      }
+    },
+    "civ-28125000-384000": {
+      "logic": 2834,
+      "registers": 1004,
+      "multipliers": 16,
+      "memory_bits": 0,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_cms_prefilter.sv": "40d177f24670525a4003f81e78cf3364657a991a04710b2458cadef3314720a4",
+          "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+          "rtl/analog/sb_cms_prefilter_coeffs.svh": "1b6b7515dc32ec798a2bf8702b783ed2178f499f5342e006773aba39a8cbea59",
+          "synth/cms_prefilter_area.tcl": "5140d5d75d53ac5f99749fd54a9ec076765b24862ef12c52b1db3bef374d11be",
+          "tools/cms_prefilter_model.py": "620eef89127002826bc3e5b7ff0fa9d7b8bd3a90c17813a1ef1cd48a3284a404",
+          "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+          "tools/synthesize_cms_prefilter.py": "e9fe1807800f8f8c5564f686d982b6810949d42c821e076dac6bcfc5e27fbbb1"
+        },
+        "top": "sb_cms_prefilter",
+        "clock_hz": 28125000,
+        "output_hz": 384000,
+        "fast_hz": 1536000,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "scope": "isolated stereo CMS branch including fast averaging; no synthesizer or other audio branch"
+      }
+    }
+  },
+  "characterization": {
+    "result": "pass",
+    "source_hashes": {
+      "tools/characterize_cms_prefilter.py": "7bf992c5fadccc53b86ecd81e834b0b1448b4ab906cba4a8be3e9fe189c643f3",
+      "tools/cms_prefilter_model.py": "620eef89127002826bc3e5b7ff0fa9d7b8bd3a90c17813a1ef1cd48a3284a404",
+      "tools/cms_alias_model.py": "1259756621e2f7872d9c3dcdaa9700a676afe87df37b6d987476b21e03a8e69d",
+      "tools/mixer_model.py": "f4e4d940b4e894b6f4bc6ed9e3794fbd6587b07d0108947196d6e09b49f0674f",
+      "tools/dac_switched_model.py": "6cb9558f93acc193c839ef77384c08bf66cf5916c6e70fee341a892e3f1d534b",
+      "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3"
+    },
+    "modal_matrix_max_error": 6.661338147750939e-16,
+    "matrix_controls": [
+      {
+        "name": "negative-nominal-period",
+        "result": "rejected",
+        "assertion": "exact-duration matrix agrees with independent modal solution"
+      },
+      {
+        "name": "negative-omit-coupling",
+        "result": "rejected",
+        "assertion": "exact-duration matrix agrees with independent modal solution"
+      }
+    ],
+    "sweep": {
+      "192000": {
+        "worst_error": {
+          "output_hz": 192000,
+          "octave": 7,
+          "register": 254,
+          "harmonic": 219,
+          "source_hz": 1525136.8774319065,
+          "alias_hz": 10863.122568093473,
+          "error_db": -100.07177807570386,
+          "candidate_line_db": -100.08265636306758
+        },
+        "harmonic_limits": [
+          1023,
+          2047,
+          4095
+        ],
+        "scope": "nominal uniform fast grid; finite single-tone sweep, not a bound for noise, transients or clock quantization"
+      },
+      "384000": {
+        "worst_error": {
+          "output_hz": 384000,
+          "octave": 7,
+          "register": 254,
+          "harmonic": 219,
+          "source_hz": 1525136.8774319065,
+          "alias_hz": 10863.122568093473,
+          "error_db": -100.07177807570386,
+          "candidate_line_db": -100.08265636306758
+        },
+        "harmonic_limits": [
+          1023,
+          2047,
+          4095
+        ],
+        "scope": "nominal uniform fast grid; finite single-tone sweep, not a bound for noise, transients or clock quantization"
+      }
+    },
+    "configurations": 4096,
+    "fast_hz": 1536000,
+    "sweep_sha256": "f6da4920860b719a2f36a0dcfb71bee6b74a39226d82e0e030eea065b833d62a",
+    "board_test": false
+  },
+  "hdl_regression": {
+    "result": "pass",
+    "tests": [
+      {
+        "name": "dsp-50000000",
+        "clock_hz": 50000000,
+        "result": "pass",
+        "summary": "PASS DSP clock=50000000 checks=196734 samples=65549"
+      },
+      {
+        "name": "dsp-28125000",
+        "clock_hz": 28125000,
+        "result": "pass",
+        "summary": "PASS DSP clock=28125000 checks=196734 samples=65549"
+      },
+      {
+        "name": "dsp-12000000",
+        "clock_hz": 12000000,
+        "result": "pass",
+        "summary": "PASS DSP clock=12000000 checks=196734 samples=65549"
+      },
+      {
+        "name": "bus",
+        "clock_hz": null,
+        "result": "pass",
+        "summary": "PASS BYTE BUS: reset, response, stalls, absent card, OPL passthrough, aliases"
+      },
+      {
+        "name": "negative-length",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "summary": "REJECTED negative-length: middle DMA byte"
+      },
+      {
+        "name": "negative-irq",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "summary": "REJECTED negative-irq: reading data does not acknowledge IRQ"
+      }
+    ],
+    "physical_board": false,
+    "provenance": "No third-party HDL, firmware, DOS executables or audio assets",
+    "sources": {
+      "rtl\\sb_dsp.sv": "274b26a8651ebe1ce605ff5c571618b5ab1cc94e5f5f1550ac54c086f1c1cd07",
+      "rtl\\sb_byte_bus.sv": "5bf3798ffb9f0378cdfbb2ce878f8aefd1fbe6a912caf443d123b9fbd25be4b1",
+      "tests\\sb_dsp_tb.sv": "cbea9a63395981e127911bc7c1fd014c825f5b181ea86f35487dabcadd6a2bd8",
+      "tests\\sb_byte_bus_tb.sv": "e31d100b6a354ae38c5e89243d85052cf954d119d85919312dd30988693e0bbc",
+      "tools\\simulate.py": "9d74b9e710497e9884d3cb3dc4cef20876cacdf1fff9ff9a0cf1b61c58eb9cee",
+      "tools\\build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0"
+    }
+  },
+  "total_outputs": 70656,
+  "total_fast_windows": 413696,
+  "native_alias_lines_db": {
+    "native-50000000-192000": -84.93014086211026,
+    "native-50000000-384000": -110.6767913409142,
+    "native-28125000-192000": -84.89992391091654,
+    "native-28125000-384000": -109.97280049614724
+  },
+  "evidence_hashes": {
+    "native-50000000-192000-events.csv": "bddeb238ca790c8ab219084704b2f9534eebb0ef6cc9670bae11f22d0158d55c",
+    "native-50000000-192000-fast.csv": "74409a67396bb94fd2798ebe12d88ed3a374b28cac01d2b4077871c9c8327695",
+    "native-50000000-192000-trace.csv": "63ee7a5b581457530df3a03c02089d207c05fc2a30928175314b0516ee585e55",
+    "native-50000000-192000-compile.log": "e0f9d57039078a4efc04d9c3ed6e1d3475f7d3ca6f5255bc1a20b1364680455b",
+    "native-50000000-192000-simulation.log": "865d860c096c90bcf6b686c66ce2a8038cc123851e421292ce367762adc6d7d7",
+    "native-50000000-384000-events.csv": "01a45808c94f397437235c2141c7a4b2eba1027d1f73fdb1f2e941855f942e03",
+    "native-50000000-384000-fast.csv": "6a02ee9790e984d478c243f7b7c67d307ce2bc4227eb4153fdb40c2d9a6256df",
+    "native-50000000-384000-trace.csv": "c7f1a26fc9af8cf9883e77da6fb00d392150fcb8b1e92cac8c8a0976b6f323cc",
+    "native-50000000-384000-compile.log": "2dd41ec0363c1b20c355180438c2c2a9e1c2994888a079bc7b29528b40a63ae9",
+    "native-50000000-384000-simulation.log": "13f872c7c663f4e8b7002446f0f7ffebd8630acaf28b5298d7827f6e942f3247",
+    "native-28125000-192000-events.csv": "6bd9cfb99fd21dae04ee1e29794a511dc9e9db8abc1d7ae4b265b5f9be2da090",
+    "native-28125000-192000-fast.csv": "ae9d32d008aa53904329ae6114cce9f230037312a1c0e3ef26f54e63b1576bbe",
+    "native-28125000-192000-trace.csv": "8373e36b835ff69c190d1079d4794efd323258325dd85504c1c6927dd4729d8d",
+    "native-28125000-192000-compile.log": "78f840fa2088b859e02172784c73137c5daf76fe0609926cf0f434dac0f305bb",
+    "native-28125000-192000-simulation.log": "1d7a9abdbdbdfc4d1dfc8f7b9c273ee0a5d67b4889da65f82c9f44d754c53ac0",
+    "native-28125000-384000-events.csv": "13a5e7ca76f6430a274c324fd15be1e0a10ba1b27dae1cf620aab413f19683c6",
+    "native-28125000-384000-fast.csv": "24b9731855df03a1249c3968ca17a4861871d6d36c668389b63a4ecdccb4f2a1",
+    "native-28125000-384000-trace.csv": "0cf0b68081f952b44861c1cfa8825c2525c5be4f2195241a8a6ffa51c72ffe4d",
+    "native-28125000-384000-compile.log": "76d922fa6c3bd349109c15e8c817ef3a93125a59040f60ed56891366aa517f05",
+    "native-28125000-384000-simulation.log": "2e7010ac332b0752b12a0a99af7be59ce6a6b6d50751eb8b439f1e8e68c745e1",
+    "synthetic-50000000-384000-events.csv": "1f51b4354dd6c88a88368d36a8f540d28c5e310e9116996d86d15c8dbb887b09",
+    "synthetic-50000000-384000-fast.csv": "b2da8d6ab9254905e608507e8cda35d4ff6d97cb32a9d5466f42d95b919686c9",
+    "synthetic-50000000-384000-trace.csv": "14940e1f0e7f111ee2436f78b947286d02a35746b2d0c36db287b3ca46cc5295",
+    "synthetic-50000000-384000-compile.log": "322cce3764d77007d35883c1246b828cf9726495af0183e890dc8e34ee60b131",
+    "synthetic-50000000-384000-simulation.log": "32f4348d00656febd13b4fd905eabbb8ec50bebac71dfa6f98a8d717a30a6485",
+    "synthetic-28125000-384000-events.csv": "f35895782e183ef9ebf6d2a001126cca1e38acebca11172fba6d0ed87ed348ad",
+    "synthetic-28125000-384000-fast.csv": "49f183887212e7ed356d0dab443fb3c21c16fa41d40d65d20ccb8daf15b7a514",
+    "synthetic-28125000-384000-trace.csv": "c6a1021a192fa04e873cec565b977b14159039324dc934d2f420e94a3cb7c6b5",
+    "synthetic-28125000-384000-compile.log": "f3f52767fa17dd9e965bffa4f240b96ddfc435ea80f067bd16550fe7de739003",
+    "synthetic-28125000-384000-simulation.log": "c0308740e83eea4a7fc734c78aae1b55d57eaf681f2a6f0768a79f2d526becb0",
+    "negative-snapshot-events.csv": "1f51b4354dd6c88a88368d36a8f540d28c5e310e9116996d86d15c8dbb887b09",
+    "negative-snapshot-fast.csv": "460eeb6210d180683e34504f449a75c9cab4cb4f3d384a3b8ff3dc2e08b38629",
+    "negative-snapshot-trace.csv": "7a6b4e9b2d6d944605120e8ffa996fb8ee0415480c9c9e9269c5803fb92e8790",
+    "negative-snapshot-compile.log": "8bae1b83a7d3f3d2e0a59663c69119d75b9a44e0603fcd591d3e29d5cd9039d7",
+    "negative-snapshot-simulation.log": "d680ecf2ae039fa49d5feb75c5879625fccabba4c47d530d5c77f1032cd0d7dd",
+    "negative-snapshot-analysis.log": "bd0f43a818c2391d5d79ecbb2af34600e314356bdb445db5df20b66bc2b13a33",
+    "negative-snapshot-mutant.sv": "c856e2dc4860a7ae9303f37615a562591877b4b6c1559348d15c70b7d1257950",
+    "negative-duration-events.csv": "1f51b4354dd6c88a88368d36a8f540d28c5e310e9116996d86d15c8dbb887b09",
+    "negative-duration-fast.csv": "d71d9e612fe97f99cdea421af9693da34e6e4efe699eaa2493d9bd2376ffa676",
+    "negative-duration-trace.csv": "366ebbf34d8dde0af3d706cb0b586a8cc97789631fcc97e611e68d725dd59421",
+    "negative-duration-compile.log": "ffc3f53ddcc334e034276f3ce41cb19c3040912762f95e573de2c3835229b379",
+    "negative-duration-simulation.log": "2ac3650e729dde7b61af231265a478a01753cb539cf9235b77911f381fb2bc50",
+    "negative-duration-analysis.log": "4388362a4fefb5173f3d33976ffa625c37fc876eacd88422ca01464aa6691c55",
+    "negative-duration-mutant.sv": "be1798b12de16e21aa1c79ca696451d8d8d546361a5b9fc695b4915499e7ea9b",
+    "negative-phase-events.csv": "949f395467d655996de2a5b438a4bd1e7e655bc3987e0d07b9cbab8d06145b51",
+    "negative-phase-fast.csv": "6faf203f3bb55434385f98461597322a63500ead9ec99d521748a5a743036346",
+    "negative-phase-trace.csv": "c59b3eb7f5d5097b83fbedc581dedeba3a5d9635db91da09c926d6b05f9972e5",
+    "negative-phase-compile.log": "f4b509f44c82697f43088df390e988e88f7c7b943c12de677a8272da33d97b48",
+    "negative-phase-simulation.log": "92409ca0538afd0feb504bcd4f09525e8d38279b6023323dabc6e7fc7b7bb82c",
+    "negative-phase-mutant.sv": "83a94b7ecb20c8e7709ebe29681642ea7e0ac8dd8d1e0b654182d0ca29453945",
+    "suite-inputs.json": "6383b4826e99e04143b34f12cdd10e83e837cda2552fa2d8a9676d443dbb05bd",
+    "suite-result.json": "5c8b92a3a321a40b63340a20d50c5854de97726c6d7260d06882d67bf4578ebc",
+    "characterization-inputs.json": "9ccb323ab387a068335dac090ec1d20f7236fd56962ec5543070c6be2a71ba24",
+    "characterization-result.json": "c5935645f4f78431edf411a2e46eb7f4604bc7867e4a63d3c8e1f99c5b10d66e",
+    "characterization-sweep.csv": "f6da4920860b719a2f36a0dcfb71bee6b74a39226d82e0e030eea065b833d62a",
+    "cv-50000000-192000-sources.json": "ac5ed2ffc910bb5fe44e5402531d7abc80c9bfae7cb1feeaeb26311f58ede4a1",
+    "cv-50000000-192000-quartus.log": "9dac04f497fc8a3da0ce314d71cea9758283a48b898f601878a9dc0c4330f4c7",
+    "cv-50000000-192000-sb_cms_prefilter_area.map.summary": "687a4008e65344e4969331090a5ac333abf3f8a5eb25b829bd9738f088461db0",
+    "cv-50000000-192000-sb_cms_prefilter_area.map.rpt": "3dcf3fb04780cd4c79854f81cefd55dd96c1e2e155a933b53ec01338482b609d",
+    "cv-50000000-384000-sources.json": "811d7bb10beb93398e3b69dc17daae49efe67256f8c8af41143819ea8c31bb87",
+    "cv-50000000-384000-quartus.log": "d6a832b1a4e8f29b1cde4d7c5a960aaae30483b6e06dfb980a5c626223dd0ac0",
+    "cv-50000000-384000-sb_cms_prefilter_area.map.summary": "c5fbd93ce9bf5db99cc1e9b02bc2b2519b3ca515b4059f9996ad39dcf76992df",
+    "cv-50000000-384000-sb_cms_prefilter_area.map.rpt": "213f4d457b6d36dde624bc91ebfb1c6d5c852d8002098576f4eb94be417b6b08",
+    "cv-28125000-192000-sources.json": "0b29eab4c1c86f52f4e58d4262287a33e57936487836e842b0090b8acbe0adce",
+    "cv-28125000-192000-quartus.log": "7abcfa594b2924a3d7fa25100ab07ce5f2003557c7d03f7639e7a2f505d91c2d",
+    "cv-28125000-192000-sb_cms_prefilter_area.map.summary": "1cbce084b7445d479b2e08c4669dcdae0a363954ea6399b5f0ec2b24ef08a6d4",
+    "cv-28125000-192000-sb_cms_prefilter_area.map.rpt": "613e7f02eab99d3c7f99f50e9fb98b8a5dc22c587f2c0df0ed20868e86fa2c6b",
+    "cv-28125000-384000-sources.json": "f8227ad6d28c71cb8931c06d31e85c228b030daf2bf6ba498e12c9ba57adbc89",
+    "cv-28125000-384000-quartus.log": "6db62acfd7607ede536a65483d49491f0cf9ef3e9aad6e97c41fc5560a142a2f",
+    "cv-28125000-384000-sb_cms_prefilter_area.map.summary": "ab2ef107f90f1393d5e4b82848e3af6191e93c110b2b22d2a4a6cfe13253c23b",
+    "cv-28125000-384000-sb_cms_prefilter_area.map.rpt": "3b6365a3f97946bfbade7d230c577f5d5afc55de02f04ccd705cb0c5ab1c500c",
+    "civ-50000000-192000-sources.json": "ac5ed2ffc910bb5fe44e5402531d7abc80c9bfae7cb1feeaeb26311f58ede4a1",
+    "civ-50000000-192000-quartus.log": "ebef64131c25472607145caa1491c8bd21e888aa8db872482fa9768d55f9c238",
+    "civ-50000000-192000-sb_cms_prefilter_area.map.summary": "cf7104fb55f7cf234fd3c11ea87ce00cb15deae90c81d04ce5ea8495cac2bfca",
+    "civ-50000000-192000-sb_cms_prefilter_area.map.rpt": "a25d5634a1e5be3b629403c84518d079c80bb3e1a17f4640478b1e720ec917a1",
+    "civ-50000000-384000-sources.json": "811d7bb10beb93398e3b69dc17daae49efe67256f8c8af41143819ea8c31bb87",
+    "civ-50000000-384000-quartus.log": "f134f1bd830b1b3fdd8d9bd65e5d986fd60607f0bd426673486389a73d2318ce",
+    "civ-50000000-384000-sb_cms_prefilter_area.map.summary": "c409d536212ed6664c1714dad8bd2b53060ebd8458c9c58458e7c987c79de8fe",
+    "civ-50000000-384000-sb_cms_prefilter_area.map.rpt": "96a780bf50f81b1ac3bd12e8a9daf502a76659d652ea6432f069a9cd02d97035",
+    "civ-28125000-192000-sources.json": "0b29eab4c1c86f52f4e58d4262287a33e57936487836e842b0090b8acbe0adce",
+    "civ-28125000-192000-quartus.log": "6a659c0fe346a16842042c9688c0bed3b951e82bd78992cfee1193250467d8f9",
+    "civ-28125000-192000-sb_cms_prefilter_area.map.summary": "e491c38cd4f3c4edf1ede4eef061c7b144d824e0f06b844a95f0c497de519ab8",
+    "civ-28125000-192000-sb_cms_prefilter_area.map.rpt": "255fb16e35f56022d173277608e5bb84f5cddb5f8fd5d38630d3644b404291da",
+    "civ-28125000-384000-sources.json": "f8227ad6d28c71cb8931c06d31e85c228b030daf2bf6ba498e12c9ba57adbc89",
+    "civ-28125000-384000-quartus.log": "0ad8ad7edee9c54cc16c36ac11e46b07cd5e144f35bf71b7f3dce1895e74b75f",
+    "civ-28125000-384000-sb_cms_prefilter_area.map.summary": "11a01cbee1b1d46bddd95de55eeda53e7f90f2f3bab69478444deb8eee24d8d0",
+    "civ-28125000-384000-sb_cms_prefilter_area.map.rpt": "eb09da2b2ba56ca9abeae6d1ad69fac945b53e75b8729554bb0f710596dc5bf3",
+    "area-inputs.json": "7138380a07bf4fe8ca216e69622f75b317d34d174d8972ea90b65ef598b06e72",
+    "hdl-dsp-50000000.log": "d85058243e642eb7cd68aca1e96f22a7d4c63452898dc6ebea038a298a0d44d4",
+    "hdl-dsp-28125000.log": "5397fc1ba071a690a57908398de1fba1800a15b9202698090833a2aace5158a4",
+    "hdl-dsp-12000000.log": "5412812f8d309f40a708ecf39fe32596a60894dfd37d7b0c05000c5f05603e99",
+    "hdl-bus.log": "a58776b5093f6287d49d3a8c9499d080b2768542f654e99c4d5ee6f6867f0e4b",
+    "hdl-negative-length.log": "cec9812997af2861f1e383a214fe1228737294e9286ad6322441127914283bc6",
+    "hdl-negative-irq.log": "7dfa886a8d71332bf7a39d6b7b307d6db784f3c8bc76cdffd9fa33ebf2882b0a",
+    "hdl.json": "b38f3b8b9a7bb47982732f23dd548dc61ba86d7deff44eb7853d1f45d74e1fc6"
+  },
+  "previous_sources_unchanged": true,
+  "original_reference_intact": true,
+  "documentation_sha256": "9da5390082f1b6b7d57b9fd7af0dffac0a6a5f99914521ec69ce820748dbd72b",
+  "packager_sha256": "8d4d294ee6ee73f27d0dbaed9947a4579438a718499eaefdb6b9270a0ca7ef52",
+  "plot_sha256": "12a9c009baae99ced82d9137bf89a93bbecd93556f01d9c0480926009a2aa0cc"
+}

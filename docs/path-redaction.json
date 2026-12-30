@@ -1,0 +1,87 @@
+{
+  "schema": "palim-path-redaction-v1",
+  "rule": "Absolute local paths in JSON string values were replaced by portable labels; path separators after a label are normalised to \"/\". Bytes outside those strings are unchanged.",
+  "labels": {
+    "<repo>": "this repository (including earlier local checkouts)",
+    "<pcs86>": "Palimbit/OlivettiPCS86 (formerly fpgaMach) checkout at 79f77377df80c7f696925c84900b86d018a3c4f9; earlier OPL2 stage, now rebuilt by tools/prepare_opl.py",
+    "<mister-core>": "Palimbit/OlivettiPCS86 MiSTer host core checkout used by stage_mister.py"
+  },
+  "note": "Hashes of these files embedded in other evidence refer to original_sha256. The original bytes remain in the private Git history.",
+  "files": {
+    "docs/adc-dynamic-validation.json": {
+      "original_sha256": "35ce0d3e8ae7b9f315151ee7879abbf7e75c15702633d7cac9ca981c856adcef",
+      "redacted_sha256": "84b88a7ec4021932549efc677db456b965fec2c98e13f9cbe4ce4573b11a92e9",
+      "replacements": 1
+    },
+    "docs/audio-aperture-validation.json": {
+      "original_sha256": "dafbe0210f772e4b21403b704bff114688a0c038a8483ad1bea1f35afa806ac0",
+      "redacted_sha256": "4f54908e1346f27860b77d63b7a02872cd6aba77d0443bbff7149b1b2bd1a6d5",
+      "replacements": 24
+    },
+    "docs/audio-chain-validation.json": {
+      "original_sha256": "594518ec5e943407044bf0c10dfd66072d3507d82c4d87e06b23573986244a9b",
+      "redacted_sha256": "7a7861e11b401bc7c3587ff541a87e68d610c00ba2e6c6d0993be6ede1fd8d3f",
+      "replacements": 24
+    },
+    "docs/audio-normalize-validation.json": {
+      "original_sha256": "ddd617a4dc836c4663b2b13051e4381bbf824141c88c54b24d930ce3fabed268",
+      "redacted_sha256": "b5015160cb90f0ffc6ec8be0b35c233c6e7eaa848b5041ceff63dbb94b37bf74",
+      "replacements": 24
+    },
+    "docs/audio-response-validation.json": {
+      "original_sha256": "59fdc560e178f4997afbe5de15d4531a3677013c1d1c607b49e3c04095b8bd39",
+      "redacted_sha256": "e869b2d2e423839d52aa682f70f798280dbf925b67c447d12e554c74b0b5efa6",
+      "replacements": 1
+    },
+    "docs/audio-transients-validation.json": {
+      "original_sha256": "a004a8e79d05cb90420c8a40ba3d84e6ebcb35730393324f4181fb15e064dc8d",
+      "redacted_sha256": "b6fc2a956f644f3c3d90fc6d2d65addacabd738c5f792c6ee80ed2aa37b6234f",
+      "replacements": 1
+    },
+    "docs/dos-probe-validation.json": {
+      "original_sha256": "1b2c43c81daac6b9439f9b83d24cdce9ca8b5ed5bdb3e35f2f5e013a8d83dea9",
+      "redacted_sha256": "d91f108c0fdb1a1ab71f541f5e32f3dadada2fd64ff37ac084487797e0ced92b",
+      "replacements": 15
+    },
+    "docs/envelopes-validation.json": {
+      "original_sha256": "5a9217897c60249800016721b409d628bd9c4e878bda6b2e11d34a436ac428a9",
+      "redacted_sha256": "0472bb7833ed1321af3553018b947220ad1092c08b9051ae3eed3917d256b935",
+      "replacements": 85
+    },
+    "docs/mic-input-validation.json": {
+      "original_sha256": "e148e674d7f4b1852c171dd244e077ed63eece128cb708dbd1d01ac85fdcf35c",
+      "redacted_sha256": "9299f1dc4042e0f7d6f82c6afd298c9134e423122aecd8a819dc4002cbb55d3a",
+      "replacements": 3
+    },
+    "docs/mister-timing-validation.json": {
+      "original_sha256": "b2d9134c92b04d675dbadd179b311e2afe5dd03809bdca564a3fe2124f6683f5",
+      "redacted_sha256": "10d78dba655cf9c92995433d9ea545ff538ca1322a7c5f99c374cf921c3eda5e",
+      "replacements": 506,
+      "published_sha256": "84dc79870222e8ead8503c4432f5c8ca91e928f7263a55212331315d4eb8ca5c",
+      "published_note": "Lists of files of the host machine removed after the redaction; see removed_lists in the record."
+    },
+    "docs/native-dsp-audio-validation.json": {
+      "original_sha256": "d6e3e47e671c4686cb19310b6f8450f400ea2297290f7988b2fbaca50ba1215e",
+      "redacted_sha256": "10d9c6b247012a4d51ef1d84b9243ba5b3ed3f52d1fc72b6770b5bcfbd4f18b9",
+      "replacements": 24
+    },
+    "docs/opl-alignment-validation.json": {
+      "original_sha256": "2a6c8c7b6287a25c38279e9d60fe2f90cc3e27e7275ebd92fb0405ada540b63a",
+      "redacted_sha256": "49df0996aacb8dfb65548a71bcfd5370c902f63e26795b72e8386662b2418167",
+      "replacements": 24
+    },
+    "docs/opl-validation.json": {
+      "original_sha256": "0510352b0d0e0948f2836cd601bd35bc77ce46f7a6f027a34145d1a5a58563f9",
+      "redacted_sha256": "7ab8f2237b43a4ec2fc18873fc9b76fc941bd96d9427c3a176d30c8c426117aa",
+      "replacements": 72
+    }
+  },
+  "not_distributed": {
+    "docs/mister-integration-validation.json": {
+      "original_sha256": "9827e1c5488ca66b196ceb3832af81eb3616ada09c41631a5f0c23cdc8469719",
+      "redacted_sha256": "0f97f9603d49dec60c5537b39a7fbf055def35876eb173e717c74c8fafd5e666",
+      "replacements": 477,
+      "reason": "Receipt of the first MiSTer fit, which did not meet timing. Superseded by docs/mister-timing-validation.json, which cites original_sha256."
+    }
+  }
+}

@@ -1,0 +1,1418 @@
+{
+  "result": "pass",
+  "source_hashes": {
+    "rtl/card/sb_cms_pair.sv": "ee6f3b41eeb6c133284eb2e0276bc6e4778916ed471c9d0eb271aaed63397523",
+    "reference/saa1099/saa1099.sv": "84a9025e1f9409c7ab9794d577b30244b69700e6861ec1ace49dbef846e1a95d",
+    "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+    "rtl/analog/sb_cms_prefilter.sv": "40d177f24670525a4003f81e78cf3364657a991a04710b2458cadef3314720a4",
+    "tests/sb_cms_complex_tb.sv": "fe82eae9cf45d33233220f84dc54590dcf69625f3f2d79037bec631b8af76dca",
+    "rtl/analog/sb_cms_prefilter_coeffs.svh": "1b6b7515dc32ec798a2bf8702b783ed2178f499f5342e006773aba39a8cbea59",
+    "tools/qualify_cms_complex.py": "6fe92186146b948a12735b2573760314d8aa990f73ff6a66753cccb9ea081ec6",
+    "tools/cms_prefilter_model.py": "620eef89127002826bc3e5b7ff0fa9d7b8bd3a90c17813a1ef1cd48a3284a404",
+    "tools/mixer_model.py": "f4e4d940b4e894b6f4bc6ed9e3794fbd6587b07d0108947196d6e09b49f0674f",
+    "tools/dac_switched_model.py": "6cb9558f93acc193c839ef77384c08bf66cf5916c6e70fee341a892e3f1d534b",
+    "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+    "tools/qualify_audio_aperture.py": "86880d33c8bb349f19e91a6f86fb694ca55cb815584647b91951f621fa9c958b",
+    "tools/build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0"
+  },
+  "runs": [
+    {
+      "name": "50000000-192000",
+      "result": "pass",
+      "clock_hz": 50000000,
+      "rate": 192000,
+      "analysis": {
+        "output_samples": 27906,
+        "fast_samples": 223248,
+        "raw_events": 6149,
+        "register_writes": 1048,
+        "exact_mean": true,
+        "exact_six_states": true,
+        "exact_source_mapping": true,
+        "integer_float_state_max_error_volts": 5.960464477539063e-08,
+        "continuous_temporal_errors": [
+          {
+            "max_error_volts": 1.321398512091343e-05,
+            "rms_error_volts": 1.2606909785977106e-06
+          },
+          {
+            "max_error_volts": 1.1093520112998023e-05,
+            "rms_error_volts": 1.1358126820712457e-06
+          }
+        ],
+        "stages": {
+          "single-tone": {
+            "stage": 0,
+            "outputs": 2048,
+            "fft_bin_hz": 96.7741935483871,
+            "band_error_rms_volts": [
+              6.467493768698642e-07,
+              0.0
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -108.4421622992623,
+              -400.0
+            ],
+            "reference_band_rms_volts": [
+              0.011842839323807626,
+              0.0
+            ],
+            "temporal_max_error_volts": [
+              5.128134301377388e-06,
+              0.0
+            ]
+          },
+          "twelve-tones": {
+            "stage": 1,
+            "outputs": 4097,
+            "fft_bin_hz": 47.60724026779073,
+            "band_error_rms_volts": [
+              1.076137710546107e-06,
+              8.924443146852958e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -104.01952566990062,
+              -105.64526013403032
+            ],
+            "reference_band_rms_volts": [
+              0.061484445946686624,
+              0.04881925146182116
+            ],
+            "temporal_max_error_volts": [
+              7.477271092223847e-06,
+              8.483972509201743e-06
+            ]
+          },
+          "noise-0": {
+            "stage": 2,
+            "outputs": 2048,
+            "fft_bin_hz": 96.7741935483871,
+            "band_error_rms_volts": [
+              8.713592676099175e-07,
+              8.713592676106044e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -105.85293758577194,
+              -105.85293758576509
+            ],
+            "reference_band_rms_volts": [
+              0.012217015241600435,
+              0.012217015241600744
+            ],
+            "temporal_max_error_volts": [
+              9.630075082686651e-06,
+              7.790041347335852e-06
+            ],
+            "raw_event_changes": 145
+          },
+          "noise-1": {
+            "stage": 3,
+            "outputs": 2048,
+            "fft_bin_hz": 96.7741935483871,
+            "band_error_rms_volts": [
+              4.780615232432195e-07,
+              4.780615232432195e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -111.06720685968406,
+              -111.06720685968406
+            ],
+            "reference_band_rms_volts": [
+              0.014541087778197695,
+              0.014541087778197695
+            ],
+            "temporal_max_error_volts": [
+              5.131979009472681e-06,
+              5.131979009472681e-06
+            ],
+            "raw_event_changes": 78
+          },
+          "noise-2": {
+            "stage": 4,
+            "outputs": 2048,
+            "fft_bin_hz": 96.7741935483871,
+            "band_error_rms_volts": [
+              3.101979750102735e-07,
+              3.101979750102735e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -114.82410351059285,
+              -114.82410351059285
+            ],
+            "reference_band_rms_volts": [
+              0.014756510678203279,
+              0.014756510678203279
+            ],
+            "temporal_max_error_volts": [
+              4.774568627201239e-06,
+              4.774568627201239e-06
+            ],
+            "raw_event_changes": 36
+          },
+          "noise-3": {
+            "stage": 5,
+            "outputs": 2048,
+            "fft_bin_hz": 96.7741935483871,
+            "band_error_rms_volts": [
+              4.6154206629575846e-07,
+              4.6154206629575846e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -111.3726568776164,
+              -111.3726568776164
+            ],
+            "reference_band_rms_volts": [
+              0.01280115386715809,
+              0.01280115386715809
+            ],
+            "temporal_max_error_volts": [
+              4.921662845071978e-06,
+              4.921662845071978e-06
+            ],
+            "raw_event_changes": 77
+          },
+          "tone-and-noise": {
+            "stage": 6,
+            "outputs": 4097,
+            "fft_bin_hz": 47.60724026779073,
+            "band_error_rms_volts": [
+              1.0830287788948393e-06,
+              1.0279892009207817e-06
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -103.96408273607781,
+              -104.41711163040759
+            ],
+            "reference_band_rms_volts": [
+              0.05100442279128694,
+              0.04021193423229767
+            ],
+            "temporal_max_error_volts": [
+              1.321398512091343e-05,
+              1.0538583868083262e-05
+            ]
+          },
+          "live-registers": {
+            "stage": 7,
+            "outputs": 8192,
+            "fft_bin_hz": 23.62204724409449,
+            "band_error_rms_volts": [
+              8.691624574470212e-07,
+              7.992029629735512e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -105.87486349509946,
+              -106.6037409717787
+            ],
+            "reference_band_rms_volts": [
+              0.03938114047563087,
+              0.04073444475383809
+            ],
+            "temporal_max_error_volts": [
+              1.0998005807824618e-05,
+              1.1093520112998023e-05
+            ]
+          },
+          "mute-decay": {
+            "stage": 8,
+            "outputs": 256,
+            "fft_bin_hz": 1000.0,
+            "band_error_rms_volts": [
+              2.3785901332390817e-08,
+              2.378428422024518e-08
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -137.13049041775383,
+              -137.13108095813
+            ],
+            "reference_band_rms_volts": [
+              9.544882939892326e-12,
+              5.894091218323451e-12
+            ],
+            "temporal_max_error_volts": [
+              4.430002619779105e-06,
+              3.4599718259781254e-06
+            ]
+          },
+          "resume": {
+            "stage": 9,
+            "outputs": 1024,
+            "fft_bin_hz": 200.0,
+            "band_error_rms_volts": [
+              5.367523369234386e-07,
+              7.09459423027982e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -110.06140379930218,
+              -107.6383314508862
+            ],
+            "reference_band_rms_volts": [
+              0.032585222956910555,
+              0.05207615404150946
+            ],
+            "temporal_max_error_volts": [
+              7.973489100189697e-06,
+              9.779467060813543e-06
+            ]
+          }
+        },
+        "worst_stage_band_error_db": -103.96408273607781,
+        "band_error_below_minus80": true,
+        "band_definition": "20 Hz to 18 kHz; Hann-windowed RMS estimate after first 64 outputs of each stage",
+        "normalization": "one public full-chip span = -1 equivalent V; reference dB magnitude is |branch DC gain| times 1 V",
+        "scope": "two unchanged native CMS models and ideal linear circuit; not silicon noise verification or physical gain calibration"
+      },
+      "stereo_fold": 0,
+      "reset_on_write": 0,
+      "artifact_hashes": {
+        "events.csv": "baf04d5bb82d094a9bd9acab546e134ca6d435927adedc054a810f18b4cc9093",
+        "fast.csv": "53172b17a669644932101cc45c5173f1db43a02ad403be9baf14d74d85e9a5aa",
+        "trace.csv": "6af9cab64449a768e5649bc4b180bd0f6ee39109f87f9e541e7f933a39a42656",
+        "markers.csv": "582927ce83f3c23646f98271ba9c0123c416cb747745135c7080e48cb3b6d774",
+        "writes.csv": "715e86cebe8d24aa4565d0721c7180c1ad619578bdefd1945affd82fdd529571",
+        "compile.log": "cbbdd2d90802302240f78d399ea0e3259c8cf01c76ab62dde4ba0b72a4bb708f",
+        "simulation.log": "b6c5e93e2bbe5a609549df57812482c129d178c66bca71a49c0d82c557916247"
+      }
+    },
+    {
+      "name": "50000000-384000",
+      "result": "pass",
+      "clock_hz": 50000000,
+      "rate": 384000,
+      "analysis": {
+        "output_samples": 27912,
+        "fast_samples": 111648,
+        "raw_events": 3230,
+        "register_writes": 1048,
+        "exact_mean": true,
+        "exact_six_states": true,
+        "exact_source_mapping": true,
+        "integer_float_state_max_error_volts": 5.960464477539063e-08,
+        "continuous_temporal_errors": [
+          {
+            "max_error_volts": 1.536476717305113e-05,
+            "rms_error_volts": 1.3212635247237441e-06
+          },
+          {
+            "max_error_volts": 1.2143334681066764e-05,
+            "rms_error_volts": 1.2042802512781236e-06
+          }
+        ],
+        "stages": {
+          "single-tone": {
+            "stage": 0,
+            "outputs": 2048,
+            "fft_bin_hz": 193.5483870967742,
+            "band_error_rms_volts": [
+              6.399564380245127e-07,
+              0.0
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -108.5338744289743,
+              -400.0
+            ],
+            "reference_band_rms_volts": [
+              0.01184283597009821,
+              0.0
+            ],
+            "temporal_max_error_volts": [
+              5.128134301377388e-06,
+              0.0
+            ]
+          },
+          "twelve-tones": {
+            "stage": 1,
+            "outputs": 4098,
+            "fft_bin_hz": 95.19087754090233,
+            "band_error_rms_volts": [
+              1.1922032242598797e-06,
+              9.430177994309455e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -103.12987683785846,
+              -105.16648487617215
+            ],
+            "reference_band_rms_volts": [
+              0.061779339194026645,
+              0.049058454700661384
+            ],
+            "temporal_max_error_volts": [
+              7.0349022097543346e-06,
+              8.48315705663516e-06
+            ]
+          },
+          "noise-0": {
+            "stage": 2,
+            "outputs": 2049,
+            "fft_bin_hz": 193.45088161209068,
+            "band_error_rms_volts": [
+              7.965709027830924e-07,
+              7.965709045469673e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -106.63239391008973,
+              -106.63239389085626
+            ],
+            "reference_band_rms_volts": [
+              0.011569178554522472,
+              0.011569178576080254
+            ],
+            "temporal_max_error_volts": [
+              1.2383708222513112e-05,
+              5.665500630422718e-06
+            ],
+            "raw_event_changes": 71
+          },
+          "noise-1": {
+            "stage": 3,
+            "outputs": 2049,
+            "fft_bin_hz": 193.45088161209068,
+            "band_error_rms_volts": [
+              5.337394433706498e-07,
+              5.337394433706498e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -110.11029671090185,
+              -110.11029671090185
+            ],
+            "reference_band_rms_volts": [
+              0.012174415308056722,
+              0.012174415308056722
+            ],
+            "temporal_max_error_volts": [
+              5.033353629406347e-06,
+              5.033353629406347e-06
+            ],
+            "raw_event_changes": 40
+          },
+          "noise-2": {
+            "stage": 4,
+            "outputs": 2049,
+            "fft_bin_hz": 193.45088161209068,
+            "band_error_rms_volts": [
+              2.66171714237144e-07,
+              2.66171714237144e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -116.15364464607339,
+              -116.15364464607339
+            ],
+            "reference_band_rms_volts": [
+              0.00904541949997365,
+              0.00904541949997365
+            ],
+            "temporal_max_error_volts": [
+              4.923517368703861e-06,
+              4.923517368703861e-06
+            ],
+            "raw_event_changes": 14
+          },
+          "noise-3": {
+            "stage": 5,
+            "outputs": 2049,
+            "fft_bin_hz": 193.45088161209068,
+            "band_error_rms_volts": [
+              4.806577642965642e-07,
+              4.806577642965642e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -111.02016343689898,
+              -111.02016343689898
+            ],
+            "reference_band_rms_volts": [
+              0.012144681756290892,
+              0.012144681756290892
+            ],
+            "temporal_max_error_volts": [
+              5.116448981407062e-06,
+              5.116448981407062e-06
+            ],
+            "raw_event_changes": 39
+          },
+          "tone-and-noise": {
+            "stage": 6,
+            "outputs": 4098,
+            "fft_bin_hz": 95.19087754090233,
+            "band_error_rms_volts": [
+              1.0711139363305565e-06,
+              1.1814134166609315e-06
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -104.06016927875355,
+              -103.20884470650043
+            ],
+            "reference_band_rms_volts": [
+              0.05157495144941643,
+              0.04217660923547466
+            ],
+            "temporal_max_error_volts": [
+              1.1145678005794468e-05,
+              1.0412216514377182e-05
+            ]
+          },
+          "live-registers": {
+            "stage": 7,
+            "outputs": 8192,
+            "fft_bin_hz": 47.24409448818898,
+            "band_error_rms_volts": [
+              9.753621565041637e-07,
+              9.126771839570604e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -104.87356465427582,
+              -105.45053880384211
+            ],
+            "reference_band_rms_volts": [
+              0.037857655950553,
+              0.04106888630981581
+            ],
+            "temporal_max_error_volts": [
+              1.2718786941619611e-05,
+              1.2143334681066764e-05
+            ]
+          },
+          "mute-decay": {
+            "stage": 8,
+            "outputs": 256,
+            "fft_bin_hz": 2000.0,
+            "band_error_rms_volts": [
+              2.5779209373719383e-08,
+              2.5913406609897225e-08
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -136.4314908027226,
+              -136.38639248530956
+            ],
+            "reference_band_rms_volts": [
+              1.5770614293996568e-07,
+              1.1961648620221198e-07
+            ],
+            "temporal_max_error_volts": [
+              3.5315085571557825e-06,
+              2.2178364649586e-06
+            ]
+          },
+          "resume": {
+            "stage": 9,
+            "outputs": 1024,
+            "fft_bin_hz": 400.0,
+            "band_error_rms_volts": [
+              5.275191948126511e-07,
+              5.126218769028305e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -110.2121173402111,
+              -110.46093995019241
+            ],
+            "reference_band_rms_volts": [
+              0.028769591042870895,
+              0.02978386998024827
+            ],
+            "temporal_max_error_volts": [
+              1.536476717305113e-05,
+              1.013667024947094e-05
+            ]
+          }
+        },
+        "worst_stage_band_error_db": -103.12987683785846,
+        "band_error_below_minus80": true,
+        "band_definition": "20 Hz to 18 kHz; Hann-windowed RMS estimate after first 64 outputs of each stage",
+        "normalization": "one public full-chip span = -1 equivalent V; reference dB magnitude is |branch DC gain| times 1 V",
+        "scope": "two unchanged native CMS models and ideal linear circuit; not silicon noise verification or physical gain calibration"
+      },
+      "stereo_fold": 0,
+      "reset_on_write": 0,
+      "artifact_hashes": {
+        "events.csv": "c04d849d203730068e802ec50787d156eb74fd766839bb76d91f492273fab07f",
+        "fast.csv": "2fedd3789c8a5970d2cf47f88c477972ec5b3c4405bd83640b649d262a949c15",
+        "trace.csv": "834f7478bd23836f9dd4c3a5984a81c574283a03e882e145109ab35693558f3f",
+        "markers.csv": "ac26f6d7b5b679d3dc0ca42dcb87ad85256ff32e78df962c7ff9201cccaa92c2",
+        "writes.csv": "83bf3502d625dd37ac3a54a5a4c652d835432a1a1e9214f5eb6bd9560413094a",
+        "compile.log": "7f4cd5f248ffe33d76bb95966369dbfcc3f92232b1e1be3da493d594ca89c96c",
+        "simulation.log": "873c312dffa37c7f2c46b47c66654383adac70fb7d552be50a672788dada63c7"
+      }
+    },
+    {
+      "name": "28125000-192000",
+      "result": "pass",
+      "clock_hz": 28125000,
+      "rate": 192000,
+      "analysis": {
+        "output_samples": 27908,
+        "fast_samples": 223264,
+        "raw_events": 6104,
+        "register_writes": 1048,
+        "exact_mean": true,
+        "exact_six_states": true,
+        "exact_source_mapping": true,
+        "integer_float_state_max_error_volts": 5.981982827141241e-08,
+        "continuous_temporal_errors": [
+          {
+            "max_error_volts": 1.706992792015194e-05,
+            "rms_error_volts": 1.3159286185860333e-06
+          },
+          {
+            "max_error_volts": 1.1021171749989178e-05,
+            "rms_error_volts": 1.181384599058061e-06
+          }
+        ],
+        "stages": {
+          "single-tone": {
+            "stage": 0,
+            "outputs": 2048,
+            "fft_bin_hz": 96.7741935483871,
+            "band_error_rms_volts": [
+              6.463030214609379e-07,
+              0.0
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -108.4481589533504,
+              -400.0
+            ],
+            "reference_band_rms_volts": [
+              0.011843030899801796,
+              0.0
+            ],
+            "temporal_max_error_volts": [
+              5.329490241220546e-06,
+              0.0
+            ]
+          },
+          "twelve-tones": {
+            "stage": 1,
+            "outputs": 4098,
+            "fft_bin_hz": 47.59543877045117,
+            "band_error_rms_volts": [
+              1.064918867668043e-06,
+              8.620801845286932e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -104.11055224429347,
+              -105.94592942499973
+            ],
+            "reference_band_rms_volts": [
+              0.061507342795643676,
+              0.048828902101629004
+            ],
+            "temporal_max_error_volts": [
+              9.210876922904898e-06,
+              7.673422922592488e-06
+            ]
+          },
+          "noise-0": {
+            "stage": 2,
+            "outputs": 2048,
+            "fft_bin_hz": 96.7741935483871,
+            "band_error_rms_volts": [
+              8.075367718821262e-07,
+              8.07536771886693e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -106.51363652982569,
+              -106.51363652977656
+            ],
+            "reference_band_rms_volts": [
+              0.012219275166211343,
+              0.012219275166211635
+            ],
+            "temporal_max_error_volts": [
+              8.744459574980268e-06,
+              8.906900001090512e-06
+            ],
+            "raw_event_changes": 145
+          },
+          "noise-1": {
+            "stage": 3,
+            "outputs": 2048,
+            "fft_bin_hz": 96.7741935483871,
+            "band_error_rms_volts": [
+              4.6995953993433375e-07,
+              4.6995953993433375e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -111.21567327877509,
+              -111.21567327877509
+            ],
+            "reference_band_rms_volts": [
+              0.014539082569154278,
+              0.014539082569154278
+            ],
+            "temporal_max_error_volts": [
+              5.380580817210658e-06,
+              5.380580817210658e-06
+            ],
+            "raw_event_changes": 78
+          },
+          "noise-2": {
+            "stage": 4,
+            "outputs": 2048,
+            "fft_bin_hz": 96.7741935483871,
+            "band_error_rms_volts": [
+              3.2597883875359693e-07,
+              3.2597883875359693e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -114.39309451201801,
+              -114.39309451201801
+            ],
+            "reference_band_rms_volts": [
+              0.014754288125970256,
+              0.014754288125970256
+            ],
+            "temporal_max_error_volts": [
+              4.614821754510528e-06,
+              4.614821754510528e-06
+            ],
+            "raw_event_changes": 36
+          },
+          "noise-3": {
+            "stage": 5,
+            "outputs": 2048,
+            "fft_bin_hz": 96.7741935483871,
+            "band_error_rms_volts": [
+              4.6046269668367224e-07,
+              4.6046269668367224e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -111.39299362638083,
+              -111.39299362638083
+            ],
+            "reference_band_rms_volts": [
+              0.012799669404817,
+              0.012799669404817
+            ],
+            "temporal_max_error_volts": [
+              5.391529718648275e-06,
+              5.391529718648275e-06
+            ],
+            "raw_event_changes": 77
+          },
+          "tone-and-noise": {
+            "stage": 6,
+            "outputs": 4098,
+            "fft_bin_hz": 47.59543877045117,
+            "band_error_rms_volts": [
+              1.1625085796107637e-06,
+              1.192852753331697e-06
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -103.34895934279206,
+              -103.1251459317271
+            ],
+            "reference_band_rms_volts": [
+              0.05076898460506972,
+              0.03975317328655919
+            ],
+            "temporal_max_error_volts": [
+              1.706992792015194e-05,
+              1.0869861907750189e-05
+            ]
+          },
+          "live-registers": {
+            "stage": 7,
+            "outputs": 8192,
+            "fft_bin_hz": 23.62204724409449,
+            "band_error_rms_volts": [
+              1.0010920778277227e-06,
+              8.896496988154629e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -104.6474021866443,
+              -105.67250195712134
+            ],
+            "reference_band_rms_volts": [
+              0.039361083402440496,
+              0.040593194070266375
+            ],
+            "temporal_max_error_volts": [
+              1.1345625586023367e-05,
+              1.1021171749989178e-05
+            ]
+          },
+          "mute-decay": {
+            "stage": 8,
+            "outputs": 256,
+            "fft_bin_hz": 1000.0,
+            "band_error_rms_volts": [
+              2.1623166754621174e-08,
+              2.1621617230294362e-08
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -137.9584967275049,
+              -137.9591191839521
+            ],
+            "reference_band_rms_volts": [
+              7.819657502163521e-12,
+              4.321133614049851e-12
+            ],
+            "temporal_max_error_volts": [
+              5.123537131335176e-06,
+              2.6441103627219964e-06
+            ]
+          },
+          "resume": {
+            "stage": 9,
+            "outputs": 1024,
+            "fft_bin_hz": 200.0,
+            "band_error_rms_volts": [
+              5.401449825213057e-07,
+              8.201128657487119e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -110.00667575382819,
+              -106.37941017705293
+            ],
+            "reference_band_rms_volts": [
+              0.044140093458005354,
+              0.05493304775284131
+            ],
+            "temporal_max_error_volts": [
+              8.565040868429826e-06,
+              1.0165287241431509e-05
+            ]
+          }
+        },
+        "worst_stage_band_error_db": -103.1251459317271,
+        "band_error_below_minus80": true,
+        "band_definition": "20 Hz to 18 kHz; Hann-windowed RMS estimate after first 64 outputs of each stage",
+        "normalization": "one public full-chip span = -1 equivalent V; reference dB magnitude is |branch DC gain| times 1 V",
+        "scope": "two unchanged native CMS models and ideal linear circuit; not silicon noise verification or physical gain calibration"
+      },
+      "stereo_fold": 0,
+      "reset_on_write": 0,
+      "artifact_hashes": {
+        "events.csv": "bf18ff189aad8c2d6811a2663ae0f390a87a54c5e0e65e5b8d9cdb80303e6161",
+        "fast.csv": "3b4cf6cfe8ed78f45b281e79b384e353d330aa6944d48e2a36d0ef6113b1ac5b",
+        "trace.csv": "752a4135d25ec35327d33478717ac31f82500d189387b4e01c2d62680979db9e",
+        "markers.csv": "516aad1fafa9f40ec59ee91bc7c3c826d91ddcb7fadc2c4b75f58fa256ba9efc",
+        "writes.csv": "f2340665119e4cd2dde88e80cf4f9c7a6e464c133a745641cf5be334db6a783a",
+        "compile.log": "9bc899cd2d18ba80929daaf36b09c9e74ef018f4c299a3e51a7463ea04f8ad3c",
+        "simulation.log": "e0ad80d1c78b99b862e55b4a82769378e541d58635190b9a72544b86d2457fd3"
+      }
+    },
+    {
+      "name": "28125000-384000",
+      "result": "pass",
+      "clock_hz": 28125000,
+      "rate": 384000,
+      "analysis": {
+        "output_samples": 27918,
+        "fast_samples": 111672,
+        "raw_events": 3226,
+        "register_writes": 1048,
+        "exact_mean": true,
+        "exact_six_states": true,
+        "exact_source_mapping": true,
+        "integer_float_state_max_error_volts": 5.587935447692871e-08,
+        "continuous_temporal_errors": [
+          {
+            "max_error_volts": 2.0538043194226474e-05,
+            "rms_error_volts": 1.3670634209658425e-06
+          },
+          {
+            "max_error_volts": 1.0558117924479998e-05,
+            "rms_error_volts": 1.179857644659191e-06
+          }
+        ],
+        "stages": {
+          "single-tone": {
+            "stage": 0,
+            "outputs": 2048,
+            "fft_bin_hz": 193.5483870967742,
+            "band_error_rms_volts": [
+              6.537429596124326e-07,
+              0.0
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -108.34874218174264,
+              -400.0
+            ],
+            "reference_band_rms_volts": [
+              0.011843054849597042,
+              0.0
+            ],
+            "temporal_max_error_volts": [
+              5.384187478962247e-06,
+              0.0
+            ]
+          },
+          "twelve-tones": {
+            "stage": 1,
+            "outputs": 4101,
+            "fft_bin_hz": 95.12013871686896,
+            "band_error_rms_volts": [
+              1.1340573935898754e-06,
+              9.78682865071673e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -103.56418199129914,
+              -104.84404298452378
+            ],
+            "reference_band_rms_volts": [
+              0.061782109674731515,
+              0.04905445255790258
+            ],
+            "temporal_max_error_volts": [
+              8.680761488744082e-06,
+              7.099497734947002e-06
+            ]
+          },
+          "noise-0": {
+            "stage": 2,
+            "outputs": 2049,
+            "fft_bin_hz": 193.45088161209068,
+            "band_error_rms_volts": [
+              8.109710892316194e-07,
+              8.109710745716834e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -106.47677523682074,
+              -106.47677539383568
+            ],
+            "reference_band_rms_volts": [
+              0.011568061148170636,
+              0.011568061178647985
+            ],
+            "temporal_max_error_volts": [
+              2.0538043194226474e-05,
+              6.004440776821718e-06
+            ],
+            "raw_event_changes": 71
+          },
+          "noise-1": {
+            "stage": 3,
+            "outputs": 2049,
+            "fft_bin_hz": 193.45088161209068,
+            "band_error_rms_volts": [
+              5.17876447637944e-07,
+              5.17876447637944e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -110.37235947222776,
+              -110.37235947222776
+            ],
+            "reference_band_rms_volts": [
+              0.012184585041527394,
+              0.012184585041527394
+            ],
+            "temporal_max_error_volts": [
+              5.223203166366977e-06,
+              5.223203166366977e-06
+            ],
+            "raw_event_changes": 40
+          },
+          "noise-2": {
+            "stage": 4,
+            "outputs": 2049,
+            "fft_bin_hz": 193.45088161209068,
+            "band_error_rms_volts": [
+              2.4902678042578675e-07,
+              2.4902678042578675e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -116.73196160264722,
+              -116.73196160264722
+            ],
+            "reference_band_rms_volts": [
+              0.00903707978493344,
+              0.00903707978493344
+            ],
+            "temporal_max_error_volts": [
+              4.806696350112549e-06,
+              4.806696350112549e-06
+            ],
+            "raw_event_changes": 14
+          },
+          "noise-3": {
+            "stage": 5,
+            "outputs": 2049,
+            "fft_bin_hz": 193.45088161209068,
+            "band_error_rms_volts": [
+              4.984547806900384e-07,
+              4.984547806900384e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -110.70436736472315,
+              -110.70436736472315
+            ],
+            "reference_band_rms_volts": [
+              0.012147781078285,
+              0.012147781078285
+            ],
+            "temporal_max_error_volts": [
+              5.081722972796119e-06,
+              5.081722972796119e-06
+            ],
+            "raw_event_changes": 39
+          },
+          "tone-and-noise": {
+            "stage": 6,
+            "outputs": 4101,
+            "fft_bin_hz": 95.12013871686896,
+            "band_error_rms_volts": [
+              1.1089999628598515e-06,
+              1.143998753831249e-06
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -103.75825204626159,
+              -103.48837165083353
+            ],
+            "reference_band_rms_volts": [
+              0.05159418774623936,
+              0.04220859266289833
+            ],
+            "temporal_max_error_volts": [
+              1.1116037788083677e-05,
+              8.880656226811778e-06
+            ]
+          },
+          "live-registers": {
+            "stage": 7,
+            "outputs": 8192,
+            "fft_bin_hz": 47.24409448818898,
+            "band_error_rms_volts": [
+              9.866219758922914e-07,
+              9.09852910128512e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -104.77386698527921,
+              -105.4774589084797
+            ],
+            "reference_band_rms_volts": [
+              0.0415805778390997,
+              0.04310895765775077
+            ],
+            "temporal_max_error_volts": [
+              1.901721064567069e-05,
+              1.0558117924479998e-05
+            ]
+          },
+          "mute-decay": {
+            "stage": 8,
+            "outputs": 256,
+            "fft_bin_hz": 2000.0,
+            "band_error_rms_volts": [
+              2.333115083601319e-08,
+              2.3598385718849355e-08
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -137.29815945035682,
+              -137.19923676927155
+            ],
+            "reference_band_rms_volts": [
+              1.498619499470707e-07,
+              1.127829737489208e-07
+            ],
+            "temporal_max_error_volts": [
+              6.978550747466228e-06,
+              5.343508829212806e-06
+            ]
+          },
+          "resume": {
+            "stage": 9,
+            "outputs": 1024,
+            "fft_bin_hz": 400.0,
+            "band_error_rms_volts": [
+              6.440744151511194e-07,
+              5.533969354621532e-07
+            ],
+            "band_error_db_one_chip_dc_span": [
+              -108.47816172176749,
+              -109.79614768184433
+            ],
+            "reference_band_rms_volts": [
+              0.03879583156374294,
+              0.031259673649752455
+            ],
+            "temporal_max_error_volts": [
+              7.896880041732704e-06,
+              6.899718824680216e-06
+            ]
+          }
+        },
+        "worst_stage_band_error_db": -103.48837165083353,
+        "band_error_below_minus80": true,
+        "band_definition": "20 Hz to 18 kHz; Hann-windowed RMS estimate after first 64 outputs of each stage",
+        "normalization": "one public full-chip span = -1 equivalent V; reference dB magnitude is |branch DC gain| times 1 V",
+        "scope": "two unchanged native CMS models and ideal linear circuit; not silicon noise verification or physical gain calibration"
+      },
+      "stereo_fold": 0,
+      "reset_on_write": 0,
+      "artifact_hashes": {
+        "events.csv": "f7adbffb242e1cfde3861636e18a8418bcb665c0b9695f623d05219568234df6",
+        "fast.csv": "e134e4273eff04cf465e8e5a1434f4fe01424804e2e8b8ea3a844728b24e4e08",
+        "trace.csv": "c153671e7b9fc88a955ae5e5451b5d1de9224931495a0b4251daac73acba02d4",
+        "markers.csv": "df5e60d0ea4f2e940d6649276d38d647197ff1bf1d3d84ee19ef53682ef0db8f",
+        "writes.csv": "57024eb624a1060c6cc61e4bf07939a1985149f9f7d8c1e3c4814a3f4635e105",
+        "compile.log": "26cd4b5f3fda223a7ebbb42125e32de4ee48d28a3b914f2f36641f2562145ad0",
+        "simulation.log": "1e21cae797d643cb89aded9bbac59862a2e47b87b0f2b5127e4c8e94940ef82a"
+      }
+    },
+    {
+      "name": "negative-stereo-fold",
+      "result": "rejected",
+      "assertion": "two-chip stereo source mapping",
+      "stereo_fold": 1,
+      "reset_on_write": 0,
+      "artifact_hashes": {
+        "events.csv": "ecb9228f717e25ccbc818efa96643aa50a5e8fc506989cdb51362bf4363ef223",
+        "fast.csv": "228f72d330e5649daa6771e6a7953d1eca5894f3a9c58ad352ab25580e2cdd4a",
+        "trace.csv": "4d96ba91a91d9d10e9b17feb80d075aadfbf953e849580b88a9a96fb1bcda1eb",
+        "markers.csv": "ac26f6d7b5b679d3dc0ca42dcb87ad85256ff32e78df962c7ff9201cccaa92c2",
+        "writes.csv": "83bf3502d625dd37ac3a54a5a4c652d835432a1a1e9214f5eb6bd9560413094a",
+        "compile.log": "8bd6af1323f7c78e6c032276df0c4f527af7bfc35269b50b813bc8a21d8d0e39",
+        "simulation.log": "d6f3965ee113e560ab06dec6c6b1a73c96233f47cefec1ae52e803cc41ccb3b6",
+        "analysis.log": "b4f053d6064d44f18e3b0ee94c80d6c47d7cd80b632b99eb45fc885b6d3552fa"
+      }
+    },
+    {
+      "name": "negative-reset-on-write",
+      "result": "rejected",
+      "assertion": "continuous branch cadence under register writes",
+      "stereo_fold": 0,
+      "reset_on_write": 1,
+      "artifact_hashes": {
+        "events.csv": "ad7dd69fb2f11c0e777d1c3d4a80f9c07ff877e653775d4313e573b6453760a3",
+        "fast.csv": "d842564b230506912b052c0879962c557450c0962687a08fbfc04adbc9ce0dc1",
+        "trace.csv": "de9c1ac2030300aef093fa6a90580268b111d88b83588372705ec83cd9ca1e01",
+        "markers.csv": "ba05434efa4dd3b25f38d514934191d80123ba872a8bbf78e82610724409a790",
+        "writes.csv": "c84eaa893d424e98bb42813095bc186a7976c09230eaa3330b9d7d9ab85be623",
+        "compile.log": "6413281af76866537481632f7e48d864776145f408a9b5d26cc1858820466d39",
+        "simulation.log": "06f54a666a4352435adbbabde1a4cd0db8d25770df01016395cc3b11ed37aeba"
+      }
+    },
+    {
+      "name": "negative-comparator",
+      "result": "rejected",
+      "assertion": "reduced CMS data and phase",
+      "artifact_hashes": {
+        "trace.csv": "11a548ca095c75c5b2b9db252abb6d81795820d1fd9397618090e9720eb19da0",
+        "analysis.log": "6553437bb36e24c56869f74df868128cb6102d05375608318c2f34d4eb4d9bfb"
+      }
+    }
+  ],
+  "rtl_changed": false,
+  "area_rerun": false,
+  "scope": "expanded isolated CMS test coverage; no full machine, new calibration or verified silicon oracle",
+  "board_test": false,
+  "firmware_used": false,
+  "total_outputs": 111644,
+  "total_fast_windows": 669832,
+  "total_register_writes": 4192,
+  "worst_stage_band_error_db": -103.1251459317271,
+  "evidence_hashes": {
+    "50000000-192000-events.csv": "baf04d5bb82d094a9bd9acab546e134ca6d435927adedc054a810f18b4cc9093",
+    "50000000-192000-fast.csv": "53172b17a669644932101cc45c5173f1db43a02ad403be9baf14d74d85e9a5aa",
+    "50000000-192000-trace.csv": "6af9cab64449a768e5649bc4b180bd0f6ee39109f87f9e541e7f933a39a42656",
+    "50000000-192000-markers.csv": "582927ce83f3c23646f98271ba9c0123c416cb747745135c7080e48cb3b6d774",
+    "50000000-192000-writes.csv": "715e86cebe8d24aa4565d0721c7180c1ad619578bdefd1945affd82fdd529571",
+    "50000000-192000-compile.log": "cbbdd2d90802302240f78d399ea0e3259c8cf01c76ab62dde4ba0b72a4bb708f",
+    "50000000-192000-simulation.log": "b6c5e93e2bbe5a609549df57812482c129d178c66bca71a49c0d82c557916247",
+    "50000000-384000-events.csv": "c04d849d203730068e802ec50787d156eb74fd766839bb76d91f492273fab07f",
+    "50000000-384000-fast.csv": "2fedd3789c8a5970d2cf47f88c477972ec5b3c4405bd83640b649d262a949c15",
+    "50000000-384000-trace.csv": "834f7478bd23836f9dd4c3a5984a81c574283a03e882e145109ab35693558f3f",
+    "50000000-384000-markers.csv": "ac26f6d7b5b679d3dc0ca42dcb87ad85256ff32e78df962c7ff9201cccaa92c2",
+    "50000000-384000-writes.csv": "83bf3502d625dd37ac3a54a5a4c652d835432a1a1e9214f5eb6bd9560413094a",
+    "50000000-384000-compile.log": "7f4cd5f248ffe33d76bb95966369dbfcc3f92232b1e1be3da493d594ca89c96c",
+    "50000000-384000-simulation.log": "873c312dffa37c7f2c46b47c66654383adac70fb7d552be50a672788dada63c7",
+    "28125000-192000-events.csv": "bf18ff189aad8c2d6811a2663ae0f390a87a54c5e0e65e5b8d9cdb80303e6161",
+    "28125000-192000-fast.csv": "3b4cf6cfe8ed78f45b281e79b384e353d330aa6944d48e2a36d0ef6113b1ac5b",
+    "28125000-192000-trace.csv": "752a4135d25ec35327d33478717ac31f82500d189387b4e01c2d62680979db9e",
+    "28125000-192000-markers.csv": "516aad1fafa9f40ec59ee91bc7c3c826d91ddcb7fadc2c4b75f58fa256ba9efc",
+    "28125000-192000-writes.csv": "f2340665119e4cd2dde88e80cf4f9c7a6e464c133a745641cf5be334db6a783a",
+    "28125000-192000-compile.log": "9bc899cd2d18ba80929daaf36b09c9e74ef018f4c299a3e51a7463ea04f8ad3c",
+    "28125000-192000-simulation.log": "e0ad80d1c78b99b862e55b4a82769378e541d58635190b9a72544b86d2457fd3",
+    "28125000-384000-events.csv": "f7adbffb242e1cfde3861636e18a8418bcb665c0b9695f623d05219568234df6",
+    "28125000-384000-fast.csv": "e134e4273eff04cf465e8e5a1434f4fe01424804e2e8b8ea3a844728b24e4e08",
+    "28125000-384000-trace.csv": "c153671e7b9fc88a955ae5e5451b5d1de9224931495a0b4251daac73acba02d4",
+    "28125000-384000-markers.csv": "df5e60d0ea4f2e940d6649276d38d647197ff1bf1d3d84ee19ef53682ef0db8f",
+    "28125000-384000-writes.csv": "57024eb624a1060c6cc61e4bf07939a1985149f9f7d8c1e3c4814a3f4635e105",
+    "28125000-384000-compile.log": "26cd4b5f3fda223a7ebbb42125e32de4ee48d28a3b914f2f36641f2562145ad0",
+    "28125000-384000-simulation.log": "1e21cae797d643cb89aded9bbac59862a2e47b87b0f2b5127e4c8e94940ef82a",
+    "negative-stereo-fold-events.csv": "ecb9228f717e25ccbc818efa96643aa50a5e8fc506989cdb51362bf4363ef223",
+    "negative-stereo-fold-fast.csv": "228f72d330e5649daa6771e6a7953d1eca5894f3a9c58ad352ab25580e2cdd4a",
+    "negative-stereo-fold-trace.csv": "4d96ba91a91d9d10e9b17feb80d075aadfbf953e849580b88a9a96fb1bcda1eb",
+    "negative-stereo-fold-markers.csv": "ac26f6d7b5b679d3dc0ca42dcb87ad85256ff32e78df962c7ff9201cccaa92c2",
+    "negative-stereo-fold-writes.csv": "83bf3502d625dd37ac3a54a5a4c652d835432a1a1e9214f5eb6bd9560413094a",
+    "negative-stereo-fold-compile.log": "8bd6af1323f7c78e6c032276df0c4f527af7bfc35269b50b813bc8a21d8d0e39",
+    "negative-stereo-fold-simulation.log": "d6f3965ee113e560ab06dec6c6b1a73c96233f47cefec1ae52e803cc41ccb3b6",
+    "negative-stereo-fold-analysis.log": "b4f053d6064d44f18e3b0ee94c80d6c47d7cd80b632b99eb45fc885b6d3552fa",
+    "negative-reset-on-write-events.csv": "ad7dd69fb2f11c0e777d1c3d4a80f9c07ff877e653775d4313e573b6453760a3",
+    "negative-reset-on-write-fast.csv": "d842564b230506912b052c0879962c557450c0962687a08fbfc04adbc9ce0dc1",
+    "negative-reset-on-write-trace.csv": "de9c1ac2030300aef093fa6a90580268b111d88b83588372705ec83cd9ca1e01",
+    "negative-reset-on-write-markers.csv": "ba05434efa4dd3b25f38d514934191d80123ba872a8bbf78e82610724409a790",
+    "negative-reset-on-write-writes.csv": "c84eaa893d424e98bb42813095bc186a7976c09230eaa3330b9d7d9ab85be623",
+    "negative-reset-on-write-compile.log": "6413281af76866537481632f7e48d864776145f408a9b5d26cc1858820466d39",
+    "negative-reset-on-write-simulation.log": "06f54a666a4352435adbbabde1a4cd0db8d25770df01016395cc3b11ed37aeba",
+    "negative-comparator-trace.csv": "11a548ca095c75c5b2b9db252abb6d81795820d1fd9397618090e9720eb19da0",
+    "negative-comparator-analysis.log": "6553437bb36e24c56869f74df868128cb6102d05375608318c2f34d4eb4d9bfb",
+    "suite-inputs.json": "f0438ba81ace40e3ae186d891f772c06af87b95e408bb5f942f418b38460030f",
+    "suite-result.json": "6d80076b23a4543546131b8ef1662a0c4631c8aad26ad21a08737625eaa542d0",
+    "hdl-dsp-50000000.log": "8fff64493ffde17f7552c802020aabac724bdce8826ec7e5a9460fffd7c4b376",
+    "hdl-dsp-28125000.log": "ec7a76a554768cecc6f4644a29e4287bbb902e7c74f3385426b7126496f3c7b8",
+    "hdl-dsp-12000000.log": "ce98a86e3719413a647936c9770fe1940ec1c77bbfa2042c26bbd51a0200e1ea",
+    "hdl-bus.log": "9ab0d4dcb784dbcfd41912314090e7657aec1fc0eab7e3140e408a376079be78",
+    "hdl-negative-length.log": "cec9812997af2861f1e383a214fe1228737294e9286ad6322441127914283bc6",
+    "hdl-negative-irq.log": "7dfa886a8d71332bf7a39d6b7b307d6db784f3c8bc76cdffd9fa33ebf2882b0a",
+    "hdl.json": "b38f3b8b9a7bb47982732f23dd548dc61ba86d7deff44eb7853d1f45d74e1fc6"
+  },
+  "hdl_regression": {
+    "result": "pass",
+    "tests": [
+      {
+        "name": "dsp-50000000",
+        "clock_hz": 50000000,
+        "result": "pass",
+        "summary": "PASS DSP clock=50000000 checks=196734 samples=65549"
+      },
+      {
+        "name": "dsp-28125000",
+        "clock_hz": 28125000,
+        "result": "pass",
+        "summary": "PASS DSP clock=28125000 checks=196734 samples=65549"
+      },
+      {
+        "name": "dsp-12000000",
+        "clock_hz": 12000000,
+        "result": "pass",
+        "summary": "PASS DSP clock=12000000 checks=196734 samples=65549"
+      },
+      {
+        "name": "bus",
+        "clock_hz": null,
+        "result": "pass",
+        "summary": "PASS BYTE BUS: reset, response, stalls, absent card, OPL passthrough, aliases"
+      },
+      {
+        "name": "negative-length",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "summary": "REJECTED negative-length: middle DMA byte"
+      },
+      {
+        "name": "negative-irq",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "summary": "REJECTED negative-irq: reading data does not acknowledge IRQ"
+      }
+    ],
+    "physical_board": false,
+    "provenance": "No third-party HDL, firmware, DOS executables or audio assets",
+    "sources": {
+      "rtl\\sb_dsp.sv": "274b26a8651ebe1ce605ff5c571618b5ab1cc94e5f5f1550ac54c086f1c1cd07",
+      "rtl\\sb_byte_bus.sv": "5bf3798ffb9f0378cdfbb2ce878f8aefd1fbe6a912caf443d123b9fbd25be4b1",
+      "tests\\sb_dsp_tb.sv": "cbea9a63395981e127911bc7c1fd014c825f5b181ea86f35487dabcadd6a2bd8",
+      "tests\\sb_byte_bus_tb.sv": "e31d100b6a354ae38c5e89243d85052cf954d119d85919312dd30988693e0bbc",
+      "tools\\simulate.py": "9d74b9e710497e9884d3cb3dc4cef20876cacdf1fff9ff9a0cf1b61c58eb9cee",
+      "tools\\build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0"
+    }
+  },
+  "previous_sources_unchanged": true,
+  "reference_intact": true,
+  "reused_area": {
+    "cv-50000000-192000": {
+      "logic": 940,
+      "registers": 1010,
+      "multipliers": 6,
+      "memory_bits": 0,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_cms_prefilter.sv": "40d177f24670525a4003f81e78cf3364657a991a04710b2458cadef3314720a4",
+          "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+          "rtl/analog/sb_cms_prefilter_coeffs.svh": "1b6b7515dc32ec798a2bf8702b783ed2178f499f5342e006773aba39a8cbea59",
+          "synth/cms_prefilter_area.tcl": "5140d5d75d53ac5f99749fd54a9ec076765b24862ef12c52b1db3bef374d11be",
+          "tools/cms_prefilter_model.py": "620eef89127002826bc3e5b7ff0fa9d7b8bd3a90c17813a1ef1cd48a3284a404",
+          "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+          "tools/synthesize_cms_prefilter.py": "e9fe1807800f8f8c5564f686d982b6810949d42c821e076dac6bcfc5e27fbbb1"
+        },
+        "top": "sb_cms_prefilter",
+        "clock_hz": 50000000,
+        "output_hz": 192000,
+        "fast_hz": 1536000,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "scope": "isolated stereo CMS branch including fast averaging; no synthesizer or other audio branch"
+      }
+    },
+    "cv-50000000-384000": {
+      "logic": 940,
+      "registers": 1009,
+      "multipliers": 6,
+      "memory_bits": 0,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_cms_prefilter.sv": "40d177f24670525a4003f81e78cf3364657a991a04710b2458cadef3314720a4",
+          "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+          "rtl/analog/sb_cms_prefilter_coeffs.svh": "1b6b7515dc32ec798a2bf8702b783ed2178f499f5342e006773aba39a8cbea59",
+          "synth/cms_prefilter_area.tcl": "5140d5d75d53ac5f99749fd54a9ec076765b24862ef12c52b1db3bef374d11be",
+          "tools/cms_prefilter_model.py": "620eef89127002826bc3e5b7ff0fa9d7b8bd3a90c17813a1ef1cd48a3284a404",
+          "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+          "tools/synthesize_cms_prefilter.py": "e9fe1807800f8f8c5564f686d982b6810949d42c821e076dac6bcfc5e27fbbb1"
+        },
+        "top": "sb_cms_prefilter",
+        "clock_hz": 50000000,
+        "output_hz": 384000,
+        "fast_hz": 1536000,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "scope": "isolated stereo CMS branch including fast averaging; no synthesizer or other audio branch"
+      }
+    },
+    "cv-28125000-192000": {
+      "logic": 926,
+      "registers": 1005,
+      "multipliers": 6,
+      "memory_bits": 0,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_cms_prefilter.sv": "40d177f24670525a4003f81e78cf3364657a991a04710b2458cadef3314720a4",
+          "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+          "rtl/analog/sb_cms_prefilter_coeffs.svh": "1b6b7515dc32ec798a2bf8702b783ed2178f499f5342e006773aba39a8cbea59",
+          "synth/cms_prefilter_area.tcl": "5140d5d75d53ac5f99749fd54a9ec076765b24862ef12c52b1db3bef374d11be",
+          "tools/cms_prefilter_model.py": "620eef89127002826bc3e5b7ff0fa9d7b8bd3a90c17813a1ef1cd48a3284a404",
+          "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+          "tools/synthesize_cms_prefilter.py": "e9fe1807800f8f8c5564f686d982b6810949d42c821e076dac6bcfc5e27fbbb1"
+        },
+        "top": "sb_cms_prefilter",
+        "clock_hz": 28125000,
+        "output_hz": 192000,
+        "fast_hz": 1536000,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "scope": "isolated stereo CMS branch including fast averaging; no synthesizer or other audio branch"
+      }
+    },
+    "cv-28125000-384000": {
+      "logic": 925,
+      "registers": 1004,
+      "multipliers": 6,
+      "memory_bits": 0,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_cms_prefilter.sv": "40d177f24670525a4003f81e78cf3364657a991a04710b2458cadef3314720a4",
+          "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+          "rtl/analog/sb_cms_prefilter_coeffs.svh": "1b6b7515dc32ec798a2bf8702b783ed2178f499f5342e006773aba39a8cbea59",
+          "synth/cms_prefilter_area.tcl": "5140d5d75d53ac5f99749fd54a9ec076765b24862ef12c52b1db3bef374d11be",
+          "tools/cms_prefilter_model.py": "620eef89127002826bc3e5b7ff0fa9d7b8bd3a90c17813a1ef1cd48a3284a404",
+          "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+          "tools/synthesize_cms_prefilter.py": "e9fe1807800f8f8c5564f686d982b6810949d42c821e076dac6bcfc5e27fbbb1"
+        },
+        "top": "sb_cms_prefilter",
+        "clock_hz": 28125000,
+        "output_hz": 384000,
+        "fast_hz": 1536000,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "scope": "isolated stereo CMS branch including fast averaging; no synthesizer or other audio branch"
+      }
+    },
+    "civ-50000000-192000": {
+      "logic": 2861,
+      "registers": 1010,
+      "multipliers": 16,
+      "memory_bits": 0,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_cms_prefilter.sv": "40d177f24670525a4003f81e78cf3364657a991a04710b2458cadef3314720a4",
+          "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+          "rtl/analog/sb_cms_prefilter_coeffs.svh": "1b6b7515dc32ec798a2bf8702b783ed2178f499f5342e006773aba39a8cbea59",
+          "synth/cms_prefilter_area.tcl": "5140d5d75d53ac5f99749fd54a9ec076765b24862ef12c52b1db3bef374d11be",
+          "tools/cms_prefilter_model.py": "620eef89127002826bc3e5b7ff0fa9d7b8bd3a90c17813a1ef1cd48a3284a404",
+          "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+          "tools/synthesize_cms_prefilter.py": "e9fe1807800f8f8c5564f686d982b6810949d42c821e076dac6bcfc5e27fbbb1"
+        },
+        "top": "sb_cms_prefilter",
+        "clock_hz": 50000000,
+        "output_hz": 192000,
+        "fast_hz": 1536000,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "scope": "isolated stereo CMS branch including fast averaging; no synthesizer or other audio branch"
+      }
+    },
+    "civ-50000000-384000": {
+      "logic": 2866,
+      "registers": 1009,
+      "multipliers": 16,
+      "memory_bits": 0,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_cms_prefilter.sv": "40d177f24670525a4003f81e78cf3364657a991a04710b2458cadef3314720a4",
+          "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+          "rtl/analog/sb_cms_prefilter_coeffs.svh": "1b6b7515dc32ec798a2bf8702b783ed2178f499f5342e006773aba39a8cbea59",
+          "synth/cms_prefilter_area.tcl": "5140d5d75d53ac5f99749fd54a9ec076765b24862ef12c52b1db3bef374d11be",
+          "tools/cms_prefilter_model.py": "620eef89127002826bc3e5b7ff0fa9d7b8bd3a90c17813a1ef1cd48a3284a404",
+          "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+          "tools/synthesize_cms_prefilter.py": "e9fe1807800f8f8c5564f686d982b6810949d42c821e076dac6bcfc5e27fbbb1"
+        },
+        "top": "sb_cms_prefilter",
+        "clock_hz": 50000000,
+        "output_hz": 384000,
+        "fast_hz": 1536000,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "scope": "isolated stereo CMS branch including fast averaging; no synthesizer or other audio branch"
+      }
+    },
+    "civ-28125000-192000": {
+      "logic": 2831,
+      "registers": 1005,
+      "multipliers": 16,
+      "memory_bits": 0,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_cms_prefilter.sv": "40d177f24670525a4003f81e78cf3364657a991a04710b2458cadef3314720a4",
+          "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+          "rtl/analog/sb_cms_prefilter_coeffs.svh": "1b6b7515dc32ec798a2bf8702b783ed2178f499f5342e006773aba39a8cbea59",
+          "synth/cms_prefilter_area.tcl": "5140d5d75d53ac5f99749fd54a9ec076765b24862ef12c52b1db3bef374d11be",
+          "tools/cms_prefilter_model.py": "620eef89127002826bc3e5b7ff0fa9d7b8bd3a90c17813a1ef1cd48a3284a404",
+          "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+          "tools/synthesize_cms_prefilter.py": "e9fe1807800f8f8c5564f686d982b6810949d42c821e076dac6bcfc5e27fbbb1"
+        },
+        "top": "sb_cms_prefilter",
+        "clock_hz": 28125000,
+        "output_hz": 192000,
+        "fast_hz": 1536000,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "scope": "isolated stereo CMS branch including fast averaging; no synthesizer or other audio branch"
+      }
+    },
+    "civ-28125000-384000": {
+      "logic": 2834,
+      "registers": 1004,
+      "multipliers": 16,
+      "memory_bits": 0,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_cms_prefilter.sv": "40d177f24670525a4003f81e78cf3364657a991a04710b2458cadef3314720a4",
+          "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+          "rtl/analog/sb_cms_prefilter_coeffs.svh": "1b6b7515dc32ec798a2bf8702b783ed2178f499f5342e006773aba39a8cbea59",
+          "synth/cms_prefilter_area.tcl": "5140d5d75d53ac5f99749fd54a9ec076765b24862ef12c52b1db3bef374d11be",
+          "tools/cms_prefilter_model.py": "620eef89127002826bc3e5b7ff0fa9d7b8bd3a90c17813a1ef1cd48a3284a404",
+          "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+          "tools/synthesize_cms_prefilter.py": "e9fe1807800f8f8c5564f686d982b6810949d42c821e076dac6bcfc5e27fbbb1"
+        },
+        "top": "sb_cms_prefilter",
+        "clock_hz": 28125000,
+        "output_hz": 384000,
+        "fast_hz": 1536000,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "scope": "isolated stereo CMS branch including fast averaging; no synthesizer or other audio branch"
+      }
+    }
+  },
+  "area_validation_sha256": "22a66a19ecf5e75a1fa328e8e853f930c7fdef23a7094dddbc1bfd1f7ea09717",
+  "documentation_sha256": "0dda0db50f1d86428801bbf6b2ec8aae8438158b17f23af914e7742ff657892b",
+  "packager_sha256": "b9ef30b28a9b333b525ee28522adf484d4d5f033093b055e60b084e5def43ff0",
+  "plot_sha256": "d0e42f2cc14dd21e022ced3ff4927fc59b0b87eb1baf136cec27c1e1f5fc1ef9"
+}

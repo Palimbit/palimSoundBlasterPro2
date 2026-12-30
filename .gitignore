@@ -1,0 +1,41 @@
+# External references, local firmware, downloaded tools and build products.
+/reference/
+/work/
+/build/
+
+# Generated delivery bundles and raw validation traces stay local.
+/outputs/
+/docs/*-evidence/
+/docs/evidence/
+
+# Machine-specific paths (see tools/local_paths.py) live in /work/local-paths.json.
+
+# Interpreter/editor caches.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+Thumbs.db
+
+# Firmware, generated MCU microcode, executables and programming files.
+*.hex
+*.bin
+*.rom
+*.ROM
+*.img
+*.dsk
+*.vhd
+*.iso
+*.mem
+*.uc
+*.exe
+*.com
+*.dll
+*.sof
+*.rbf
+*.pof
+*.jic
+*.vvp
+*.zip
+*.7z

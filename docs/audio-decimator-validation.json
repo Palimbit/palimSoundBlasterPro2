@@ -1,0 +1,1080 @@
+{
+  "result": "pass",
+  "source_hashes": {
+    "rtl/analog/sb_audio_decimator.sv": "3b3b7bc859471f6bf188e1b183c35afbacc43142a3dc8f9cd3cd99f4829e6b9f",
+    "tests/sb_audio_decimator_tb.sv": "293199d0bf602cab599657c5b369f6814c710ad105dd32e45e2f04a7ca77c12e",
+    "rtl/analog/sb_audio_decimator_coeffs.svh": "97e02cd25281660d5cdb8db2b09689a0c18bb3a74a314535c98f76e214d7b649",
+    "tools/qualify_audio_decimator.py": "55cc5535562e14b689826686844e629f5bc5e939fc69afdb0c6bbb3790a7f579",
+    "tools/audio_decimator_model.py": "850b458a4dcc4b089e9ec3984a2f4a6debba26a757071afc9cc52608cf64842b",
+    "tools/dac_linear_model.py": "e2165688438f4cc36ebcacfd8893beecbd2b614ff37ade246e375fe0f3440aed",
+    "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+    "tools/build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0"
+  },
+  "frequency": {
+    "2": {
+      "taps": 97,
+      "passband_ripple_db": 0.0006713256967514301,
+      "stopband_rejection_db": 87.7355990361123,
+      "l1_norm": 2.0121792033314705,
+      "dc_sum": 1073741824,
+      "coefficient_max_error": 3.086403133067961e-09,
+      "fft_size": 262144,
+      "pass_output_fraction": 0.375,
+      "stop_output_fraction": 0.5
+    },
+    "4": {
+      "taps": 193,
+      "passband_ripple_db": 0.0006794816132638308,
+      "stopband_rejection_db": 87.67225153843653,
+      "l1_norm": 2.000350594520569,
+      "dc_sum": 1073741824,
+      "coefficient_max_error": 3.2202102651091025e-09,
+      "fft_size": 262144,
+      "pass_output_fraction": 0.375,
+      "stop_output_fraction": 0.5
+    },
+    "8": {
+      "taps": 385,
+      "passband_ripple_db": 0.0006817169083114081,
+      "stopband_rejection_db": 87.6453347675188,
+      "l1_norm": 1.99370726197958,
+      "dc_sum": 1073741824,
+      "coefficient_max_error": 5.139028036449389e-09,
+      "fft_size": 262144,
+      "pass_output_fraction": 0.375,
+      "stop_output_fraction": 0.5
+    }
+  },
+  "runs": [
+    {
+      "name": "50000000-192000-48000",
+      "result": "pass",
+      "clock_hz": 50000000,
+      "input_hz": 192000,
+      "output_hz": 48000,
+      "analysis": {
+        "input_samples": 49664,
+        "output_samples": 12416,
+        "decimation": 4,
+        "tones": [
+          {
+            "input_hz": 1000,
+            "alias_hz": 1000.0,
+            "gain": 0.9999794811728939,
+            "expected_gain": 0.9999794858802911,
+            "db": -0.00017822609624738728,
+            "right_gain": 0.9999794811778121
+          },
+          {
+            "input_hz": 10000,
+            "alias_hz": 10000.0,
+            "gain": 0.9999986507693153,
+            "expected_gain": 0.9999986565200256,
+            "db": -1.171927672988669e-05,
+            "right_gain": 0.9999794811778121
+          },
+          {
+            "input_hz": 18000,
+            "alias_hz": 18000.0,
+            "gain": 1.0000280781178346,
+            "expected_gain": 1.0000280830539114,
+            "db": 0.00024388000892580273,
+            "right_gain": 0.9999794811778121
+          },
+          {
+            "input_hz": 47000,
+            "alias_hz": 1000.0,
+            "gain": 3.2648956788702383e-06,
+            "expected_gain": 3.2650605523248756e-06,
+            "db": -109.72261381803733,
+            "right_gain": 0.9999794811778121
+          },
+          {
+            "input_hz": 26000,
+            "alias_hz": 22000.0,
+            "gain": 2.5545888072600684e-05,
+            "expected_gain": 2.5544927908248442e-05,
+            "db": -91.85357989970014,
+            "right_gain": 0.9999794811778121
+          }
+        ],
+        "numerical_clip_events": 16,
+        "reset_epoch_output_samples": 256,
+        "dc_gain": 1.0,
+        "exact_integer_match": true
+      },
+      "input_trace_sha256": "ff26f78ce31798c51f72a2090b1fd3905c8e912609d0a8e539050cc156cbd4c5",
+      "output_trace_sha256": "de9c725fb81cf1c7a075579c84ea90d91b288e091d18a67bfe308b67fd8f596e",
+      "log_sha256": "27b66fd45965b5f632f2b98b06c1b97458beecc000502188aaf9aff370bcf92e"
+    },
+    {
+      "name": "50000000-192000-96000",
+      "result": "pass",
+      "clock_hz": 50000000,
+      "input_hz": 192000,
+      "output_hz": 96000,
+      "analysis": {
+        "input_samples": 49664,
+        "output_samples": 24832,
+        "decimation": 2,
+        "tones": [
+          {
+            "input_hz": 1000,
+            "alias_hz": 1000.0,
+            "gain": 0.9999909707422835,
+            "expected_gain": 0.9999909761244952,
+            "db": -7.84274901107832e-05,
+            "right_gain": 0.9999909707429716
+          },
+          {
+            "input_hz": 10000,
+            "alias_hz": 10000.0,
+            "gain": 0.9999825975355481,
+            "expected_gain": 0.9999826039575244,
+            "db": -0.00015115720091745893,
+            "right_gain": 0.9999909707429716
+          },
+          {
+            "input_hz": 36000,
+            "alias_hz": 36000.0,
+            "gain": 1.000027920956751,
+            "expected_gain": 1.0000279257547213,
+            "db": 0.00024251496331993756,
+            "right_gain": 0.9999909707429716
+          },
+          {
+            "input_hz": 95000,
+            "alias_hz": 1000.0,
+            "gain": 1.434106078818359e-07,
+            "expected_gain": 1.434075280038328e-07,
+            "db": -136.8683744665084,
+            "right_gain": 0.9999909707429716
+          },
+          {
+            "input_hz": 50000,
+            "alias_hz": 46000.0,
+            "gain": 3.241812038369767e-05,
+            "expected_gain": 3.241734618098685e-05,
+            "db": -89.78424338669804,
+            "right_gain": 0.9999909707429716
+          }
+        ],
+        "numerical_clip_events": 15,
+        "reset_epoch_output_samples": 512,
+        "dc_gain": 1.0,
+        "exact_integer_match": true
+      },
+      "input_trace_sha256": "b0b6487f59cf27656586c55d5a39a897ad52f6a7c0dbe6e49e05345a1478cf61",
+      "output_trace_sha256": "19405b50808baafba5578673c156bf981fdb68f5b17aa5bbe2061779ca9129ab",
+      "log_sha256": "fcf363adb29fd80a49ba04386b26509c19406a6c9e1ecff38d1576fb85c031bc"
+    },
+    {
+      "name": "50000000-384000-48000",
+      "result": "pass",
+      "clock_hz": 50000000,
+      "input_hz": 384000,
+      "output_hz": 48000,
+      "analysis": {
+        "input_samples": 49664,
+        "output_samples": 6208,
+        "decimation": 8,
+        "tones": [
+          {
+            "input_hz": 1000,
+            "alias_hz": 1000.0,
+            "gain": 0.9999787213135889,
+            "expected_gain": 0.9999787258708867,
+            "db": -0.000184826288247167,
+            "right_gain": 0.9999787213220368
+          },
+          {
+            "input_hz": 10000,
+            "alias_hz": 10000.0,
+            "gain": 0.9999986522767498,
+            "expected_gain": 0.9999986585166354,
+            "db": -1.1706183302435255e-05,
+            "right_gain": 0.9999787213220368
+          },
+          {
+            "input_hz": 18000,
+            "alias_hz": 18000.0,
+            "gain": 1.000028086148329,
+            "expected_gain": 1.0000280903934788,
+            "db": 0.00024394975895596625,
+            "right_gain": 0.9999787213220368
+          },
+          {
+            "input_hz": 47000,
+            "alias_hz": 1000.0,
+            "gain": 2.811575298389161e-06,
+            "expected_gain": 2.8126167971958635e-06,
+            "db": -111.0210056182507,
+            "right_gain": 0.9999787213220368
+          },
+          {
+            "input_hz": 26000,
+            "alias_hz": 22000.0,
+            "gain": 2.595455811176247e-05,
+            "expected_gain": 2.5954566876926503e-05,
+            "db": -91.7157272156925,
+            "right_gain": 0.9999787213220368
+          }
+        ],
+        "numerical_clip_events": 16,
+        "reset_epoch_output_samples": 128,
+        "dc_gain": 1.0,
+        "exact_integer_match": true
+      },
+      "input_trace_sha256": "fc2752aaf32718bfe77d397b4c2b5586a51000a8e4b9426a04ab1ef9523e0be9",
+      "output_trace_sha256": "e3cd8f53d0ad864df62cb4f7a9e47fd88fdfca6121a48e410319ca3531656154",
+      "log_sha256": "088ac1fa39f07f1b9973017035679e94c021d3c27bb37c9696622dce21c1e45d"
+    },
+    {
+      "name": "50000000-384000-96000",
+      "result": "pass",
+      "clock_hz": 50000000,
+      "input_hz": 384000,
+      "output_hz": 96000,
+      "analysis": {
+        "input_samples": 49664,
+        "output_samples": 12416,
+        "decimation": 4,
+        "tones": [
+          {
+            "input_hz": 1000,
+            "alias_hz": 1000.0,
+            "gain": 0.999989422324532,
+            "expected_gain": 0.9999894267570294,
+            "db": -9.187700766550528e-05,
+            "right_gain": 0.9999894224104469
+          },
+          {
+            "input_hz": 10000,
+            "alias_hz": 10000.0,
+            "gain": 0.999979507492487,
+            "expected_gain": 0.9999795124957992,
+            "db": -0.00017799748247886675,
+            "right_gain": 0.9999894224104469
+          },
+          {
+            "input_hz": 36000,
+            "alias_hz": 36000.0,
+            "gain": 1.0000280781178346,
+            "expected_gain": 1.0000280830539114,
+            "db": 0.00024388000892580273,
+            "right_gain": 0.9999894224104469
+          },
+          {
+            "input_hz": 95000,
+            "alias_hz": 1000.0,
+            "gain": 1.8656833886193476e-06,
+            "expected_gain": 1.8655765812830471e-06,
+            "db": -114.5832411050609,
+            "right_gain": 0.9999894224104469
+          },
+          {
+            "input_hz": 50000,
+            "alias_hz": 46000.0,
+            "gain": 3.425965281955751e-05,
+            "expected_gain": 3.425972220018924e-05,
+            "db": -89.30434084802569,
+            "right_gain": 0.9999894224104469
+          }
+        ],
+        "numerical_clip_events": 16,
+        "reset_epoch_output_samples": 256,
+        "dc_gain": 1.0,
+        "exact_integer_match": true
+      },
+      "input_trace_sha256": "75f8b7196ac6f61ef72a29717486580a71d11f5049c3458909c2eb2f89641202",
+      "output_trace_sha256": "eb909b18a9b7b4b81406747ca582a053f72ba24ef0fd8f6b58df7aff7e6d3f8a",
+      "log_sha256": "d7cbd5af9e2745724f0649f7870c10d03e619c8032d40ea8d63637a725667354"
+    },
+    {
+      "name": "28125000-192000-48000",
+      "result": "pass",
+      "clock_hz": 28125000,
+      "input_hz": 192000,
+      "output_hz": 48000,
+      "analysis": {
+        "input_samples": 49664,
+        "output_samples": 12416,
+        "decimation": 4,
+        "tones": [
+          {
+            "input_hz": 1000,
+            "alias_hz": 1000.0,
+            "gain": 0.9999794811728939,
+            "expected_gain": 0.9999794858802911,
+            "db": -0.00017822609624738728,
+            "right_gain": 0.9999794811778121
+          },
+          {
+            "input_hz": 10000,
+            "alias_hz": 10000.0,
+            "gain": 0.9999986507693153,
+            "expected_gain": 0.9999986565200256,
+            "db": -1.171927672988669e-05,
+            "right_gain": 0.9999794811778121
+          },
+          {
+            "input_hz": 18000,
+            "alias_hz": 18000.0,
+            "gain": 1.0000280781178346,
+            "expected_gain": 1.0000280830539114,
+            "db": 0.00024388000892580273,
+            "right_gain": 0.9999794811778121
+          },
+          {
+            "input_hz": 47000,
+            "alias_hz": 1000.0,
+            "gain": 3.2648956788702383e-06,
+            "expected_gain": 3.2650605523248756e-06,
+            "db": -109.72261381803733,
+            "right_gain": 0.9999794811778121
+          },
+          {
+            "input_hz": 26000,
+            "alias_hz": 22000.0,
+            "gain": 2.5545888072600684e-05,
+            "expected_gain": 2.5544927908248442e-05,
+            "db": -91.85357989970014,
+            "right_gain": 0.9999794811778121
+          }
+        ],
+        "numerical_clip_events": 16,
+        "reset_epoch_output_samples": 256,
+        "dc_gain": 1.0,
+        "exact_integer_match": true
+      },
+      "input_trace_sha256": "ff26f78ce31798c51f72a2090b1fd3905c8e912609d0a8e539050cc156cbd4c5",
+      "output_trace_sha256": "de9c725fb81cf1c7a075579c84ea90d91b288e091d18a67bfe308b67fd8f596e",
+      "log_sha256": "cd63cdc20f0335ed766c635d88be2f83247410ca1f0f7fb6f7a43b4760225418"
+    },
+    {
+      "name": "28125000-192000-96000",
+      "result": "pass",
+      "clock_hz": 28125000,
+      "input_hz": 192000,
+      "output_hz": 96000,
+      "analysis": {
+        "input_samples": 49664,
+        "output_samples": 24832,
+        "decimation": 2,
+        "tones": [
+          {
+            "input_hz": 1000,
+            "alias_hz": 1000.0,
+            "gain": 0.9999909707422835,
+            "expected_gain": 0.9999909761244952,
+            "db": -7.84274901107832e-05,
+            "right_gain": 0.9999909707429716
+          },
+          {
+            "input_hz": 10000,
+            "alias_hz": 10000.0,
+            "gain": 0.9999825975355481,
+            "expected_gain": 0.9999826039575244,
+            "db": -0.00015115720091745893,
+            "right_gain": 0.9999909707429716
+          },
+          {
+            "input_hz": 36000,
+            "alias_hz": 36000.0,
+            "gain": 1.000027920956751,
+            "expected_gain": 1.0000279257547213,
+            "db": 0.00024251496331993756,
+            "right_gain": 0.9999909707429716
+          },
+          {
+            "input_hz": 95000,
+            "alias_hz": 1000.0,
+            "gain": 1.434106078818359e-07,
+            "expected_gain": 1.434075280038328e-07,
+            "db": -136.8683744665084,
+            "right_gain": 0.9999909707429716
+          },
+          {
+            "input_hz": 50000,
+            "alias_hz": 46000.0,
+            "gain": 3.241812038369767e-05,
+            "expected_gain": 3.241734618098685e-05,
+            "db": -89.78424338669804,
+            "right_gain": 0.9999909707429716
+          }
+        ],
+        "numerical_clip_events": 15,
+        "reset_epoch_output_samples": 512,
+        "dc_gain": 1.0,
+        "exact_integer_match": true
+      },
+      "input_trace_sha256": "b0b6487f59cf27656586c55d5a39a897ad52f6a7c0dbe6e49e05345a1478cf61",
+      "output_trace_sha256": "19405b50808baafba5578673c156bf981fdb68f5b17aa5bbe2061779ca9129ab",
+      "log_sha256": "02d71896a3a6b8c2d1ecf72de616ef3c5458d60c3a475e513c9ac6f1e6840f3a"
+    },
+    {
+      "name": "28125000-384000-48000",
+      "result": "pass",
+      "clock_hz": 28125000,
+      "input_hz": 384000,
+      "output_hz": 48000,
+      "analysis": {
+        "input_samples": 49664,
+        "output_samples": 6208,
+        "decimation": 8,
+        "tones": [
+          {
+            "input_hz": 1000,
+            "alias_hz": 1000.0,
+            "gain": 0.9999787213135889,
+            "expected_gain": 0.9999787258708867,
+            "db": -0.000184826288247167,
+            "right_gain": 0.9999787213220368
+          },
+          {
+            "input_hz": 10000,
+            "alias_hz": 10000.0,
+            "gain": 0.9999986522767498,
+            "expected_gain": 0.9999986585166354,
+            "db": -1.1706183302435255e-05,
+            "right_gain": 0.9999787213220368
+          },
+          {
+            "input_hz": 18000,
+            "alias_hz": 18000.0,
+            "gain": 1.000028086148329,
+            "expected_gain": 1.0000280903934788,
+            "db": 0.00024394975895596625,
+            "right_gain": 0.9999787213220368
+          },
+          {
+            "input_hz": 47000,
+            "alias_hz": 1000.0,
+            "gain": 2.811575298389161e-06,
+            "expected_gain": 2.8126167971958635e-06,
+            "db": -111.0210056182507,
+            "right_gain": 0.9999787213220368
+          },
+          {
+            "input_hz": 26000,
+            "alias_hz": 22000.0,
+            "gain": 2.595455811176247e-05,
+            "expected_gain": 2.5954566876926503e-05,
+            "db": -91.7157272156925,
+            "right_gain": 0.9999787213220368
+          }
+        ],
+        "numerical_clip_events": 16,
+        "reset_epoch_output_samples": 128,
+        "dc_gain": 1.0,
+        "exact_integer_match": true
+      },
+      "input_trace_sha256": "fc2752aaf32718bfe77d397b4c2b5586a51000a8e4b9426a04ab1ef9523e0be9",
+      "output_trace_sha256": "e3cd8f53d0ad864df62cb4f7a9e47fd88fdfca6121a48e410319ca3531656154",
+      "log_sha256": "d7f8bbdd68106cf36f7fac7e95ec7dd6e1926d63945f6f3db60e8bd9e958fe5a"
+    },
+    {
+      "name": "28125000-384000-96000",
+      "result": "pass",
+      "clock_hz": 28125000,
+      "input_hz": 384000,
+      "output_hz": 96000,
+      "analysis": {
+        "input_samples": 49664,
+        "output_samples": 12416,
+        "decimation": 4,
+        "tones": [
+          {
+            "input_hz": 1000,
+            "alias_hz": 1000.0,
+            "gain": 0.999989422324532,
+            "expected_gain": 0.9999894267570294,
+            "db": -9.187700766550528e-05,
+            "right_gain": 0.9999894224104469
+          },
+          {
+            "input_hz": 10000,
+            "alias_hz": 10000.0,
+            "gain": 0.999979507492487,
+            "expected_gain": 0.9999795124957992,
+            "db": -0.00017799748247886675,
+            "right_gain": 0.9999894224104469
+          },
+          {
+            "input_hz": 36000,
+            "alias_hz": 36000.0,
+            "gain": 1.0000280781178346,
+            "expected_gain": 1.0000280830539114,
+            "db": 0.00024388000892580273,
+            "right_gain": 0.9999894224104469
+          },
+          {
+            "input_hz": 95000,
+            "alias_hz": 1000.0,
+            "gain": 1.8656833886193476e-06,
+            "expected_gain": 1.8655765812830471e-06,
+            "db": -114.5832411050609,
+            "right_gain": 0.9999894224104469
+          },
+          {
+            "input_hz": 50000,
+            "alias_hz": 46000.0,
+            "gain": 3.425965281955751e-05,
+            "expected_gain": 3.425972220018924e-05,
+            "db": -89.30434084802569,
+            "right_gain": 0.9999894224104469
+          }
+        ],
+        "numerical_clip_events": 16,
+        "reset_epoch_output_samples": 256,
+        "dc_gain": 1.0,
+        "exact_integer_match": true
+      },
+      "input_trace_sha256": "75f8b7196ac6f61ef72a29717486580a71d11f5049c3458909c2eb2f89641202",
+      "output_trace_sha256": "eb909b18a9b7b4b81406747ca582a053f72ba24ef0fd8f6b58df7aff7e6d3f8a",
+      "log_sha256": "95377f14bc28503f5bfb961a0c0b9eb0557d3c552b9dfcc97a1bbc630b89327b"
+    },
+    {
+      "name": "negative-unfiltered",
+      "result": "rejected",
+      "assertion": "decimator integer reference mismatch",
+      "mutant_sha256": "c38c60d15f1c158fa25362225b8631ca97456c341cccec1d678b71890e0529a4",
+      "analysis_log_sha256": "2e9a8ae8680a55f4fa454bdca994a2cd620f297b4ba83d794c919e966272c9e7",
+      "input_trace_sha256": "ff26f78ce31798c51f72a2090b1fd3905c8e912609d0a8e539050cc156cbd4c5",
+      "output_trace_sha256": "872e5b791c5ba2e58ff06d9bfb101d22a49a222203d05d57b504f051c3e0c0a8",
+      "log_sha256": "7535364fdab5ae6096ea63f0a1db0c5ea7ebffac137cae213e1ae2a0d67ddfe4"
+    },
+    {
+      "name": "negative-unmasked-history",
+      "result": "rejected",
+      "assertion": "consumed RAM read belongs to current reset epoch",
+      "mutant_sha256": "d10f2ff34e2f7eab4f50f96f12c9294f6b62fdd04c1f572d7405ff5359c79d25",
+      "analysis_log_sha256": null,
+      "input_trace_sha256": "17a8157d6613d801b70438676553bb618229debb7d71e710c33c94f3a2140b76",
+      "output_trace_sha256": "4dc3e888a75f4d372f404453c5d89fde7ec1d576fa375283cc7767da2dc1a853",
+      "log_sha256": "bdaf2464da246fdb0e292532d9ea3ba64167c8c34da03baf8429ee4c716837bc"
+    },
+    {
+      "name": "negative-phase",
+      "result": "rejected",
+      "assertion": "one output per group with fixed MAC latency",
+      "mutant_sha256": "2a2bd0c9c3f13b5fd9cd60519820597d56c4da0d531285291736cd63531433f3",
+      "analysis_log_sha256": null,
+      "input_trace_sha256": "0c8c5d8736fa8bafc078c980e0f74ebed32ebc72e43cf1c97c44c8df11186710",
+      "output_trace_sha256": "4dc3e888a75f4d372f404453c5d89fde7ec1d576fa375283cc7767da2dc1a853",
+      "log_sha256": "70ad86c2b22b958d84990e834476f68f05bb95a61f4a72e0568b23f85b6e69e5"
+    }
+  ],
+  "integrated_in_card": false,
+  "native_source_rate_conversion": false,
+  "board_test": false,
+  "firmware_used": false,
+  "area": {
+    "cv-2": {
+      "logic": 475,
+      "registers": 288,
+      "multipliers": 6,
+      "memory_bits": 8192,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_audio_decimator.sv": "3b3b7bc859471f6bf188e1b183c35afbacc43142a3dc8f9cd3cd99f4829e6b9f",
+          "rtl/analog/sb_audio_decimator_coeffs.svh": "97e02cd25281660d5cdb8db2b09689a0c18bb3a74a314535c98f76e214d7b649",
+          "synth/audio_decimator_area.tcl": "ec4810d3452e24947400626eb9543b7f33c7befab10a2e980fd562a914c24f56",
+          "tools/audio_decimator_model.py": "850b458a4dcc4b089e9ec3984a2f4a6debba26a757071afc9cc52608cf64842b",
+          "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+          "tools/synthesize_audio_decimator.py": "a8c7e891a0fe6e175337445b5cba2a7d6fc60cb0eff207c41ba34e150e93e8f2"
+        },
+        "top": "sb_audio_decimator",
+        "decimation": 2,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "scope": "isolated export FIR; synchronous RAM inference inspected separately; no native-source conversion"
+      }
+    },
+    "cv-4": {
+      "logic": 510,
+      "registers": 290,
+      "multipliers": 6,
+      "memory_bits": 16384,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_audio_decimator.sv": "3b3b7bc859471f6bf188e1b183c35afbacc43142a3dc8f9cd3cd99f4829e6b9f",
+          "rtl/analog/sb_audio_decimator_coeffs.svh": "97e02cd25281660d5cdb8db2b09689a0c18bb3a74a314535c98f76e214d7b649",
+          "synth/audio_decimator_area.tcl": "ec4810d3452e24947400626eb9543b7f33c7befab10a2e980fd562a914c24f56",
+          "tools/audio_decimator_model.py": "850b458a4dcc4b089e9ec3984a2f4a6debba26a757071afc9cc52608cf64842b",
+          "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+          "tools/synthesize_audio_decimator.py": "a8c7e891a0fe6e175337445b5cba2a7d6fc60cb0eff207c41ba34e150e93e8f2"
+        },
+        "top": "sb_audio_decimator",
+        "decimation": 4,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "scope": "isolated export FIR; synchronous RAM inference inspected separately; no native-source conversion"
+      }
+    },
+    "cv-8": {
+      "logic": 618,
+      "registers": 292,
+      "multipliers": 6,
+      "memory_bits": 32768,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_audio_decimator.sv": "3b3b7bc859471f6bf188e1b183c35afbacc43142a3dc8f9cd3cd99f4829e6b9f",
+          "rtl/analog/sb_audio_decimator_coeffs.svh": "97e02cd25281660d5cdb8db2b09689a0c18bb3a74a314535c98f76e214d7b649",
+          "synth/audio_decimator_area.tcl": "ec4810d3452e24947400626eb9543b7f33c7befab10a2e980fd562a914c24f56",
+          "tools/audio_decimator_model.py": "850b458a4dcc4b089e9ec3984a2f4a6debba26a757071afc9cc52608cf64842b",
+          "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+          "tools/synthesize_audio_decimator.py": "a8c7e891a0fe6e175337445b5cba2a7d6fc60cb0eff207c41ba34e150e93e8f2"
+        },
+        "top": "sb_audio_decimator",
+        "decimation": 8,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "scope": "isolated export FIR; synchronous RAM inference inspected separately; no native-source conversion"
+      }
+    },
+    "civ-2": {
+      "logic": 1467,
+      "registers": 288,
+      "multipliers": 16,
+      "memory_bits": 8192,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_audio_decimator.sv": "3b3b7bc859471f6bf188e1b183c35afbacc43142a3dc8f9cd3cd99f4829e6b9f",
+          "rtl/analog/sb_audio_decimator_coeffs.svh": "97e02cd25281660d5cdb8db2b09689a0c18bb3a74a314535c98f76e214d7b649",
+          "synth/audio_decimator_area.tcl": "ec4810d3452e24947400626eb9543b7f33c7befab10a2e980fd562a914c24f56",
+          "tools/audio_decimator_model.py": "850b458a4dcc4b089e9ec3984a2f4a6debba26a757071afc9cc52608cf64842b",
+          "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+          "tools/synthesize_audio_decimator.py": "a8c7e891a0fe6e175337445b5cba2a7d6fc60cb0eff207c41ba34e150e93e8f2"
+        },
+        "top": "sb_audio_decimator",
+        "decimation": 2,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "scope": "isolated export FIR; synchronous RAM inference inspected separately; no native-source conversion"
+      }
+    },
+    "civ-4": {
+      "logic": 1704,
+      "registers": 290,
+      "multipliers": 16,
+      "memory_bits": 16384,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_audio_decimator.sv": "3b3b7bc859471f6bf188e1b183c35afbacc43142a3dc8f9cd3cd99f4829e6b9f",
+          "rtl/analog/sb_audio_decimator_coeffs.svh": "97e02cd25281660d5cdb8db2b09689a0c18bb3a74a314535c98f76e214d7b649",
+          "synth/audio_decimator_area.tcl": "ec4810d3452e24947400626eb9543b7f33c7befab10a2e980fd562a914c24f56",
+          "tools/audio_decimator_model.py": "850b458a4dcc4b089e9ec3984a2f4a6debba26a757071afc9cc52608cf64842b",
+          "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+          "tools/synthesize_audio_decimator.py": "a8c7e891a0fe6e175337445b5cba2a7d6fc60cb0eff207c41ba34e150e93e8f2"
+        },
+        "top": "sb_audio_decimator",
+        "decimation": 4,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "scope": "isolated export FIR; synchronous RAM inference inspected separately; no native-source conversion"
+      }
+    },
+    "civ-8": {
+      "logic": 2160,
+      "registers": 292,
+      "multipliers": 16,
+      "memory_bits": 32768,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_audio_decimator.sv": "3b3b7bc859471f6bf188e1b183c35afbacc43142a3dc8f9cd3cd99f4829e6b9f",
+          "rtl/analog/sb_audio_decimator_coeffs.svh": "97e02cd25281660d5cdb8db2b09689a0c18bb3a74a314535c98f76e214d7b649",
+          "synth/audio_decimator_area.tcl": "ec4810d3452e24947400626eb9543b7f33c7befab10a2e980fd562a914c24f56",
+          "tools/audio_decimator_model.py": "850b458a4dcc4b089e9ec3984a2f4a6debba26a757071afc9cc52608cf64842b",
+          "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+          "tools/synthesize_audio_decimator.py": "a8c7e891a0fe6e175337445b5cba2a7d6fc60cb0eff207c41ba34e150e93e8f2"
+        },
+        "top": "sb_audio_decimator",
+        "decimation": 8,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "scope": "isolated export FIR; synchronous RAM inference inspected separately; no native-source conversion"
+      }
+    }
+  },
+  "ram_contract": {
+    "result": "pass",
+    "source_hashes": {
+      "tools/qualify_decimator_ram.py": "40db9fef3c826df0b42f8ee0bac8b5f09aefd31bd5c53e87f05cc12936959185",
+      "tests/sb_decimator_ram_tb.sv": "fca2a5697b154097f3f0895c9c3d86b0c04022bb7fc29aed89031e32b3f1856e",
+      "rtl/analog/sb_audio_decimator.sv": "3b3b7bc859471f6bf188e1b183c35afbacc43142a3dc8f9cd3cd99f4829e6b9f",
+      "tools/build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0",
+      "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3"
+    },
+    "contracts": {
+      "cv-2": {
+        "parameters": {
+          "left": {
+            "OPERATION_MODE": "DUAL_PORT",
+            "WIDTH_A": "32",
+            "WIDTH_B": "32",
+            "NUMWORDS_A": "128",
+            "NUMWORDS_B": "128",
+            "ADDRESS_REG_B": "CLOCK0",
+            "RDCONTROL_REG_B": "CLOCK0",
+            "OUTDATA_REG_B": "UNREGISTERED",
+            "READ_DURING_WRITE_MODE_MIXED_PORTS": "DONT_CARE",
+            "INIT_FILE": "UNUSED"
+          },
+          "right": {
+            "OPERATION_MODE": "DUAL_PORT",
+            "WIDTH_A": "32",
+            "WIDTH_B": "32",
+            "NUMWORDS_A": "128",
+            "NUMWORDS_B": "128",
+            "ADDRESS_REG_B": "CLOCK0",
+            "RDCONTROL_REG_B": "CLOCK0",
+            "OUTDATA_REG_B": "UNREGISTERED",
+            "READ_DURING_WRITE_MODE_MIXED_PORTS": "DONT_CARE",
+            "INIT_FILE": "UNUSED"
+          }
+        },
+        "report_sha256": "8dcf2edad0f8eb6693c05a7f2237524603c17a53b6ca07f22b42da106ce529bb",
+        "source_manifest_sha256": "e74e09a7988672b9d6eeb59964a35e99e55de0d68354971d8a0e1128f73c6055"
+      },
+      "cv-4": {
+        "parameters": {
+          "left": {
+            "OPERATION_MODE": "DUAL_PORT",
+            "WIDTH_A": "32",
+            "WIDTH_B": "32",
+            "NUMWORDS_A": "256",
+            "NUMWORDS_B": "256",
+            "ADDRESS_REG_B": "CLOCK0",
+            "RDCONTROL_REG_B": "CLOCK0",
+            "OUTDATA_REG_B": "UNREGISTERED",
+            "READ_DURING_WRITE_MODE_MIXED_PORTS": "DONT_CARE",
+            "INIT_FILE": "UNUSED"
+          },
+          "right": {
+            "OPERATION_MODE": "DUAL_PORT",
+            "WIDTH_A": "32",
+            "WIDTH_B": "32",
+            "NUMWORDS_A": "256",
+            "NUMWORDS_B": "256",
+            "ADDRESS_REG_B": "CLOCK0",
+            "RDCONTROL_REG_B": "CLOCK0",
+            "OUTDATA_REG_B": "UNREGISTERED",
+            "READ_DURING_WRITE_MODE_MIXED_PORTS": "DONT_CARE",
+            "INIT_FILE": "UNUSED"
+          }
+        },
+        "report_sha256": "37aab84f760b8803f56cefff4c155f6be9dda6d8478102d6daab4cd319798ec3",
+        "source_manifest_sha256": "fbd26de29bf88858cb13b4c911b8988c488a4d8a99e2e7a5247c0eaf3b7a0117"
+      },
+      "cv-8": {
+        "parameters": {
+          "left": {
+            "OPERATION_MODE": "DUAL_PORT",
+            "WIDTH_A": "32",
+            "WIDTH_B": "32",
+            "NUMWORDS_A": "512",
+            "NUMWORDS_B": "512",
+            "ADDRESS_REG_B": "CLOCK0",
+            "RDCONTROL_REG_B": "CLOCK0",
+            "OUTDATA_REG_B": "UNREGISTERED",
+            "READ_DURING_WRITE_MODE_MIXED_PORTS": "DONT_CARE",
+            "INIT_FILE": "UNUSED"
+          },
+          "right": {
+            "OPERATION_MODE": "DUAL_PORT",
+            "WIDTH_A": "32",
+            "WIDTH_B": "32",
+            "NUMWORDS_A": "512",
+            "NUMWORDS_B": "512",
+            "ADDRESS_REG_B": "CLOCK0",
+            "RDCONTROL_REG_B": "CLOCK0",
+            "OUTDATA_REG_B": "UNREGISTERED",
+            "READ_DURING_WRITE_MODE_MIXED_PORTS": "DONT_CARE",
+            "INIT_FILE": "UNUSED"
+          }
+        },
+        "report_sha256": "3ebaf4edf90290b0d9d93c7cf8ab3bd896d277359ef6a54840c34c2d976acd5f",
+        "source_manifest_sha256": "cebcf7135f5d69b02d2c45b044a63f25a45a8e242a5a0615fdcb5c1ed50dd6f8"
+      },
+      "civ-2": {
+        "parameters": {
+          "left": {
+            "OPERATION_MODE": "DUAL_PORT",
+            "WIDTH_A": "32",
+            "WIDTH_B": "32",
+            "NUMWORDS_A": "128",
+            "NUMWORDS_B": "128",
+            "ADDRESS_REG_B": "CLOCK1",
+            "RDCONTROL_REG_B": "CLOCK1",
+            "OUTDATA_REG_B": "UNREGISTERED",
+            "READ_DURING_WRITE_MODE_MIXED_PORTS": "DONT_CARE",
+            "INIT_FILE": "UNUSED"
+          },
+          "right": {
+            "OPERATION_MODE": "DUAL_PORT",
+            "WIDTH_A": "32",
+            "WIDTH_B": "32",
+            "NUMWORDS_A": "128",
+            "NUMWORDS_B": "128",
+            "ADDRESS_REG_B": "CLOCK1",
+            "RDCONTROL_REG_B": "CLOCK1",
+            "OUTDATA_REG_B": "UNREGISTERED",
+            "READ_DURING_WRITE_MODE_MIXED_PORTS": "DONT_CARE",
+            "INIT_FILE": "UNUSED"
+          }
+        },
+        "report_sha256": "b116c20437354233dcc7166025a87b1e145fb793289502bb417e1907a22c67b3",
+        "source_manifest_sha256": "e74e09a7988672b9d6eeb59964a35e99e55de0d68354971d8a0e1128f73c6055"
+      },
+      "civ-4": {
+        "parameters": {
+          "left": {
+            "OPERATION_MODE": "DUAL_PORT",
+            "WIDTH_A": "32",
+            "WIDTH_B": "32",
+            "NUMWORDS_A": "256",
+            "NUMWORDS_B": "256",
+            "ADDRESS_REG_B": "CLOCK1",
+            "RDCONTROL_REG_B": "CLOCK1",
+            "OUTDATA_REG_B": "UNREGISTERED",
+            "READ_DURING_WRITE_MODE_MIXED_PORTS": "DONT_CARE",
+            "INIT_FILE": "UNUSED"
+          },
+          "right": {
+            "OPERATION_MODE": "DUAL_PORT",
+            "WIDTH_A": "32",
+            "WIDTH_B": "32",
+            "NUMWORDS_A": "256",
+            "NUMWORDS_B": "256",
+            "ADDRESS_REG_B": "CLOCK1",
+            "RDCONTROL_REG_B": "CLOCK1",
+            "OUTDATA_REG_B": "UNREGISTERED",
+            "READ_DURING_WRITE_MODE_MIXED_PORTS": "DONT_CARE",
+            "INIT_FILE": "UNUSED"
+          }
+        },
+        "report_sha256": "e87361c476484dc55cefbb991d73ebd0c1fc2db07e2e831753c2dfa450f6bd2c",
+        "source_manifest_sha256": "fbd26de29bf88858cb13b4c911b8988c488a4d8a99e2e7a5247c0eaf3b7a0117"
+      },
+      "civ-8": {
+        "parameters": {
+          "left": {
+            "OPERATION_MODE": "DUAL_PORT",
+            "WIDTH_A": "32",
+            "WIDTH_B": "32",
+            "NUMWORDS_A": "512",
+            "NUMWORDS_B": "512",
+            "ADDRESS_REG_B": "CLOCK1",
+            "RDCONTROL_REG_B": "CLOCK1",
+            "OUTDATA_REG_B": "UNREGISTERED",
+            "READ_DURING_WRITE_MODE_MIXED_PORTS": "DONT_CARE",
+            "INIT_FILE": "UNUSED"
+          },
+          "right": {
+            "OPERATION_MODE": "DUAL_PORT",
+            "WIDTH_A": "32",
+            "WIDTH_B": "32",
+            "NUMWORDS_A": "512",
+            "NUMWORDS_B": "512",
+            "ADDRESS_REG_B": "CLOCK1",
+            "RDCONTROL_REG_B": "CLOCK1",
+            "OUTDATA_REG_B": "UNREGISTERED",
+            "READ_DURING_WRITE_MODE_MIXED_PORTS": "DONT_CARE",
+            "INIT_FILE": "UNUSED"
+          }
+        },
+        "report_sha256": "cbd88e3909d13c4f1208c26d978ba1d964566e9fad15afa5eef6e0f6ed374b79",
+        "source_manifest_sha256": "cebcf7135f5d69b02d2c45b044a63f25a45a8e242a5a0615fdcb5c1ed50dd6f8"
+      }
+    },
+    "external_model_path": "C:\\intelFPGA_lite\\21.1\\quartus\\eda\\sim_lib\\altera_mf.v",
+    "external_model_sha256": "afe5d0b8ac811f817d6431936ae7c3b4d2429d62d20fc055ba0e7d329e866afb",
+    "external_model_distributed": false,
+    "runs": [
+      {
+        "name": "vendor-equivalence",
+        "result": "pass",
+        "log_sha256": "d703e3b6999f8540c8752440f00651c1bd72fc538ad98cce35c8b6136c58fc50"
+      },
+      {
+        "name": "negative-extra-register",
+        "result": "rejected",
+        "log_sha256": "455dcb5faf025a83fc601301d76e84763d8a3054560ce3d32bb2761bd5ec415b"
+      }
+    ],
+    "runtime": {
+      "version": "Icarus Verilog version 13.0 (stable) (v13_0)",
+      "package": {
+        "url": "https://mirror.msys2.org/mingw/ucrt64/mingw-w64-ucrt-x86_64-iverilog-1~13.0-2-any.pkg.tar.zst",
+        "sha256": "fd4d7d7cb60cda1eb437f5476673503d92964cf47ce6c11b460eb3bd05c43582",
+        "bytes": 1988347
+      },
+      "binary_hashes": {
+        "iverilog.exe": "25e1ba02e72f58d9d484bc5457d69a6b179d22d86bdf5ba5d6f9f0d4fe620bbf",
+        "vvp.exe": "f0775603e1f1bcf1b2dea16dff963a4b7d71b7b33d5bbe23d2b01ff5b2304e09"
+      }
+    },
+    "scope": "inferred configuration + installed altsyncram functional read contract in four-state Icarus; no full post-map or timing simulation",
+    "compared_configurations": 6,
+    "reads_per_configuration": 5461,
+    "fitter_run": false,
+    "board_test": false
+  },
+  "hdl_regression": {
+    "result": "pass",
+    "tests": [
+      {
+        "name": "dsp-50000000",
+        "clock_hz": 50000000,
+        "result": "pass",
+        "summary": "PASS DSP clock=50000000 checks=196734 samples=65549"
+      },
+      {
+        "name": "dsp-28125000",
+        "clock_hz": 28125000,
+        "result": "pass",
+        "summary": "PASS DSP clock=28125000 checks=196734 samples=65549"
+      },
+      {
+        "name": "dsp-12000000",
+        "clock_hz": 12000000,
+        "result": "pass",
+        "summary": "PASS DSP clock=12000000 checks=196734 samples=65549"
+      },
+      {
+        "name": "bus",
+        "clock_hz": null,
+        "result": "pass",
+        "summary": "PASS BYTE BUS: reset, response, stalls, absent card, OPL passthrough, aliases"
+      },
+      {
+        "name": "negative-length",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "summary": "REJECTED negative-length: middle DMA byte"
+      },
+      {
+        "name": "negative-irq",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "summary": "REJECTED negative-irq: reading data does not acknowledge IRQ"
+      }
+    ],
+    "physical_board": false,
+    "provenance": "No third-party HDL, firmware, DOS executables or audio assets",
+    "sources": {
+      "rtl\\sb_dsp.sv": "274b26a8651ebe1ce605ff5c571618b5ab1cc94e5f5f1550ac54c086f1c1cd07",
+      "rtl\\sb_byte_bus.sv": "5bf3798ffb9f0378cdfbb2ce878f8aefd1fbe6a912caf443d123b9fbd25be4b1",
+      "tests\\sb_dsp_tb.sv": "cbea9a63395981e127911bc7c1fd014c825f5b181ea86f35487dabcadd6a2bd8",
+      "tests\\sb_byte_bus_tb.sv": "e31d100b6a354ae38c5e89243d85052cf954d119d85919312dd30988693e0bbc",
+      "tools\\simulate.py": "9d74b9e710497e9884d3cb3dc4cef20876cacdf1fff9ff9a0cf1b61c58eb9cee",
+      "tools\\build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0"
+    }
+  },
+  "total_inputs": 397312,
+  "total_outputs": 111744,
+  "evidence_hashes": {
+    "50000000-192000-48000-inputs.csv": "ff26f78ce31798c51f72a2090b1fd3905c8e912609d0a8e539050cc156cbd4c5",
+    "50000000-192000-48000-outputs.csv": "de9c725fb81cf1c7a075579c84ea90d91b288e091d18a67bfe308b67fd8f596e",
+    "50000000-192000-48000-simulation.log": "27b66fd45965b5f632f2b98b06c1b97458beecc000502188aaf9aff370bcf92e",
+    "50000000-192000-48000-compile.log": "6c15f7507aeacb322426005ea51e23db617b6f2f5bb3103b1856f5345f92cb80",
+    "50000000-192000-96000-inputs.csv": "b0b6487f59cf27656586c55d5a39a897ad52f6a7c0dbe6e49e05345a1478cf61",
+    "50000000-192000-96000-outputs.csv": "19405b50808baafba5578673c156bf981fdb68f5b17aa5bbe2061779ca9129ab",
+    "50000000-192000-96000-simulation.log": "fcf363adb29fd80a49ba04386b26509c19406a6c9e1ecff38d1576fb85c031bc",
+    "50000000-192000-96000-compile.log": "8e743ce3dcfcc5ae9e5970bb9cabc63773cd33d843075575d2b1364953d3af3e",
+    "50000000-384000-48000-inputs.csv": "fc2752aaf32718bfe77d397b4c2b5586a51000a8e4b9426a04ab1ef9523e0be9",
+    "50000000-384000-48000-outputs.csv": "e3cd8f53d0ad864df62cb4f7a9e47fd88fdfca6121a48e410319ca3531656154",
+    "50000000-384000-48000-simulation.log": "088ac1fa39f07f1b9973017035679e94c021d3c27bb37c9696622dce21c1e45d",
+    "50000000-384000-48000-compile.log": "e76344a580eed67bd4f4011cbf3be55d49e57fbc0e1902d2d4aee018d02ac922",
+    "50000000-384000-96000-inputs.csv": "75f8b7196ac6f61ef72a29717486580a71d11f5049c3458909c2eb2f89641202",
+    "50000000-384000-96000-outputs.csv": "eb909b18a9b7b4b81406747ca582a053f72ba24ef0fd8f6b58df7aff7e6d3f8a",
+    "50000000-384000-96000-simulation.log": "d7cbd5af9e2745724f0649f7870c10d03e619c8032d40ea8d63637a725667354",
+    "50000000-384000-96000-compile.log": "90305c990b0097f3bc547319bfc2e97c24eea885833cd0c59c427170a8c11525",
+    "28125000-192000-48000-inputs.csv": "ff26f78ce31798c51f72a2090b1fd3905c8e912609d0a8e539050cc156cbd4c5",
+    "28125000-192000-48000-outputs.csv": "de9c725fb81cf1c7a075579c84ea90d91b288e091d18a67bfe308b67fd8f596e",
+    "28125000-192000-48000-simulation.log": "cd63cdc20f0335ed766c635d88be2f83247410ca1f0f7fb6f7a43b4760225418",
+    "28125000-192000-48000-compile.log": "967856fb6d61543b78a2de53ca12cbc8192272789e6bb3b75f40329111798650",
+    "28125000-192000-96000-inputs.csv": "b0b6487f59cf27656586c55d5a39a897ad52f6a7c0dbe6e49e05345a1478cf61",
+    "28125000-192000-96000-outputs.csv": "19405b50808baafba5578673c156bf981fdb68f5b17aa5bbe2061779ca9129ab",
+    "28125000-192000-96000-simulation.log": "02d71896a3a6b8c2d1ecf72de616ef3c5458d60c3a475e513c9ac6f1e6840f3a",
+    "28125000-192000-96000-compile.log": "4d243bf3a8d3e819dfd023c00c8c550af5cf05b82bb120725d9efc823b761ef9",
+    "28125000-384000-48000-inputs.csv": "fc2752aaf32718bfe77d397b4c2b5586a51000a8e4b9426a04ab1ef9523e0be9",
+    "28125000-384000-48000-outputs.csv": "e3cd8f53d0ad864df62cb4f7a9e47fd88fdfca6121a48e410319ca3531656154",
+    "28125000-384000-48000-simulation.log": "d7f8bbdd68106cf36f7fac7e95ec7dd6e1926d63945f6f3db60e8bd9e958fe5a",
+    "28125000-384000-48000-compile.log": "d61fb27fd5bdbf525ecf36e4ecc098f25641a3cdda1b66a1e7983983eff969a6",
+    "28125000-384000-96000-inputs.csv": "75f8b7196ac6f61ef72a29717486580a71d11f5049c3458909c2eb2f89641202",
+    "28125000-384000-96000-outputs.csv": "eb909b18a9b7b4b81406747ca582a053f72ba24ef0fd8f6b58df7aff7e6d3f8a",
+    "28125000-384000-96000-simulation.log": "95377f14bc28503f5bfb961a0c0b9eb0557d3c552b9dfcc97a1bbc630b89327b",
+    "28125000-384000-96000-compile.log": "c8d2ff4bf80293e6451a5b8e7679e446d0de8109ddad184d5870017b0153e108",
+    "negative-unfiltered-inputs.csv": "ff26f78ce31798c51f72a2090b1fd3905c8e912609d0a8e539050cc156cbd4c5",
+    "negative-unfiltered-outputs.csv": "872e5b791c5ba2e58ff06d9bfb101d22a49a222203d05d57b504f051c3e0c0a8",
+    "negative-unfiltered-simulation.log": "7535364fdab5ae6096ea63f0a1db0c5ea7ebffac137cae213e1ae2a0d67ddfe4",
+    "negative-unfiltered-compile.log": "e7f1bc65429266b29e88e8c486a319ab6bcbd6da1abd492fcde336d50c9e1d98",
+    "negative-unfiltered-mutant.sv": "c38c60d15f1c158fa25362225b8631ca97456c341cccec1d678b71890e0529a4",
+    "negative-unfiltered-analysis.log": "2e9a8ae8680a55f4fa454bdca994a2cd620f297b4ba83d794c919e966272c9e7",
+    "negative-unmasked-history-inputs.csv": "17a8157d6613d801b70438676553bb618229debb7d71e710c33c94f3a2140b76",
+    "negative-unmasked-history-outputs.csv": "4dc3e888a75f4d372f404453c5d89fde7ec1d576fa375283cc7767da2dc1a853",
+    "negative-unmasked-history-simulation.log": "bdaf2464da246fdb0e292532d9ea3ba64167c8c34da03baf8429ee4c716837bc",
+    "negative-unmasked-history-compile.log": "4eb9fdd07b07325899063cab7c48067de343626b75af36ad01f06861c9953cb9",
+    "negative-unmasked-history-mutant.sv": "d10f2ff34e2f7eab4f50f96f12c9294f6b62fdd04c1f572d7405ff5359c79d25",
+    "negative-phase-inputs.csv": "0c8c5d8736fa8bafc078c980e0f74ebed32ebc72e43cf1c97c44c8df11186710",
+    "negative-phase-outputs.csv": "4dc3e888a75f4d372f404453c5d89fde7ec1d576fa375283cc7767da2dc1a853",
+    "negative-phase-simulation.log": "70ad86c2b22b958d84990e834476f68f05bb95a61f4a72e0568b23f85b6e69e5",
+    "negative-phase-compile.log": "9614bf9c2de57a070f283b12388d8d9d44b963665db2ecfbed88a159fadee40c",
+    "negative-phase-mutant.sv": "2a2bd0c9c3f13b5fd9cd60519820597d56c4da0d531285291736cd63531433f3",
+    "suite-result.json": "2b0bd2b74b4130b205c0eea4a5f05063ddf251b47db8f24d41282f7d8b205a8f",
+    "suite-inputs.json": "1c6795a1f88336df2a3775f9edb1cf7c2b61959a26bd1afcfaf32e16f084b894",
+    "ram-vendor-equivalence-simulation.log": "d703e3b6999f8540c8752440f00651c1bd72fc538ad98cce35c8b6136c58fc50",
+    "ram-vendor-equivalence-compile.log": "68e635cd40a41a3804b51eacd799e89fc0de36db3b3e0306e9b90771ce7d0df3",
+    "ram-negative-extra-register-simulation.log": "455dcb5faf025a83fc601301d76e84763d8a3054560ce3d32bb2761bd5ec415b",
+    "ram-negative-extra-register-compile.log": "68e635cd40a41a3804b51eacd799e89fc0de36db3b3e0306e9b90771ce7d0df3",
+    "ram-result.json": "934067c62093db4b7a3d09195b88eee1a53621ce279555384ae5a8423a19fedf",
+    "ram-inputs.json": "fef7a7f72cd2ab1ee6795b52c251270f9ee74ee3123505dbc243b759767111be",
+    "vendor-verilator-divergence-simulation.log": "e83becf5ecd65a5765fe1a12fa45c77590465d9ca694a2297c9e226f646646c8",
+    "vendor-verilator-divergence-compile.log": "1efcc2bb3aede0d41c541ce4730fddfb9e4be8b10863e9ff1c38d9f15679e7df",
+    "vendor-verilator-divergence-inputs.json": "1e62c7088c4ac96429debc8db8b15f2c8f092bf8e40916e2237aa36d2d536178",
+    "cv-2-sources.json": "e74e09a7988672b9d6eeb59964a35e99e55de0d68354971d8a0e1128f73c6055",
+    "cv-2-quartus.log": "05bbb203d0eae0490c821e0081ff79f77676c28eddcce699fe71558f034162cd",
+    "cv-2-sb_audio_decimator_area.map.rpt": "8dcf2edad0f8eb6693c05a7f2237524603c17a53b6ca07f22b42da106ce529bb",
+    "cv-2-sb_audio_decimator_area.map.summary": "473c234d1c862f129e5e62706778ebba1f5f55ea0a717505ed80bd304131facf",
+    "cv-4-sources.json": "fbd26de29bf88858cb13b4c911b8988c488a4d8a99e2e7a5247c0eaf3b7a0117",
+    "cv-4-quartus.log": "ee599b4c6f4f0185edc6e64d802f26139ad41c19808e3a316c30ba3f03bdd4b2",
+    "cv-4-sb_audio_decimator_area.map.rpt": "37aab84f760b8803f56cefff4c155f6be9dda6d8478102d6daab4cd319798ec3",
+    "cv-4-sb_audio_decimator_area.map.summary": "d75ba5c22a6e95f65bdbf7cdd38f4344abb3be5ffddd81726744b859ff107704",
+    "cv-8-sources.json": "cebcf7135f5d69b02d2c45b044a63f25a45a8e242a5a0615fdcb5c1ed50dd6f8",
+    "cv-8-quartus.log": "2587e9051470b1d793376335ffbd93452b546638e847fb023da73229beb0e140",
+    "cv-8-sb_audio_decimator_area.map.rpt": "3ebaf4edf90290b0d9d93c7cf8ab3bd896d277359ef6a54840c34c2d976acd5f",
+    "cv-8-sb_audio_decimator_area.map.summary": "3dd9f3f7b29631f5fbf62949e8f8afe579bad265ac1c0a4bea13e6538ceea188",
+    "civ-2-sources.json": "e74e09a7988672b9d6eeb59964a35e99e55de0d68354971d8a0e1128f73c6055",
+    "civ-2-quartus.log": "ab68c7dc366d6f768a02ace91274693c2029f5ce56202d8bcd709e8202503e07",
+    "civ-2-sb_audio_decimator_area.map.rpt": "b116c20437354233dcc7166025a87b1e145fb793289502bb417e1907a22c67b3",
+    "civ-2-sb_audio_decimator_area.map.summary": "19b4e70b87f1f05071266f2810de161f3523968b2bdd4aa12ce1171678c16f7f",
+    "civ-4-sources.json": "fbd26de29bf88858cb13b4c911b8988c488a4d8a99e2e7a5247c0eaf3b7a0117",
+    "civ-4-quartus.log": "89a767638c5b1f11bc8c5239df24c0efef9f750365edd0766a618708840a3056",
+    "civ-4-sb_audio_decimator_area.map.rpt": "e87361c476484dc55cefbb991d73ebd0c1fc2db07e2e831753c2dfa450f6bd2c",
+    "civ-4-sb_audio_decimator_area.map.summary": "823a5211f6deb823f3039defafbb1df4243bbf0e478bff4a3d0b2d0e803cf98a",
+    "civ-8-sources.json": "cebcf7135f5d69b02d2c45b044a63f25a45a8e242a5a0615fdcb5c1ed50dd6f8",
+    "civ-8-quartus.log": "ea8a5ddfb96a344876db217de999aa706daa47ae21c2089c968f0ec672db87a0",
+    "civ-8-sb_audio_decimator_area.map.rpt": "cbd88e3909d13c4f1208c26d978ba1d964566e9fad15afa5eef6e0f6ed374b79",
+    "civ-8-sb_audio_decimator_area.map.summary": "9e8c00f302d75d483ecb7a409a01616f54f9f89e5542ab6e9d943ddaafc70ccf",
+    "area-inputs.json": "7fbad79bde742182a5f4cad9d3c754b5cca0a5fcfefbc62d8dbd4313d4850769",
+    "hdl-dsp-50000000.log": "b27acb7210b09225c158ffeb5493136a52fc05aaae0712d8e7b1997512945b4f",
+    "hdl-dsp-28125000.log": "f9e6a7f9446814763b401afd70a300ed5aa403a33b5884a6129db17251e0f9b6",
+    "hdl-dsp-12000000.log": "b523ee5a01b591a005303671ec2f3d2806417353779e758dd39fd25d7b0154ac",
+    "hdl-bus.log": "a58776b5093f6287d49d3a8c9499d080b2768542f654e99c4d5ee6f6867f0e4b",
+    "hdl-negative-length.log": "cec9812997af2861f1e383a214fe1228737294e9286ad6322441127914283bc6",
+    "hdl-negative-irq.log": "7dfa886a8d71332bf7a39d6b7b307d6db784f3c8bc76cdffd9fa33ebf2882b0a",
+    "hdl.json": "b38f3b8b9a7bb47982732f23dd548dc61ba86d7deff44eb7853d1f45d74e1fc6"
+  },
+  "previous_sources_unchanged": true,
+  "documentation_sha256": "4577f5a9d76d7946d358b06e3dfd549927a381d600f3f2e3944930767c452505",
+  "packager_sha256": "51548915b0558c3be0b5950c625e22b24fe15d20ad23f31756f4e940996ecdce",
+  "response_plot_sha256": "5b155af32ecd783763810f0db20375d2184b414bd63c1b4480fa0115dc44d47a"
+}

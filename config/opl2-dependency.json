@@ -1,0 +1,255 @@
+{
+  "upstream": "https://github.com/gtaylormb/opl2_fpga",
+  "commit": "e1abf4b83052be781d74b2e3e4c76bc641d7328e",
+  "license": "LGPL-3.0-or-later (per-file notices; LICENSES/LGPL-3.0.txt)",
+  "authors": "Greg Taylor; upstream headers also credit Robson Cozendey (Java OPL3), Steffen Ohrendorf (C++ OPL3) and carbon14/opl3 forum research",
+  "unused": "upstream host_if, trick_sw_detection, timers, demo/software/I2S",
+  "clock": "single system clock; authored fractional sample enable and real-time timers",
+  "preparation": {
+    "tool": "tools/prepare_opl.py",
+    "output": "build/opl-deps",
+    "rule": "Upstream Git blobs are normalized to LF, then the adaptation patch is applied; every staged file must match staged_sha256.",
+    "patch": "patches/opl2_fpga/0001-palimbit-opl2-adaptations.patch",
+    "patch_sha256": "1dfb1b46037ec446a336bc824d42f607a848822a0ece1590dbd2fbf437c5028c",
+    "patch_license": "LGPL-3.0-or-later"
+  },
+  "adapters": {
+    "rtl/opl/adlib/pcs86_adlib_timers.sv": "a5623a34c2016f555a08cb098b2d703bf083b92d96c18e42ed785cf07e88c566",
+    "rtl/opl/adlib/cpu_pcs86_adlib_byte.sv": "7889c315a7996897a7f2a6e322fe8da0615b3671e99dc5b8be060bcae00142d7"
+  },
+  "adapters_license": "GPL-3.0-or-later; Palimbit-authored, imported unchanged",
+  "provenance": {
+    "repository": "Palimbit/OlivettiPCS86 (formerly fpgaMach)",
+    "evidence_commit": "79f77377df80c7f696925c84900b86d018a3c4f9",
+    "evidence": "docs/mister-adlib-validation.json",
+    "evidence_sha256": "1851c86a3aa5ace3f8dd45ee672e43b28addb701f16e4e88f89a98cdb3a8f041",
+    "adapters_from": "rtl/audio/ at the evidence commit",
+    "adapters_introduced_by": "792b5ea2aa3673219e7eacfadd879f48f7f59c63",
+    "note": "Earlier validation summaries used the stage prepared in that checkout; the stage produced here is byte-identical (same staged_sha256)."
+  },
+  "files": [
+    {
+      "upstream": "fpga/modules/top_level/pkg/opl2_pkg.sv",
+      "upstream_crlf_sha256": "6d733947c3bbc617d1c00a24fcbfbec3ef39a650953d6dfea4d481a4f8cf05d2",
+      "upstream_lf_sha256": "09a891c5491a044a8153cb02c092c69f448c5042d39f7f4fd1e141f97e8e0f2b",
+      "staged": "opl2/opl2_pkg.sv",
+      "staged_sha256": "394c2497056203d912e6992047da5ebed40ee9bacee84959dbd772f640ca80a6",
+      "changes": [
+        [
+          "localparam CLK_FREQ = 12.727e6;",
+          "localparam CLK_FREQ = 28125000;"
+        ],
+        [
+          "localparam DAC_OUTPUT_WIDTH = 24;",
+          "localparam DAC_OUTPUT_WIDTH = 16;"
+        ],
+        [
+          "int'($ceil(CLK_FREQ/DESIRED_SAMPLE_FREQ))",
+          "566"
+        ]
+      ]
+    },
+    {
+      "upstream": "fpga/modules/misc/src/edge_detector.sv",
+      "upstream_crlf_sha256": "de1f7b32210f1a17b9b3ae3cb4dc5c3f3f8e92c9f388ca034238787cac709486",
+      "upstream_lf_sha256": "7988faeaf1af06b79f70f3f35dcda425dd60ae6a8f71e49b054ce177c7c83532",
+      "staged": "opl2/edge_detector.sv",
+      "staged_sha256": "7988faeaf1af06b79f70f3f35dcda425dd60ae6a8f71e49b054ce177c7c83532",
+      "changes": []
+    },
+    {
+      "upstream": "fpga/modules/misc/src/mem_simple_dual_port.sv",
+      "upstream_crlf_sha256": "4cbb7e5f89835790dbb8fc76d33ec3f0b2389d9f91455501247f055de0810ae6",
+      "upstream_lf_sha256": "fe41be67c5bdf1d8c138e010d3355d337db302fddf42a6e4317251d85791cf28",
+      "staged": "opl2/mem_simple_dual_port.sv",
+      "staged_sha256": "fe41be67c5bdf1d8c138e010d3355d337db302fddf42a6e4317251d85791cf28",
+      "changes": []
+    },
+    {
+      "upstream": "fpga/modules/misc/src/mem_simple_dual_port_async_read.sv",
+      "upstream_crlf_sha256": "1f1b2fbb15ebb2204d8ccb4a37c22c4fd10b10bb0b0385be66afe87bbe3806c8",
+      "upstream_lf_sha256": "d5a6346e04979f8560cca680ee5648b358a1dd7ca6736a56c19801d1486713d4",
+      "staged": "opl2/mem_simple_dual_port_async_read.sv",
+      "staged_sha256": "d5a6346e04979f8560cca680ee5648b358a1dd7ca6736a56c19801d1486713d4",
+      "changes": []
+    },
+    {
+      "upstream": "fpga/modules/misc/src/mem_single_bank.sv",
+      "upstream_crlf_sha256": "6d1a795ca28d28b59b30937366b917809c251e7e985634cbe1d86cf924ca5ce5",
+      "upstream_lf_sha256": "54cc8ab8eae0383b7a8567033270ab7ce6d761df0a380200cb68e551f0971379",
+      "staged": "opl2/mem_single_bank.sv",
+      "staged_sha256": "e8a70ba17fd0e708ea3b35ae739c64ff970064b79310b921bbadeb8917c9dea7",
+      "changes": [
+        [
+          "implicit generate",
+          "explicit generate/endgenerate for Quartus21.1"
+        ]
+      ]
+    },
+    {
+      "upstream": "fpga/modules/misc/src/mem_single_bank_reset.sv",
+      "upstream_crlf_sha256": "844e346965ebe000478face721e68abeee0d3dafc198bc009fcc35880b5f435b",
+      "upstream_lf_sha256": "eda3334f0a8ddcdb2ae6789b29031a2a7abd3074174c78d4e53cd7212664e7c2",
+      "staged": "opl2/mem_single_bank_reset.sv",
+      "staged_sha256": "eda3334f0a8ddcdb2ae6789b29031a2a7abd3074174c78d4e53cd7212664e7c2",
+      "changes": []
+    },
+    {
+      "upstream": "fpga/modules/misc/src/pipeline_sr.sv",
+      "upstream_crlf_sha256": "3f33b90cc967458f3d9e95f2736a856d0e4a2dcfce88a1e55961537cf622043b",
+      "upstream_lf_sha256": "2b7d2b87b14644f45b354e2b8137054f85e86aabe1cf535b5036e74465e3af41",
+      "staged": "opl2/pipeline_sr.sv",
+      "staged_sha256": "2b7d2b87b14644f45b354e2b8137054f85e86aabe1cf535b5036e74465e3af41",
+      "changes": []
+    },
+    {
+      "upstream": "fpga/modules/operator/src/calc_envelope_shift.sv",
+      "upstream_crlf_sha256": "d8a69bbf7b914f7ccb8fcfccbd2e146d98fd2deabc9d955df29edea90351c020",
+      "upstream_lf_sha256": "bdfd06a559181d09d5d44998c014013c24c614eac1417b5cc829fe5a30af3bbd",
+      "staged": "opl2/calc_envelope_shift.sv",
+      "staged_sha256": "bdfd06a559181d09d5d44998c014013c24c614eac1417b5cc829fe5a30af3bbd",
+      "changes": []
+    },
+    {
+      "upstream": "fpga/modules/operator/src/calc_phase_inc.sv",
+      "upstream_crlf_sha256": "1b0caaae648bace7f391546465c36b337cb70739c934a6db35843badb1ee6211",
+      "upstream_lf_sha256": "8e618a8b80223bb1088837b89312c77caa44090d13a756e7e4912cb3edca75aa",
+      "staged": "opl2/calc_phase_inc.sv",
+      "staged_sha256": "8e618a8b80223bb1088837b89312c77caa44090d13a756e7e4912cb3edca75aa",
+      "changes": []
+    },
+    {
+      "upstream": "fpga/modules/operator/src/calc_rhythm_phase.sv",
+      "upstream_crlf_sha256": "d268f4a6f9601680b472ac059559d4bbb1456e28d7f59c6c012411e1917e690a",
+      "upstream_lf_sha256": "153fba1587ce1bea56d6b5c75cea7f56c71af056c5c979c89b2a3f9f0b13fe1d",
+      "staged": "opl2/calc_rhythm_phase.sv",
+      "staged_sha256": "153fba1587ce1bea56d6b5c75cea7f56c71af056c5c979c89b2a3f9f0b13fe1d",
+      "changes": []
+    },
+    {
+      "upstream": "fpga/modules/operator/src/envelope_generator.sv",
+      "upstream_crlf_sha256": "74bcc65b3daaac49e8cd9cf28f6ea99b270f26969549814c989c2b74b17086ad",
+      "upstream_lf_sha256": "8579eb0923796dccf180e4d961d8130143b8bd53bdb9aa52fe464c8d97220865",
+      "staged": "opl2/envelope_generator.sv",
+      "staged_sha256": "2e4cd7ac032e5938ee7e71a2022fe59e17592ddd6589a98716a0a23bf5cfcb1f",
+      "changes": [
+        [
+          "state_mem",
+          "clear internal state memory on soft reset/disable"
+        ],
+        [
+          "env_int_mem",
+          "clear internal state memory on soft reset/disable"
+        ],
+        [
+          "requested_rate_p0",
+          "defined default for invalid state; remove inferred latch"
+        ]
+      ]
+    },
+    {
+      "upstream": "fpga/modules/operator/src/ksl_add_rom.sv",
+      "upstream_crlf_sha256": "83819b03473a0303dd27f438c229481ae9ebf3b748b1da91ac4c2496a4785ecd",
+      "upstream_lf_sha256": "e8688919d7c00563ec53302eef84cefa8f13685490c3b81e227f76b1b8f38af6",
+      "staged": "opl2/ksl_add_rom.sv",
+      "staged_sha256": "e8688919d7c00563ec53302eef84cefa8f13685490c3b81e227f76b1b8f38af6",
+      "changes": []
+    },
+    {
+      "upstream": "fpga/modules/operator/src/operator.sv",
+      "upstream_crlf_sha256": "106f323022854bdf53d53f5b0ee72cd52ac5460b2905b58506be54ca9d57b701",
+      "upstream_lf_sha256": "62e774e581046833ac63674be06f79c5259a2070353757efa3994aab27d9f6be",
+      "staged": "opl2/operator.sv",
+      "staged_sha256": "1a7fed2671735f2f31c87430aeed31907ba94a022b8c6db3be1c0a5efab9aa95",
+      "changes": [
+        [
+          "feedback_mem",
+          "clear internal state memory on soft reset/disable"
+        ]
+      ]
+    },
+    {
+      "upstream": "fpga/modules/operator/src/opl2_exp_lut.sv",
+      "upstream_crlf_sha256": "6b1c60db711098ea220d8d7cea5b9201eb18c6289d8036a32176ba3de5bad219",
+      "upstream_lf_sha256": "368d149c853e494931141e957d3786ea54a5b46d8291e8783234ae13ccb44291",
+      "staged": "opl2/opl2_exp_lut.sv",
+      "staged_sha256": "368d149c853e494931141e957d3786ea54a5b46d8291e8783234ae13ccb44291",
+      "changes": []
+    },
+    {
+      "upstream": "fpga/modules/operator/src/opl2_log_sine_lut.sv",
+      "upstream_crlf_sha256": "63e0761c686e36bf8d7d423537765ae55f62c4735840dcace116a5c0e3aace7b",
+      "upstream_lf_sha256": "5a0304073db431076ddc53864f2038600221a5b1e7110797c503ce6a56a93250",
+      "staged": "opl2/opl2_log_sine_lut.sv",
+      "staged_sha256": "5a0304073db431076ddc53864f2038600221a5b1e7110797c503ce6a56a93250",
+      "changes": []
+    },
+    {
+      "upstream": "fpga/modules/operator/src/phase_generator.sv",
+      "upstream_crlf_sha256": "fd879476c016e76a1fa8a9041e31293aa25c1c5f06e79177707fce9e22f268de",
+      "upstream_lf_sha256": "678a5f9aa2b1b538312dd9f617bf539f07d95d9f2fd3d00eabdfe85d3d5899d0",
+      "staged": "opl2/phase_generator.sv",
+      "staged_sha256": "879b94745195a300be95684815441497ccf9129b5d409197426925d1ba9f0b11",
+      "changes": [
+        [
+          "phase memory reset",
+          "reset routed from parent operator"
+        ],
+        [
+          "phase_acc_mem",
+          "clear internal state memory on soft reset/disable"
+        ]
+      ]
+    },
+    {
+      "upstream": "fpga/modules/operator/src/tremolo.sv",
+      "upstream_crlf_sha256": "c8e6419278a98aa6fecaba1c5e6c964b3f8f3f155894f7aa5c493eb074bef9b2",
+      "upstream_lf_sha256": "24bad69dabfbcd5178dccda85fe65f6e90de4d0d8c0726a268848bb3841a8caf",
+      "staged": "opl2/tremolo.sv",
+      "staged_sha256": "24bad69dabfbcd5178dccda85fe65f6e90de4d0d8c0726a268848bb3841a8caf",
+      "changes": []
+    },
+    {
+      "upstream": "fpga/modules/operator/src/vibrato.sv",
+      "upstream_crlf_sha256": "b4176f6dc5da86d721ab5933c65d2687eee01c64d4edc107c6485ebd05f827d9",
+      "upstream_lf_sha256": "493137754f17527af0e9115aae8bfd4043f1d61235a323606f1d4fe80eb10b46",
+      "staged": "opl2/vibrato.sv",
+      "staged_sha256": "493137754f17527af0e9115aae8bfd4043f1d61235a323606f1d4fe80eb10b46",
+      "changes": []
+    },
+    {
+      "upstream": "fpga/modules/channels/src/channels.sv",
+      "upstream_crlf_sha256": "1261154a0e4c3611a7b92fdb13f8d8632a86165530f05addbf2bd172a8378b92",
+      "upstream_lf_sha256": "f3aea0f3afcf66ea8edc36e48ea0499128690969c875e41ae037467d36cd8c1b",
+      "staged": "opl2/channels.sv",
+      "staged_sha256": "b87319c5f60b7f368ed332d6a9fcc34bb5fa906810ff8c79f8f8acc0b741fe5d",
+      "changes": [
+        [
+          "operator_out_mem",
+          "clear internal state memory on soft reset/disable"
+        ]
+      ]
+    },
+    {
+      "upstream": "fpga/modules/channels/src/control_operators.sv",
+      "upstream_crlf_sha256": "8eb882578e80d7bc343b79c6304d8db93ed6087a5cde6be8458a9ceec3c891a5",
+      "upstream_lf_sha256": "cdc757204015b522e98b3031cb4b7e91a82fab34b0fc4a739704b929c6a8b26f",
+      "staged": "opl2/control_operators.sv",
+      "staged_sha256": "41bf61e9326e3f10ebad0f1cee1ecfd9d5f52895610c4935215c7312d65acd5d",
+      "changes": [
+        [
+          "register01[5]",
+          "waveform-select gate per YM3812 register description"
+        ]
+      ]
+    },
+    {
+      "upstream": "fpga/modules/channels/src/dac_prep.sv",
+      "upstream_crlf_sha256": "897f000f1328445688a30586c0aab9ff3128a8afe9ccad67acc6a6e9bebacf8f",
+      "upstream_lf_sha256": "12d1b6254404d76b15b0499c1dd5860fd9bc74c6512cdd1e20f2d23784d1907e",
+      "staged": "opl2/dac_prep.sv",
+      "staged_sha256": "12d1b6254404d76b15b0499c1dd5860fd9bc74c6512cdd1e20f2d23784d1907e",
+      "changes": []
+    }
+  ]
+}

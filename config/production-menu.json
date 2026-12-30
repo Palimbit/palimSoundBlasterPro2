@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "composition": "sb_card_production",
+  "card": {
+    "requested_signal": "requested_card[1:0]",
+    "applied_signal": "active_card[1:0]",
+    "choices": [
+      {
+        "value": 0,
+        "label": "None"
+      },
+      {
+        "value": 1,
+        "label": "AdLib"
+      },
+      {
+        "value": 2,
+        "label": "Snark Barker"
+      }
+    ],
+    "reserved_value": 3,
+    "reserved_behavior": "None"
+  },
+  "firmware": {
+    "requested_signal": "requested_bank",
+    "applied_signal": "active_bank",
+    "choices": [
+      {
+        "value": 0,
+        "label": "Creative 2.02"
+      },
+      {
+        "value": 1,
+        "label": "Anchor 2.01"
+      }
+    ],
+    "firmware_included": false
+  },
+  "pending_signal": "configuration_pending",
+  "apply_policy": "machine cold_reset; host drains CPU and DMA before applying",
+  "other_cold_options": [
+    "cms_enabled",
+    "gameport_enabled"
+  ],
+  "audio_implementation": "COMPACT_PCM selects digital output at compile time; ECONOMY selects the analog-network implementation only when COMPACT_PCM=0",
+  "qualified_clock_hz": 50000000,
+  "host_controls": {
+    "pc_speaker": "available for every card setting including None",
+    "volumes": "Compact PCM: synchronized card gain before clipping, no repeated host attenuation; independent host PC Speaker gain. Analog-network reference retains its separate modeled pot.",
+    "opl": "one externally owned engine with reset/enable following cold_reset and active_card",
+    "irq": "host routes the single request to an available PIC input; do not assume IRQ5",
+    "dma": "channel 1, adapter and controller owned by XT"
+  },
+  "osd_adapter_implemented": false
+}

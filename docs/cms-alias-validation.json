@@ -1,0 +1,364 @@
+{
+  "result": "pass",
+  "source_hashes": {
+    "rtl/card/sb_cms_pair.sv": "ee6f3b41eeb6c133284eb2e0276bc6e4778916ed471c9d0eb271aaed63397523",
+    "reference/saa1099/saa1099.sv": "84a9025e1f9409c7ab9794d577b30244b69700e6861ec1ace49dbef846e1a95d",
+    "rtl/analog/sb_audio_aperture.sv": "ca371b6b5da36e4f4b4106b1d0cc66c454bc3de5512492f7f1bb61933ecebe66",
+    "rtl/analog/sb_mixer_equiv.sv": "0efe594a5daee5ed763a95f3295b118d65ec5857d5c98cc41c7a10715ce86379",
+    "rtl/analog/sb_mixer_equiv_coeffs.svh": "3df714b6d7fe339667249e83eb8e90caf743df421adce15d9012fe33eea21101",
+    "tests/sb_cms_alias_tb.sv": "6506e509dba43137f0287d89befbf2e492d6aaf3df8e49da9283cfc8cacfeedf",
+    "tools/cms_alias_model.py": "1259756621e2f7872d9c3dcdaa9700a676afe87df37b6d987476b21e03a8e69d",
+    "tools/mixer_model.py": "f4e4d940b4e894b6f4bc6ed9e3794fbd6587b07d0108947196d6e09b49f0674f",
+    "tools/dac_switched_model.py": "6cb9558f93acc193c839ef77384c08bf66cf5916c6e70fee341a892e3f1d534b",
+    "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+    "tools/build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0",
+    "tools/qualify_audio_aperture.py": "86880d33c8bb349f19e91a6f86fb694ca55cb815584647b91951f621fa9c958b",
+    "tools/qualify_cms_alias.py": "d29ddd57be7cab78cae80c6e837643fc990a2342056b73e094927e27c71ddb24"
+  },
+  "crosscheck": {
+    "analog_absolute_error": 2.4981862635491553e-16,
+    "discrete_absolute_error": 9.098633726802785e-15
+  },
+  "sweep": {
+    "192000": {
+      "worst_error": {
+        "rate": 192000,
+        "octave": 7,
+        "register": 255,
+        "fundamental_hz": 6991.298828125,
+        "harmonic": 25,
+        "source_hz": 174782.470703125,
+        "signed_alias_hz": -17217.529296875,
+        "candidate_db": -63.42076482245365,
+        "reference_db": -84.5831335434414,
+        "error_db": -62.70628834379597
+      },
+      "worst_reference_alias": {
+        "rate": 192000,
+        "octave": 7,
+        "register": 254,
+        "harmonic": 25,
+        "source_hz": 174102.3832684825,
+        "signed_alias_hz": -17897.616731517483,
+        "reference_db": -84.49313893629954
+      },
+      "harmonic_limits": [
+        1023,
+        2047,
+        4095
+      ],
+      "worst_line_converged": true,
+      "note": "largest line in the finite sweep, not an infinite-spectrum bound or silicon measurement"
+    },
+    "384000": {
+      "worst_error": {
+        "rate": 384000,
+        "octave": 7,
+        "register": 255,
+        "fundamental_hz": 6991.298828125,
+        "harmonic": 53,
+        "source_hz": 370538.837890625,
+        "signed_alias_hz": -13461.162109375,
+        "candidate_db": -75.6593642251596,
+        "reference_db": -109.36192153844425,
+        "error_db": -75.48265076504967
+      },
+      "worst_reference_alias": {
+        "rate": 384000,
+        "octave": 7,
+        "register": 252,
+        "harmonic": 53,
+        "source_hz": 366246.88223938225,
+        "signed_alias_hz": -17753.11776061775,
+        "reference_db": -109.0687211480148
+      },
+      "harmonic_limits": [
+        1023,
+        2047,
+        4095
+      ],
+      "worst_line_converged": true,
+      "note": "largest line in the finite sweep, not an infinite-spectrum bound or silicon measurement"
+    }
+  },
+  "spectral_sweep_sha256": "6b562e059c379b76c8fe3a4e646b9bcf40849a88f617cadad17b8530b99da065",
+  "numerical_controls": [
+    {
+      "name": "negative-hz-radians",
+      "result": "rejected",
+      "assertion": "independent analog impedance and full-state ZOH crosscheck"
+    },
+    {
+      "name": "negative-continuous-as-discrete",
+      "result": "rejected",
+      "assertion": "independent analog impedance and full-state ZOH crosscheck"
+    }
+  ],
+  "runs": [
+    {
+      "name": "50000000-192000",
+      "result": "pass",
+      "clock_hz": 50000000,
+      "rate": 192000,
+      "analysis": {
+        "windows": 16384,
+        "source_transitions": 1194,
+        "exact_aperture_match": true,
+        "exact_mixer_match": true,
+        "spectrum": {
+          "harmonic": 25,
+          "alias_hz": 17217.529296875,
+          "measured_candidate_db": -63.4171842832422,
+          "predicted_candidate_db": -63.42076482245365,
+          "prediction_difference_db": 0.003580539211448297,
+          "fit_harmonics": 64,
+          "discarded_startup_windows": 512,
+          "reference": "1-unit source span times magnitude of analog DC gain",
+          "limitation": "isolated known tone; not a hardware capture or a complete-card noise floor"
+        }
+      },
+      "cms_hz": 7159090,
+      "bypass": 0,
+      "artifact_hashes": {
+        "events.csv": "3d01173fb02488333106177e3b94425460d040a172c0f29cd6eb378bd11b557d",
+        "averages.csv": "24ad69d9664af8b57c159b8ff8589d1af1e84c643e96b1ab4414c7c89a019b96",
+        "trace.csv": "0324832f0b661a1b2b8fc854f35ec0535fc7881811edca6da89bbd93b6abfddb",
+        "compile.log": "d55b3d19cf3048885e10241d7f3a95ef9fcfd0bd16e60d566a14db782bc87abe",
+        "simulation.log": "f965299e70ac33d0fa68197c87c674786c6ea3e9b98a62bd7c5bd276dbb1d1ae"
+      }
+    },
+    {
+      "name": "50000000-384000",
+      "result": "pass",
+      "clock_hz": 50000000,
+      "rate": 384000,
+      "analysis": {
+        "windows": 16384,
+        "source_transitions": 597,
+        "exact_aperture_match": true,
+        "exact_mixer_match": true,
+        "spectrum": {
+          "harmonic": 53,
+          "alias_hz": 13461.162109375,
+          "measured_candidate_db": -75.64817763188668,
+          "predicted_candidate_db": -75.6593642251596,
+          "prediction_difference_db": 0.011186593272924483,
+          "fit_harmonics": 64,
+          "discarded_startup_windows": 512,
+          "reference": "1-unit source span times magnitude of analog DC gain",
+          "limitation": "isolated known tone; not a hardware capture or a complete-card noise floor"
+        }
+      },
+      "cms_hz": 7159090,
+      "bypass": 0,
+      "artifact_hashes": {
+        "events.csv": "514b3ab248c7c9791548076e9dea26677927ef120006ac5c7e3a47a496fddf94",
+        "averages.csv": "e5412e092346f26b101ebede4e00f3fe73b231fda66e47b4bd811e776035dcf9",
+        "trace.csv": "4f2be3423126d776a24191ac8a0550bfe9eabaa747a1a256b353a8c03010ded0",
+        "compile.log": "88275a960f7adbc3ec074ea0f018fefb5d1343771cd0649158750472c0d8dd70",
+        "simulation.log": "a847d6d64771d52bd2a508f812dd45374b7d68d1cf5477d351ccb85c19597e0b"
+      }
+    },
+    {
+      "name": "28125000-192000",
+      "result": "pass",
+      "clock_hz": 28125000,
+      "rate": 192000,
+      "analysis": {
+        "windows": 16384,
+        "source_transitions": 1194,
+        "exact_aperture_match": true,
+        "exact_mixer_match": true,
+        "spectrum": {
+          "harmonic": 25,
+          "alias_hz": 17217.529296875,
+          "measured_candidate_db": -63.433886654001626,
+          "predicted_candidate_db": -63.42076482245365,
+          "prediction_difference_db": -0.01312183154797708,
+          "fit_harmonics": 64,
+          "discarded_startup_windows": 512,
+          "reference": "1-unit source span times magnitude of analog DC gain",
+          "limitation": "isolated known tone; not a hardware capture or a complete-card noise floor"
+        }
+      },
+      "cms_hz": 7159090,
+      "bypass": 0,
+      "artifact_hashes": {
+        "events.csv": "9ad4a0a4a5ce9fb1d570b46a25505cb45a053bc40a1b907de22dd63806a0a8b1",
+        "averages.csv": "bce10b6a932143f78e233d0cd07d58e4a30428fe20916f499bce0a6296b4f0fb",
+        "trace.csv": "7e988f2994377ea4cc9a29ac51f0c0873060304f1d33e5b6ad218c5222397322",
+        "compile.log": "634cb4bf979bc4391a54a503546aaabb778a0045a54f7147f5a500353e97c9a2",
+        "simulation.log": "4bb3289b6f9bff754a273c1498cac9eb1b7437c942d607611d03ec058abf2e6b"
+      }
+    },
+    {
+      "name": "28125000-384000",
+      "result": "pass",
+      "clock_hz": 28125000,
+      "rate": 384000,
+      "analysis": {
+        "windows": 16384,
+        "source_transitions": 597,
+        "exact_aperture_match": true,
+        "exact_mixer_match": true,
+        "spectrum": {
+          "harmonic": 53,
+          "alias_hz": 13461.162109375,
+          "measured_candidate_db": -75.66320871691367,
+          "predicted_candidate_db": -75.6593642251596,
+          "prediction_difference_db": -0.0038444917540658707,
+          "fit_harmonics": 64,
+          "discarded_startup_windows": 512,
+          "reference": "1-unit source span times magnitude of analog DC gain",
+          "limitation": "isolated known tone; not a hardware capture or a complete-card noise floor"
+        }
+      },
+      "cms_hz": 7159090,
+      "bypass": 0,
+      "artifact_hashes": {
+        "events.csv": "47d426ceb18d8cf6ab5df213c7be9acfeb3f5dc1bd8c79d2f549f229c72702c0",
+        "averages.csv": "fbce9ff2872f264ca176f583f329a2f608c79c5f354fd6862e19b1197f9f9ecb",
+        "trace.csv": "1b2cec45d8ac801a1a412b26d4de16d4bbd8f4e531e134a3a8061aec0d5bc718",
+        "compile.log": "c715a238fdeb5e5dae273091dcde4cf25ab92f4d6bd4c0a24a805b50c424acf4",
+        "simulation.log": "bd358ba56453804faae8c25f45dd5b709c33b1df8dc930dafa73a1974198aa1e"
+      }
+    },
+    {
+      "name": "negative-bypass",
+      "result": "rejected",
+      "assertion": "native mixer integer mismatch",
+      "cms_hz": 7159090,
+      "bypass": 1,
+      "artifact_hashes": {
+        "events.csv": "3d01173fb02488333106177e3b94425460d040a172c0f29cd6eb378bd11b557d",
+        "averages.csv": "24ad69d9664af8b57c159b8ff8589d1af1e84c643e96b1ab4414c7c89a019b96",
+        "trace.csv": "c0a4f1053713d64ac9ea972415ce73985a34992dc78a40384663839bcd177d7c",
+        "compile.log": "7fc80365446e8df8085237fc7cf84b9dad23c244965caae025bb40ec3e203079",
+        "simulation.log": "a5566ea20a87f70aff44e801dae0f25d199a7c33aaf39d4d14167b9b1e881e52",
+        "analysis.log": "d8618b9624bc9e198360c2f5d9e0d1662a397950170d1c08311bbd7f1ab1f812"
+      }
+    },
+    {
+      "name": "negative-cms-clock",
+      "result": "rejected",
+      "assertion": "CMS public tone cadence",
+      "cms_hz": 8000000,
+      "bypass": 0,
+      "artifact_hashes": {
+        "events.csv": "0553bfb16ff04872f7971533e930b2a2beef9bbfc3a4dbe12f858d0d759dd13b",
+        "averages.csv": "66c8356114b504da0657e1e27169a6607eb33e78bf2e3f6b409b5d17a14cb138",
+        "trace.csv": "9188fd6ca4268a730f929dee3e6527f4f6efa97f691196ba7043398454b1b95f",
+        "compile.log": "b197aef5355dcb4464a5e196098df5502fe55fa46ebd4b9c025c6cec002ad7b5",
+        "simulation.log": "ab07e3bcbbd12cb12e5f74d483934d32f37f7522c12fa9b5ed6e713753f341df"
+      }
+    }
+  ],
+  "engineering_line_limit_db": -80,
+  "proposed_average_then_mixer_accepted": false,
+  "scope": "isolated unchanged CMS/aperture/mixer experiment and linear spectral counterexample; no hardware measurement, complete chain or amplitude calibration",
+  "rtl_changed": false,
+  "area_rerun": false,
+  "board_test": false,
+  "firmware_used": false,
+  "total_native_windows": 65536,
+  "evidence_hashes": {
+    "50000000-192000-events.csv": "3d01173fb02488333106177e3b94425460d040a172c0f29cd6eb378bd11b557d",
+    "50000000-192000-averages.csv": "24ad69d9664af8b57c159b8ff8589d1af1e84c643e96b1ab4414c7c89a019b96",
+    "50000000-192000-trace.csv": "0324832f0b661a1b2b8fc854f35ec0535fc7881811edca6da89bbd93b6abfddb",
+    "50000000-192000-compile.log": "d55b3d19cf3048885e10241d7f3a95ef9fcfd0bd16e60d566a14db782bc87abe",
+    "50000000-192000-simulation.log": "f965299e70ac33d0fa68197c87c674786c6ea3e9b98a62bd7c5bd276dbb1d1ae",
+    "50000000-384000-events.csv": "514b3ab248c7c9791548076e9dea26677927ef120006ac5c7e3a47a496fddf94",
+    "50000000-384000-averages.csv": "e5412e092346f26b101ebede4e00f3fe73b231fda66e47b4bd811e776035dcf9",
+    "50000000-384000-trace.csv": "4f2be3423126d776a24191ac8a0550bfe9eabaa747a1a256b353a8c03010ded0",
+    "50000000-384000-compile.log": "88275a960f7adbc3ec074ea0f018fefb5d1343771cd0649158750472c0d8dd70",
+    "50000000-384000-simulation.log": "a847d6d64771d52bd2a508f812dd45374b7d68d1cf5477d351ccb85c19597e0b",
+    "28125000-192000-events.csv": "9ad4a0a4a5ce9fb1d570b46a25505cb45a053bc40a1b907de22dd63806a0a8b1",
+    "28125000-192000-averages.csv": "bce10b6a932143f78e233d0cd07d58e4a30428fe20916f499bce0a6296b4f0fb",
+    "28125000-192000-trace.csv": "7e988f2994377ea4cc9a29ac51f0c0873060304f1d33e5b6ad218c5222397322",
+    "28125000-192000-compile.log": "634cb4bf979bc4391a54a503546aaabb778a0045a54f7147f5a500353e97c9a2",
+    "28125000-192000-simulation.log": "4bb3289b6f9bff754a273c1498cac9eb1b7437c942d607611d03ec058abf2e6b",
+    "28125000-384000-events.csv": "47d426ceb18d8cf6ab5df213c7be9acfeb3f5dc1bd8c79d2f549f229c72702c0",
+    "28125000-384000-averages.csv": "fbce9ff2872f264ca176f583f329a2f608c79c5f354fd6862e19b1197f9f9ecb",
+    "28125000-384000-trace.csv": "1b2cec45d8ac801a1a412b26d4de16d4bbd8f4e531e134a3a8061aec0d5bc718",
+    "28125000-384000-compile.log": "c715a238fdeb5e5dae273091dcde4cf25ab92f4d6bd4c0a24a805b50c424acf4",
+    "28125000-384000-simulation.log": "bd358ba56453804faae8c25f45dd5b709c33b1df8dc930dafa73a1974198aa1e",
+    "negative-bypass-events.csv": "3d01173fb02488333106177e3b94425460d040a172c0f29cd6eb378bd11b557d",
+    "negative-bypass-averages.csv": "24ad69d9664af8b57c159b8ff8589d1af1e84c643e96b1ab4414c7c89a019b96",
+    "negative-bypass-trace.csv": "c0a4f1053713d64ac9ea972415ce73985a34992dc78a40384663839bcd177d7c",
+    "negative-bypass-compile.log": "7fc80365446e8df8085237fc7cf84b9dad23c244965caae025bb40ec3e203079",
+    "negative-bypass-simulation.log": "a5566ea20a87f70aff44e801dae0f25d199a7c33aaf39d4d14167b9b1e881e52",
+    "negative-bypass-analysis.log": "d8618b9624bc9e198360c2f5d9e0d1662a397950170d1c08311bbd7f1ab1f812",
+    "negative-cms-clock-events.csv": "0553bfb16ff04872f7971533e930b2a2beef9bbfc3a4dbe12f858d0d759dd13b",
+    "negative-cms-clock-averages.csv": "66c8356114b504da0657e1e27169a6607eb33e78bf2e3f6b409b5d17a14cb138",
+    "negative-cms-clock-trace.csv": "9188fd6ca4268a730f929dee3e6527f4f6efa97f691196ba7043398454b1b95f",
+    "negative-cms-clock-compile.log": "b197aef5355dcb4464a5e196098df5502fe55fa46ebd4b9c025c6cec002ad7b5",
+    "negative-cms-clock-simulation.log": "ab07e3bcbbd12cb12e5f74d483934d32f37f7522c12fa9b5ed6e713753f341df",
+    "result.json": "d95f637b00960da89518ac28a54e6de219c3a0251049348f1a27732b7960f4d1",
+    "inputs.json": "0b00cedcaa8bd1adc40eec24a16b4fe1686034d805a22452ef1b8b28694c28bc",
+    "spectral-sweep.csv": "6b562e059c379b76c8fe3a4e646b9bcf40849a88f617cadad17b8530b99da065",
+    "hdl-dsp-50000000.log": "eaa2445710d7367df62b11e5ae6cecf6315be4a002794dd30b9d2cd2640077ed",
+    "hdl-dsp-28125000.log": "901bd312c95b87a59ed6e16f7e1f6777e8092aa245d9c3c48d2b6ba768df7a48",
+    "hdl-dsp-12000000.log": "ec7bcc266585ff60c17f903a406328a224359ab97790984945ff2677ad6c7172",
+    "hdl-bus.log": "a58776b5093f6287d49d3a8c9499d080b2768542f654e99c4d5ee6f6867f0e4b",
+    "hdl-negative-length.log": "cec9812997af2861f1e383a214fe1228737294e9286ad6322441127914283bc6",
+    "hdl-negative-irq.log": "7dfa886a8d71332bf7a39d6b7b307d6db784f3c8bc76cdffd9fa33ebf2882b0a",
+    "hdl.json": "b38f3b8b9a7bb47982732f23dd548dc61ba86d7deff44eb7853d1f45d74e1fc6"
+  },
+  "hdl_regression": {
+    "result": "pass",
+    "tests": [
+      {
+        "name": "dsp-50000000",
+        "clock_hz": 50000000,
+        "result": "pass",
+        "summary": "PASS DSP clock=50000000 checks=196734 samples=65549"
+      },
+      {
+        "name": "dsp-28125000",
+        "clock_hz": 28125000,
+        "result": "pass",
+        "summary": "PASS DSP clock=28125000 checks=196734 samples=65549"
+      },
+      {
+        "name": "dsp-12000000",
+        "clock_hz": 12000000,
+        "result": "pass",
+        "summary": "PASS DSP clock=12000000 checks=196734 samples=65549"
+      },
+      {
+        "name": "bus",
+        "clock_hz": null,
+        "result": "pass",
+        "summary": "PASS BYTE BUS: reset, response, stalls, absent card, OPL passthrough, aliases"
+      },
+      {
+        "name": "negative-length",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "summary": "REJECTED negative-length: middle DMA byte"
+      },
+      {
+        "name": "negative-irq",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "summary": "REJECTED negative-irq: reading data does not acknowledge IRQ"
+      }
+    ],
+    "physical_board": false,
+    "provenance": "No third-party HDL, firmware, DOS executables or audio assets",
+    "sources": {
+      "rtl\\sb_dsp.sv": "274b26a8651ebe1ce605ff5c571618b5ab1cc94e5f5f1550ac54c086f1c1cd07",
+      "rtl\\sb_byte_bus.sv": "5bf3798ffb9f0378cdfbb2ce878f8aefd1fbe6a912caf443d123b9fbd25be4b1",
+      "tests\\sb_dsp_tb.sv": "cbea9a63395981e127911bc7c1fd014c825f5b181ea86f35487dabcadd6a2bd8",
+      "tests\\sb_byte_bus_tb.sv": "e31d100b6a354ae38c5e89243d85052cf954d119d85919312dd30988693e0bbc",
+      "tools\\simulate.py": "9d74b9e710497e9884d3cb3dc4cef20876cacdf1fff9ff9a0cf1b61c58eb9cee",
+      "tools\\build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0"
+    }
+  },
+  "previous_sources_unchanged": true,
+  "original_reference_intact": true,
+  "packager_sha256": "87e75f225a46107cd44bd845a52ddbc578672229a109a7e75fe1e996575e7e2c",
+  "documentation_sha256": "678d8d4d9495c120b57d0eec263b0d3309c0269848ade9d6dcaf079719c595f3",
+  "status_document_sha256": "d63c4e367b84e9d882aa11e0a8ea9bb5316b0df8117f0e3629cda9e0b24e1c4b",
+  "plot_sha256": "89755f53593076475ca4d587cb4227ece32a54cc1fc34a59768acf8d5e4dfd29"
+}

@@ -1,0 +1,1132 @@
+{
+  "result": "pass",
+  "probe": false,
+  "source_hashes": {
+    "rtl/analog/sb_audio_chain.sv": "26d558337c877882da12d6ecbebd32f160299abd6c29da870f0dee1b6875db79",
+    "rtl/analog/sb_audio_output.sv": "6c390a206c5bce18ba62c4921e1fd3f4f8164c83c967894e306586d12a289542",
+    "rtl/analog/sb_audio_fine_sources.sv": "9d8312f34e4f454e39e441834dc042966a6807d79de1e2a6e48c16eb5e8d7f61",
+    "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+    "rtl/analog/sb_audio_frame_sum.sv": "8179e0ab60841630e3885e5d345daf7751b311633813128b2aed5bb8d25bea47",
+    "rtl/analog/sb_audio_decimator.sv": "3b3b7bc859471f6bf188e1b183c35afbacc43142a3dc8f9cd3cd99f4829e6b9f",
+    "rtl/analog/sb_audio_normalize.sv": "a5a59c7ce5a15b1a85e6e6b6fa21496b341624fbf96ddcc53477dec768a7e09f",
+    "rtl/analog/sb_audio_decimator_coeffs.svh": "97e02cd25281660d5cdb8db2b09689a0c18bb3a74a314535c98f76e214d7b649",
+    "rtl/analog/sb_audio_output_coeffs.svh": "1e930d00fcadd49714e8028a15a821f6d44c8b90b844afb07108b247802a701f",
+    "rtl/analog/sb_cms_prefilter_coeffs.svh": "1b6b7515dc32ec798a2bf8702b783ed2178f499f5342e006773aba39a8cbea59",
+    "rtl/analog/sb_dac_switched_coeffs.svh": "35584ff91e6fa4d4ce8c1c58f7eeb917d4c51dd23bacf154ee07b236f68b9086",
+    "rtl/analog/sb_dac_volume_coeffs.svh": "332ce7d1276deba4465f3fd133f9ff9d5e64195ed126b4f0d1ea482906cb41a8",
+    "rtl/analog/sb_dsp_event_coeffs.svh": "2e1d21483c908fdbbd971d333ac782b87e7d3c8160fee1d519203bdd5b4afd6c",
+    "rtl/analog/sb_mixer_equiv_coeffs.svh": "3df714b6d7fe339667249e83eb8e90caf743df421adce15d9012fe33eea21101",
+    "rtl/analog/sb_opl_prefilter_coeffs.svh": "7744e6b689be7f43273e148be3f212edfc7665d436e743fde11586554495283b",
+    "tests/sb_audio_transients_tb.sv": "69fdf9c8121fce6f41c0c93937a9922fa602cc0f06b7aa8962e3973edf9f71f9",
+    "tools/qualify_audio_transients.py": "cd6ed92b22cc40692264dbbfff5c31e5408df2f05d95111a0cbfb7ac2f69bb2a",
+    "tools/audio_transients_model.py": "4a62b7ad7676b2757758e0237404286497a8209d1f2e18daa85461c797510618",
+    "tools/qualify_audio_response.py": "e885edd14e49d9e87e88ff5fb57b2868e55a154b9c9748276998cc47cf23ac77",
+    "tools/audio_response_model.py": "7e5eaf9caef65036395d119f57564dfa34b9f573cd0712bab42adb196584c719",
+    "tools/audio_output_model.py": "dddc03b2aaa8d5a9f7eec49809333c5e357081e31f79972949dbdb23903852a5",
+    "tools/dsp_event_model.py": "1fe786be23b3d80e09b5d453d5cb0d9f0070e22441de7cc079e5ae7660714de8",
+    "tools/cms_prefilter_model.py": "620eef89127002826bc3e5b7ff0fa9d7b8bd3a90c17813a1ef1cd48a3284a404",
+    "tools/opl_prefilter_model.py": "b73da6ebfe7bb8d75e44133e559541074d3d2d2398918dca41b6155c49cc4359",
+    "tools/mixer_model.py": "f4e4d940b4e894b6f4bc6ed9e3794fbd6587b07d0108947196d6e09b49f0674f",
+    "tools/dac_linear_model.py": "e2165688438f4cc36ebcacfd8893beecbd2b614ff37ade246e375fe0f3440aed",
+    "tools/dac_volume_model.py": "29f731e7b137b64ebd9c4e0bf68e8b275ff3e480274c190f1b3759f9e97f9e6c",
+    "tools/dac_switched_model.py": "6cb9558f93acc193c839ef77384c08bf66cf5916c6e70fee341a892e3f1d534b",
+    "tools/audio_decimator_model.py": "850b458a4dcc4b089e9ec3984a2f4a6debba26a757071afc9cc52608cf64842b",
+    "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+    "tools/build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0"
+  },
+  "tools": {
+    "<repo>/work/toolchain/ucrt64/bin/verilator_bin.exe": "8987e8fbc4c0e884e4df18bc716c4bfced2973f84ff124ba63f1a747e8191c10",
+    "C:\\msys64\\ucrt64\\bin\\mingw32-make.exe": "ba75039b69c8029fda062fef9f34a142e369e9253bc22940cf6df79f39f62619"
+  },
+  "continuous_crosscheck": {
+    "max_impedance_error": 3.058037538392109e-16,
+    "max_independent_transition_error": 2.220446049250313e-16,
+    "states": 17,
+    "ideal_mute": true,
+    "volume_rule": "setting latched for a fine job applies over that represented interval; capacitor coordinates retained"
+  },
+  "runs": [
+    {
+      "name": "50000000-384000-48000-0",
+      "result": "pass",
+      "clock_hz": 50000000,
+      "grid_hz": 384000,
+      "pcm_hz": 48000,
+      "mode": 0,
+      "analysis": {
+        "fine_frames": 65536,
+        "pcm_frames": 2048,
+        "duration_seconds": 0.042666666666666665,
+        "exact_source_outputs": true,
+        "exact_common_states": true,
+        "exact_fir": true,
+        "exact_pcm": true,
+        "volume_settings": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "busy_volume_changes": 4,
+        "volume_zero_tail_peak_volts": 0.011952504515647888,
+        "common_numeric_max_error_volts": 4.967910671727083e-08,
+        "continuous_max_error_volts": 2.862863868358101e-05,
+        "continuous_rms_error_volts": 1.0409419127592836e-06,
+        "continuous_tolerance_volts": 0.0001,
+        "floating_grid_refinement": null,
+        "peak_source_state_volts": 2.6378208100795746,
+        "peak_mix_volts": 0.9896763376891613,
+        "peak_common_state_volts": 0.45546460755576845,
+        "peak_common_output_volts": 0.42445850744843483,
+        "peak_fir_volts": 0.4146854802966118,
+        "default_pcm_headroom_volts": 3.585314519703388,
+        "default_pcm_headroom_db": 19.68682323972521,
+        "pcm_max_rounding_error_volts": 6.103143095970154e-05,
+        "narrow_negative_clip_channel_samples": 0,
+        "narrow_positive_clip_channel_samples": 0,
+        "narrow_last_64_frames_unclipped": true,
+        "observed_accumulators": {
+          "source": {
+            "width_bits": 68,
+            "peak_magnitude_integer": 760300084742105113,
+            "headroom_bits": 7.6006534350418065
+          },
+          "common": {
+            "width_bits": 84,
+            "peak_magnitude_integer": 2150870796887237276573,
+            "headroom_bits": 12.134589142896601
+          },
+          "fir": {
+            "width_bits": 72,
+            "peak_magnitude_integer": 129968165131873924,
+            "headroom_bits": 14.14906409928264
+          }
+        },
+        "scope": "Finite held synthetic steps; continuous ideal 17-state stereo reference with sampled volume control, before PCM. Source-state peaks from the integer reference checked through every contribution. No physical calibration or worst-case proof."
+      },
+      "artifact_hashes": {
+        "comparison.csv": "d7034fdafbe1610bd715f5b6c927aa0231418c85960b5ae0e58c937db597183e",
+        "events.csv": "4c16dc7dc4bdc8920aaf0e534c0fb0f9654b342beb287babfe6fbfecb095f58c",
+        "fine.csv": "e7f75ae7a53ad55f925f43839294f3485d385d8c5c3f0b44312469ea03056944",
+        "markers.csv": "c487ff2574b48c1f4b55ec8e96ff536d04f6fa866fbecacc02816dc2378914e9",
+        "pcm.csv": "d49dbdd7940f87cbb69e4f50aefc9972da5ccadcbfcf7228a16996774c52b7cc",
+        "simulation.log": "44100994b3027756455ddebb3b48bcd1747bc2e1e489ed5e632973acada3afaf",
+        "sums.csv": "5e9fa7d69d3cd2c3d68637c3d980354b4303286924ce3001bf17280e6e624cc2"
+      }
+    },
+    {
+      "name": "50000000-384000-48000-1",
+      "result": "pass",
+      "clock_hz": 50000000,
+      "grid_hz": 384000,
+      "pcm_hz": 48000,
+      "mode": 1,
+      "analysis": {
+        "fine_frames": 16384,
+        "pcm_frames": 512,
+        "duration_seconds": 0.010666666666666666,
+        "exact_source_outputs": true,
+        "exact_common_states": true,
+        "exact_fir": true,
+        "exact_pcm": true,
+        "volume_settings": [
+          3
+        ],
+        "busy_volume_changes": 0,
+        "volume_zero_tail_peak_volts": null,
+        "common_numeric_max_error_volts": 2.7193830402783004e-08,
+        "continuous_max_error_volts": 0.00036370421945242093,
+        "continuous_rms_error_volts": 2.5772216311204696e-05,
+        "continuous_tolerance_volts": 0.001,
+        "floating_grid_refinement": {
+          "points": [
+            {
+              "fine_hz": 1536000,
+              "max_error_volts": 0.0003636598096645738,
+              "rms_error_volts": 2.5772932226646456e-05
+            },
+            {
+              "fine_hz": 3072000,
+              "max_error_volts": 9.529447678269243e-05,
+              "rms_error_volts": 6.761798660757868e-06
+            },
+            {
+              "fine_hz": 6144000,
+              "max_error_volts": 1.999018187870405e-05,
+              "rms_error_volts": 1.417154704477894e-06
+            }
+          ],
+          "scope": "Floating arithmetic experiments only, fixed coarse grid and FIR; no higher-rate RTL implementation, area or timing claim."
+        },
+        "peak_source_state_volts": 5.412371106445789,
+        "peak_mix_volts": 4.580068681389093,
+        "peak_common_state_volts": 1.961190449714195,
+        "peak_common_output_volts": 1.9603739753365517,
+        "peak_fir_volts": 1.9609324410557747,
+        "default_pcm_headroom_volts": 2.0390675589442253,
+        "default_pcm_headroom_db": 6.191947198304028,
+        "pcm_max_rounding_error_volts": 6.100162863731384e-05,
+        "narrow_negative_clip_channel_samples": 94,
+        "narrow_positive_clip_channel_samples": 94,
+        "narrow_last_64_frames_unclipped": true,
+        "observed_accumulators": {
+          "source": {
+            "width_bits": 68,
+            "peak_magnitude_integer": 1560009760417481892,
+            "headroom_bits": 6.563739236490051
+          },
+          "common": {
+            "width_bits": 84,
+            "peak_magnitude_integer": 9261460046260008657176,
+            "headroom_bits": 10.028270358647092
+          },
+          "fir": {
+            "width_bits": 72,
+            "peak_magnitude_integer": 614430470389383073,
+            "headroom_bits": 11.907972623997637
+          }
+        },
+        "scope": "Finite held synthetic steps; continuous ideal 17-state stereo reference with sampled volume control, before PCM. Source-state peaks from the integer reference checked through every contribution. No physical calibration or worst-case proof."
+      },
+      "artifact_hashes": {
+        "comparison.csv": "3a1f0ef069a522c67379377b0d1ba6c756692a7c1bc491c23ad6a54f2bca65de",
+        "events.csv": "4040588fe3feefcce349b1bf2c8107cf27c52791d2947649d12d9f518758209e",
+        "fine.csv": "c0d84078f8745a46eb8b9981a85bd84435fcd8144235e73928d13ffd98b75161",
+        "markers.csv": "978e287dea1eb5265bf383324625c17688ec921430c6f3b95c279970ffffa5b4",
+        "pcm.csv": "7373e6db8056d199a7083213a559cb0e58d2f75645991f00566020f62874ae74",
+        "simulation.log": "bd4afb98f4230dac9d6d816d4582de91024a238e79a7b9f6236abc5c199890d0",
+        "sums.csv": "790cfba30730bf9023d8727d4cf18b281e87432643a5a8418176b09fdcbd9ddd"
+      }
+    },
+    {
+      "name": "28125000-192000-48000-0",
+      "result": "pass",
+      "clock_hz": 28125000,
+      "grid_hz": 192000,
+      "pcm_hz": 48000,
+      "mode": 0,
+      "analysis": {
+        "fine_frames": 65536,
+        "pcm_frames": 2048,
+        "duration_seconds": 0.042666666666666665,
+        "exact_source_outputs": true,
+        "exact_common_states": true,
+        "exact_fir": true,
+        "exact_pcm": true,
+        "volume_settings": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "busy_volume_changes": 4,
+        "volume_zero_tail_peak_volts": 0.011951584368944168,
+        "common_numeric_max_error_volts": 8.439498516699118e-08,
+        "continuous_max_error_volts": 2.648341789857067e-05,
+        "continuous_rms_error_volts": 1.0201856914175977e-06,
+        "continuous_tolerance_volts": 0.0001,
+        "floating_grid_refinement": null,
+        "peak_source_state_volts": 2.6378265284001827,
+        "peak_mix_volts": 0.989673338830471,
+        "peak_common_state_volts": 0.4554666935437126,
+        "peak_common_output_volts": 0.4247099198400974,
+        "peak_fir_volts": 0.4147324375808239,
+        "default_pcm_headroom_volts": 3.585267562419176,
+        "default_pcm_headroom_db": 19.685839740864107,
+        "pcm_max_rounding_error_volts": 6.103143095970154e-05,
+        "narrow_negative_clip_channel_samples": 0,
+        "narrow_positive_clip_channel_samples": 0,
+        "narrow_last_64_frames_unclipped": true,
+        "observed_accumulators": {
+          "source": {
+            "width_bits": 68,
+            "peak_magnitude_integer": 760301732777409963,
+            "headroom_bits": 7.600650307842649
+          },
+          "common": {
+            "width_bits": 84,
+            "peak_magnitude_integer": 2150880647676888860993,
+            "headroom_bits": 12.134582535501664
+          },
+          "fir": {
+            "width_bits": 72,
+            "peak_magnitude_integer": 130239402558578573,
+            "headroom_bits": 14.146056400193686
+          }
+        },
+        "scope": "Finite held synthetic steps; continuous ideal 17-state stereo reference with sampled volume control, before PCM. Source-state peaks from the integer reference checked through every contribution. No physical calibration or worst-case proof."
+      },
+      "artifact_hashes": {
+        "comparison.csv": "39b05a485788880f334c60f7feddafb448a212fdf9127fcf2ecebf7edb2f8257",
+        "events.csv": "d3a3a0be0ae6a87875eb3ae9e44b9725feee6930de5f859c54ccce274c135137",
+        "fine.csv": "d8acc4f28a55c5374a01a0ca7484438313981f5ec7230c40073329f8d3905b68",
+        "markers.csv": "ede7ed0dbf80fdf739512ac4bb84ceadf4440374c9d78669596ea4fd2f925832",
+        "pcm.csv": "55822ebf4a5f602b3cf16e5505c346e8ee65a2c0d37ab6e5062bc49f63f50ddc",
+        "simulation.log": "1fe7c8671797396dd133d94288bf144fa3b0f82b269cb08451ba8a7819dab967",
+        "sums.csv": "e964f4a4105dcffc6fac8dd9ce5058639c30efe9df8a55cbef209021acb886b1"
+      }
+    },
+    {
+      "name": "28125000-192000-48000-1",
+      "result": "pass",
+      "clock_hz": 28125000,
+      "grid_hz": 192000,
+      "pcm_hz": 48000,
+      "mode": 1,
+      "analysis": {
+        "fine_frames": 16384,
+        "pcm_frames": 512,
+        "duration_seconds": 0.010666666666666666,
+        "exact_source_outputs": true,
+        "exact_common_states": true,
+        "exact_fir": true,
+        "exact_pcm": true,
+        "volume_settings": [
+          3
+        ],
+        "busy_volume_changes": 0,
+        "volume_zero_tail_peak_volts": null,
+        "common_numeric_max_error_volts": 1.0323732757555604e-08,
+        "continuous_max_error_volts": 0.00035052199355645186,
+        "continuous_rms_error_volts": 2.6010360959233237e-05,
+        "continuous_tolerance_volts": 0.001,
+        "floating_grid_refinement": {
+          "points": [
+            {
+              "fine_hz": 1536000,
+              "max_error_volts": 0.0003505172294824277,
+              "rms_error_volts": 2.6010303428179294e-05
+            },
+            {
+              "fine_hz": 3072000,
+              "max_error_volts": 5.393313715673642e-05,
+              "rms_error_volts": 3.983824325730217e-06
+            },
+            {
+              "fine_hz": 6144000,
+              "max_error_volts": 1.6159770882318014e-05,
+              "rms_error_volts": 1.1955840735021446e-06
+            }
+          ],
+          "scope": "Floating arithmetic experiments only, fixed coarse grid and FIR; no higher-rate RTL implementation, area or timing claim."
+        },
+        "peak_source_state_volts": 5.412371128797531,
+        "peak_mix_volts": 4.580068942159414,
+        "peak_common_state_volts": 1.9611901983153075,
+        "peak_common_output_volts": 1.9603731520473957,
+        "peak_fir_volts": 1.960998311638832,
+        "default_pcm_headroom_volts": 2.039001688361168,
+        "default_pcm_headroom_db": 6.19165543149275,
+        "pcm_max_rounding_error_volts": 6.1005353927612305e-05,
+        "narrow_negative_clip_channel_samples": 94,
+        "narrow_positive_clip_channel_samples": 94,
+        "narrow_last_64_frames_unclipped": true,
+        "observed_accumulators": {
+          "source": {
+            "width_bits": 68,
+            "peak_magnitude_integer": 1560009766854764120,
+            "headroom_bits": 6.563739230536861
+          },
+          "common": {
+            "width_bits": 84,
+            "peak_magnitude_integer": 9261458859056052504283,
+            "headroom_bits": 10.028270543582664
+          },
+          "fir": {
+            "width_bits": 72,
+            "peak_magnitude_integer": 615685725317694892,
+            "headroom_bits": 11.90502826687915
+          }
+        },
+        "scope": "Finite held synthetic steps; continuous ideal 17-state stereo reference with sampled volume control, before PCM. Source-state peaks from the integer reference checked through every contribution. No physical calibration or worst-case proof."
+      },
+      "artifact_hashes": {
+        "comparison.csv": "d2bc74112b03ec597b88636dc695d2f19accc5a40f41eaccd0234c743559217e",
+        "events.csv": "75603410b64371985fd50a3cedd5299398ae49122d450b576a2e97b797281a77",
+        "fine.csv": "39b1ea1d28d0b452c020b95d1bd95399658502eae8377eda85661ca2eabf7479",
+        "markers.csv": "328ed80d79150a45551d7bd607444e8bde31094243f160b234a37608f87b0dad",
+        "pcm.csv": "b0c617b2d11a303fc7b20f52b5ee1a6905e0ee0f41a11bacf0f30530e5230a19",
+        "simulation.log": "301dd67ede77e5dc6e5e3ae370b4635f74d400ab9878d2594c249a40d727ed46",
+        "sums.csv": "d88d89e65d1b7600202fb61b20c05147abae1c056b393b91b641236fcc6498d3"
+      }
+    },
+    {
+      "name": "50000000-192000-96000-0",
+      "result": "pass",
+      "clock_hz": 50000000,
+      "grid_hz": 192000,
+      "pcm_hz": 96000,
+      "mode": 0,
+      "analysis": {
+        "fine_frames": 65536,
+        "pcm_frames": 4096,
+        "duration_seconds": 0.042666666666666665,
+        "exact_source_outputs": true,
+        "exact_common_states": true,
+        "exact_fir": true,
+        "exact_pcm": true,
+        "volume_settings": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "busy_volume_changes": 4,
+        "volume_zero_tail_peak_volts": 0.011952504515647888,
+        "common_numeric_max_error_volts": 4.967910671727083e-08,
+        "continuous_max_error_volts": 4.260070545347716e-05,
+        "continuous_rms_error_volts": 1.3030891815526383e-06,
+        "continuous_tolerance_volts": 0.0001,
+        "floating_grid_refinement": null,
+        "peak_source_state_volts": 2.6378208100795746,
+        "peak_mix_volts": 0.9896763376891613,
+        "peak_common_state_volts": 0.45546460755576845,
+        "peak_common_output_volts": 0.42445850744843483,
+        "peak_fir_volts": 0.41570933908224106,
+        "default_pcm_headroom_volts": 3.584290660917759,
+        "default_pcm_headroom_db": 19.665404202139833,
+        "pcm_max_rounding_error_volts": 6.103143095970154e-05,
+        "narrow_negative_clip_channel_samples": 0,
+        "narrow_positive_clip_channel_samples": 0,
+        "narrow_last_64_frames_unclipped": true,
+        "observed_accumulators": {
+          "source": {
+            "width_bits": 68,
+            "peak_magnitude_integer": 760300084742105113,
+            "headroom_bits": 7.6006534350418065
+          },
+          "common": {
+            "width_bits": 84,
+            "peak_magnitude_integer": 2150870796887237276573,
+            "headroom_bits": 12.134589142896601
+          },
+          "fir": {
+            "width_bits": 72,
+            "peak_magnitude_integer": 130584785047990352,
+            "headroom_bits": 14.142235574368428
+          }
+        },
+        "scope": "Finite held synthetic steps; continuous ideal 17-state stereo reference with sampled volume control, before PCM. Source-state peaks from the integer reference checked through every contribution. No physical calibration or worst-case proof."
+      },
+      "artifact_hashes": {
+        "comparison.csv": "9c58a4eb168be21c82a49d573fb567a44aa54fbaab685a8a2d4e9c6a0f7ca44b",
+        "events.csv": "4c16dc7dc4bdc8920aaf0e534c0fb0f9654b342beb287babfe6fbfecb095f58c",
+        "fine.csv": "fbc5c6f4a40c185fc9a6cba1699b6084f8e0842951194d5add104cca733bb857",
+        "markers.csv": "c487ff2574b48c1f4b55ec8e96ff536d04f6fa866fbecacc02816dc2378914e9",
+        "pcm.csv": "982d0eda2f87d810e6c3bf974120a6cabb1ae1deede6025e50fcf0773fe03401",
+        "simulation.log": "933204e7d97d15948c34ebbb583b7bb2a9d5eca9c436f3e5f53e9b017cda08bc",
+        "sums.csv": "0f0e068b024dbdb8503ed93beb052af746dc6e2734a6d78a8b9ac117fe1fa694"
+      }
+    },
+    {
+      "name": "50000000-192000-96000-1",
+      "result": "pass",
+      "clock_hz": 50000000,
+      "grid_hz": 192000,
+      "pcm_hz": 96000,
+      "mode": 1,
+      "analysis": {
+        "fine_frames": 16384,
+        "pcm_frames": 1024,
+        "duration_seconds": 0.010666666666666666,
+        "exact_source_outputs": true,
+        "exact_common_states": true,
+        "exact_fir": true,
+        "exact_pcm": true,
+        "volume_settings": [
+          3
+        ],
+        "busy_volume_changes": 0,
+        "volume_zero_tail_peak_volts": null,
+        "common_numeric_max_error_volts": 2.7193830402783004e-08,
+        "continuous_max_error_volts": 0.0005502216036152863,
+        "continuous_rms_error_volts": 3.2901523743498416e-05,
+        "continuous_tolerance_volts": 0.001,
+        "floating_grid_refinement": {
+          "points": [
+            {
+              "fine_hz": 1536000,
+              "max_error_volts": 0.0005501703149501935,
+              "rms_error_volts": 3.2902227378338655e-05
+            },
+            {
+              "fine_hz": 3072000,
+              "max_error_volts": 0.0001428834130123846,
+              "rms_error_volts": 8.611759999849838e-06
+            },
+            {
+              "fine_hz": 6144000,
+              "max_error_volts": 3.0123269799231522e-05,
+              "rms_error_volts": 1.807569716948579e-06
+            }
+          ],
+          "scope": "Floating arithmetic experiments only, fixed coarse grid and FIR; no higher-rate RTL implementation, area or timing claim."
+        },
+        "peak_source_state_volts": 5.412371106445789,
+        "peak_mix_volts": 4.580068681389093,
+        "peak_common_state_volts": 1.961190449714195,
+        "peak_common_output_volts": 1.9603739753365517,
+        "peak_fir_volts": 1.960048582404852,
+        "default_pcm_headroom_volts": 2.039951417595148,
+        "default_pcm_headroom_db": 6.1958631054617825,
+        "pcm_max_rounding_error_volts": 6.100162863731384e-05,
+        "narrow_negative_clip_channel_samples": 190,
+        "narrow_positive_clip_channel_samples": 188,
+        "narrow_last_64_frames_unclipped": true,
+        "observed_accumulators": {
+          "source": {
+            "width_bits": 68,
+            "peak_magnitude_integer": 1560009760417481892,
+            "headroom_bits": 6.563739236490051
+          },
+          "common": {
+            "width_bits": 84,
+            "peak_magnitude_integer": 9261460046260008657176,
+            "headroom_bits": 10.028270358647092
+          },
+          "fir": {
+            "width_bits": 72,
+            "peak_magnitude_integer": 616241498880707727,
+            "headroom_bits": 11.903726547423865
+          }
+        },
+        "scope": "Finite held synthetic steps; continuous ideal 17-state stereo reference with sampled volume control, before PCM. Source-state peaks from the integer reference checked through every contribution. No physical calibration or worst-case proof."
+      },
+      "artifact_hashes": {
+        "comparison.csv": "aae3c454a2a77953ccc62e3ae6f353d74c463a557ae727552df4d3e1d8cbc213",
+        "events.csv": "4040588fe3feefcce349b1bf2c8107cf27c52791d2947649d12d9f518758209e",
+        "fine.csv": "e8255256f13e9e32a353930aa21821b9e91dc322cc1372bd982751b2d3e01b94",
+        "markers.csv": "978e287dea1eb5265bf383324625c17688ec921430c6f3b95c279970ffffa5b4",
+        "pcm.csv": "2d00683818dfe61d3478c82c94cda1d2fa7bba1b34bc82b8851d0b93fb02fe3d",
+        "simulation.log": "6e0df78a02cfb732ee4ce9e2c87a2de147cb0b49fc402cc7ac99d3a6789fd934",
+        "sums.csv": "71dbf53909fce6c8dd9c9c6da0fbedfc90e8a5e88c38217314f16d79ccbc9e32"
+      }
+    },
+    {
+      "name": "28125000-384000-96000-0",
+      "result": "pass",
+      "clock_hz": 28125000,
+      "grid_hz": 384000,
+      "pcm_hz": 96000,
+      "mode": 0,
+      "analysis": {
+        "fine_frames": 65536,
+        "pcm_frames": 4096,
+        "duration_seconds": 0.042666666666666665,
+        "exact_source_outputs": true,
+        "exact_common_states": true,
+        "exact_fir": true,
+        "exact_pcm": true,
+        "volume_settings": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "busy_volume_changes": 4,
+        "volume_zero_tail_peak_volts": 0.011951584368944168,
+        "common_numeric_max_error_volts": 8.439498516699118e-08,
+        "continuous_max_error_volts": 4.71790075696199e-05,
+        "continuous_rms_error_volts": 1.4951330421912089e-06,
+        "continuous_tolerance_volts": 0.0001,
+        "floating_grid_refinement": null,
+        "peak_source_state_volts": 2.6378265284001827,
+        "peak_mix_volts": 0.989673338830471,
+        "peak_common_state_volts": 0.4554666935437126,
+        "peak_common_output_volts": 0.4247099198400974,
+        "peak_fir_volts": 0.4164247214794159,
+        "default_pcm_headroom_volts": 3.583575278520584,
+        "default_pcm_headroom_db": 19.65046974776239,
+        "pcm_max_rounding_error_volts": 6.103143095970154e-05,
+        "narrow_negative_clip_channel_samples": 0,
+        "narrow_positive_clip_channel_samples": 0,
+        "narrow_last_64_frames_unclipped": true,
+        "observed_accumulators": {
+          "source": {
+            "width_bits": 68,
+            "peak_magnitude_integer": 760301732777409963,
+            "headroom_bits": 7.600650307842649
+          },
+          "common": {
+            "width_bits": 84,
+            "peak_magnitude_integer": 2150880647676888860993,
+            "headroom_bits": 12.134582535501664
+          },
+          "fir": {
+            "width_bits": 72,
+            "peak_magnitude_integer": 130534083911781035,
+            "headroom_bits": 14.142795827091547
+          }
+        },
+        "scope": "Finite held synthetic steps; continuous ideal 17-state stereo reference with sampled volume control, before PCM. Source-state peaks from the integer reference checked through every contribution. No physical calibration or worst-case proof."
+      },
+      "artifact_hashes": {
+        "comparison.csv": "b5cacfa5accb978ede56b95165e98538309e0c298af616f8e9a962c2d12cf348",
+        "events.csv": "d3a3a0be0ae6a87875eb3ae9e44b9725feee6930de5f859c54ccce274c135137",
+        "fine.csv": "d8acc4f28a55c5374a01a0ca7484438313981f5ec7230c40073329f8d3905b68",
+        "markers.csv": "ede7ed0dbf80fdf739512ac4bb84ceadf4440374c9d78669596ea4fd2f925832",
+        "pcm.csv": "76c26c4d7cd4fdc4b55a5cc5b50de6d88d58a05824f679e960b8074a62e12afa",
+        "simulation.log": "78fcce27d7f26d77ce553626e4d0f5dd28284bccdc18156b6bf5de420def8a44",
+        "sums.csv": "e964f4a4105dcffc6fac8dd9ce5058639c30efe9df8a55cbef209021acb886b1"
+      }
+    },
+    {
+      "name": "28125000-384000-96000-1",
+      "result": "pass",
+      "clock_hz": 28125000,
+      "grid_hz": 384000,
+      "pcm_hz": 96000,
+      "mode": 1,
+      "analysis": {
+        "fine_frames": 16384,
+        "pcm_frames": 1024,
+        "duration_seconds": 0.010666666666666666,
+        "exact_source_outputs": true,
+        "exact_common_states": true,
+        "exact_fir": true,
+        "exact_pcm": true,
+        "volume_settings": [
+          3
+        ],
+        "busy_volume_changes": 0,
+        "volume_zero_tail_peak_volts": null,
+        "common_numeric_max_error_volts": 1.0323732757555604e-08,
+        "continuous_max_error_volts": 0.0006253738116881458,
+        "continuous_rms_error_volts": 3.831694026701628e-05,
+        "continuous_tolerance_volts": 0.001,
+        "floating_grid_refinement": {
+          "points": [
+            {
+              "fine_hz": 1536000,
+              "max_error_volts": 0.0006253674901841588,
+              "rms_error_volts": 3.831691891489123e-05
+            },
+            {
+              "fine_hz": 3072000,
+              "max_error_volts": 9.640498560425925e-05,
+              "rms_error_volts": 5.857566406217234e-06
+            },
+            {
+              "fine_hz": 6144000,
+              "max_error_volts": 2.88682975835286e-05,
+              "rms_error_volts": 1.759797964086697e-06
+            }
+          ],
+          "scope": "Floating arithmetic experiments only, fixed coarse grid and FIR; no higher-rate RTL implementation, area or timing claim."
+        },
+        "peak_source_state_volts": 5.412371128797531,
+        "peak_mix_volts": 4.580068942159414,
+        "peak_common_state_volts": 1.9611901983153075,
+        "peak_common_output_volts": 1.9603731520473957,
+        "peak_fir_volts": 1.9600351117551327,
+        "default_pcm_headroom_volts": 2.0399648882448673,
+        "default_pcm_headroom_db": 6.195922800399925,
+        "pcm_max_rounding_error_volts": 6.1005353927612305e-05,
+        "narrow_negative_clip_channel_samples": 190,
+        "narrow_positive_clip_channel_samples": 188,
+        "narrow_last_64_frames_unclipped": true,
+        "observed_accumulators": {
+          "source": {
+            "width_bits": 68,
+            "peak_magnitude_integer": 1560009766854764120,
+            "headroom_bits": 6.563739230536861
+          },
+          "common": {
+            "width_bits": 84,
+            "peak_magnitude_integer": 9261458859056052504283,
+            "headroom_bits": 10.028270543582664
+          },
+          "fir": {
+            "width_bits": 72,
+            "peak_magnitude_integer": 616018675931226719,
+            "headroom_bits": 11.904248296928216
+          }
+        },
+        "scope": "Finite held synthetic steps; continuous ideal 17-state stereo reference with sampled volume control, before PCM. Source-state peaks from the integer reference checked through every contribution. No physical calibration or worst-case proof."
+      },
+      "artifact_hashes": {
+        "comparison.csv": "9d78deb686b61dea8bb1addb8e4fcfc49491467c381d5361fc69061adb082a0b",
+        "events.csv": "75603410b64371985fd50a3cedd5299398ae49122d450b576a2e97b797281a77",
+        "fine.csv": "39b1ea1d28d0b452c020b95d1bd95399658502eae8377eda85661ca2eabf7479",
+        "markers.csv": "328ed80d79150a45551d7bd607444e8bde31094243f160b234a37608f87b0dad",
+        "pcm.csv": "2f0f0b8c55e8b152780590f4a96c9461b24aaba4fd027f42b46f7f73acb65355",
+        "simulation.log": "f942a8f0c3cc9d6c3f71725a80fe308c1e29f756b5fa718bfb0c60caa5769c8a",
+        "sums.csv": "d88d89e65d1b7600202fb61b20c05147abae1c056b393b91b641236fcc6498d3"
+      }
+    }
+  ],
+  "negative_controls": [
+    {
+      "name": "clear-c1",
+      "result": "rejected",
+      "assertion": "common output integer states"
+    },
+    {
+      "name": "instant-mute",
+      "result": "rejected",
+      "assertion": "fine source composition"
+    },
+    {
+      "name": "pcm-scale",
+      "result": "rejected",
+      "assertion": "PCM normalization and saturation"
+    }
+  ],
+  "rtl_changed": false,
+  "firmware_used": false,
+  "native_engines_used": false,
+  "area_reused": true,
+  "fitter_run": false,
+  "board_test": false,
+  "totals": {
+    "fine_frames": 327680,
+    "pcm_frames": 15360,
+    "busy_volume_changes": 16
+  },
+  "normal_continuous_max_error_volts": 4.71790075696199e-05,
+  "overload_continuous_max_error_volts": 0.0006253738116881458,
+  "minimum_observed_default_pcm_headroom_db": 6.19165543149275,
+  "minimum_observed_mac_headroom_bits": 6.563739230536861,
+  "area": {
+    "cv-50000000-384000": {
+      "logic": 4556,
+      "logic_unit": "estimated ALM",
+      "registers": 4269,
+      "multipliers": 35,
+      "multiplier_unit": "DSP block",
+      "memory_bits": 32768,
+      "ram_parameters": {
+        "left": {
+          "OPERATION_MODE": "DUAL_PORT",
+          "WIDTH_A": "32",
+          "WIDTH_B": "32",
+          "NUMWORDS_A": "512",
+          "NUMWORDS_B": "512",
+          "ADDRESS_REG_B": "CLOCK0",
+          "RDCONTROL_REG_B": "CLOCK0",
+          "OUTDATA_REG_B": "UNREGISTERED",
+          "READ_DURING_WRITE_MODE_MIXED_PORTS": "DONT_CARE",
+          "INIT_FILE": "UNUSED"
+        },
+        "right": {
+          "OPERATION_MODE": "DUAL_PORT",
+          "WIDTH_A": "32",
+          "WIDTH_B": "32",
+          "NUMWORDS_A": "512",
+          "NUMWORDS_B": "512",
+          "ADDRESS_REG_B": "CLOCK0",
+          "RDCONTROL_REG_B": "CLOCK0",
+          "OUTDATA_REG_B": "UNREGISTERED",
+          "READ_DURING_WRITE_MODE_MIXED_PORTS": "DONT_CARE",
+          "INIT_FILE": "UNUSED"
+        }
+      },
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_audio_aperture.sv": "ca371b6b5da36e4f4b4106b1d0cc66c454bc3de5512492f7f1bb61933ecebe66",
+          "rtl/analog/sb_audio_chain.sv": "26d558337c877882da12d6ecbebd32f160299abd6c29da870f0dee1b6875db79",
+          "rtl/analog/sb_audio_decimator.sv": "3b3b7bc859471f6bf188e1b183c35afbacc43142a3dc8f9cd3cd99f4829e6b9f",
+          "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+          "rtl/analog/sb_audio_fine_sources.sv": "9d8312f34e4f454e39e441834dc042966a6807d79de1e2a6e48c16eb5e8d7f61",
+          "rtl/analog/sb_audio_frame_sum.sv": "8179e0ab60841630e3885e5d345daf7751b311633813128b2aed5bb8d25bea47",
+          "rtl/analog/sb_audio_normalize.sv": "a5a59c7ce5a15b1a85e6e6b6fa21496b341624fbf96ddcc53477dec768a7e09f",
+          "rtl/analog/sb_audio_output.sv": "6c390a206c5bce18ba62c4921e1fd3f4f8164c83c967894e306586d12a289542",
+          "rtl/analog/sb_cms_prefilter.sv": "40d177f24670525a4003f81e78cf3364657a991a04710b2458cadef3314720a4",
+          "rtl/analog/sb_dac_linear.sv": "a843357908473330e2fe29f4bb5bdcb29eb49bd00610baf0f1682061009060f8",
+          "rtl/analog/sb_dac_switched.sv": "50331c37ce5e1a898a02da13ec428f27a3909dba29592629c758d66042ddf813",
+          "rtl/analog/sb_dac_volume.sv": "7f021ae594f2dafeae98b79f0cad2e60915f7621957bf5ef72fd375021567cd4",
+          "rtl/analog/sb_dsp_event_filter.sv": "dd6de78f077a10668129927543302939438495b4cb98d1531623d1750ef63d96",
+          "rtl/analog/sb_linear_biquad.sv": "52734ca6aea73aef58725cd34f8652f56fb31b4b588a243683b5c4220754b713",
+          "rtl/analog/sb_mixer_equiv.sv": "0efe594a5daee5ed763a95f3295b118d65ec5857d5c98cc41c7a10715ce86379",
+          "rtl/analog/sb_opl_prefilter.sv": "6e25e5bdc244d2921f5d8dea93db26101210a2ce306d1da2bb28d0f77d1c9d8c",
+          "rtl/analog/sb_audio_decimator_coeffs.svh": "97e02cd25281660d5cdb8db2b09689a0c18bb3a74a314535c98f76e214d7b649",
+          "rtl/analog/sb_audio_output_coeffs.svh": "1e930d00fcadd49714e8028a15a821f6d44c8b90b844afb07108b247802a701f",
+          "rtl/analog/sb_cms_prefilter_coeffs.svh": "1b6b7515dc32ec798a2bf8702b783ed2178f499f5342e006773aba39a8cbea59",
+          "rtl/analog/sb_dac_switched_coeffs.svh": "35584ff91e6fa4d4ce8c1c58f7eeb917d4c51dd23bacf154ee07b236f68b9086",
+          "rtl/analog/sb_dac_volume_coeffs.svh": "332ce7d1276deba4465f3fd133f9ff9d5e64195ed126b4f0d1ea482906cb41a8",
+          "rtl/analog/sb_dsp_event_coeffs.svh": "2e1d21483c908fdbbd971d333ac782b87e7d3c8160fee1d519203bdd5b4afd6c",
+          "rtl/analog/sb_mixer_equiv_coeffs.svh": "3df714b6d7fe339667249e83eb8e90caf743df421adce15d9012fe33eea21101",
+          "rtl/analog/sb_opl_prefilter_coeffs.svh": "7744e6b689be7f43273e148be3f212edfc7665d436e743fde11586554495283b",
+          "synth/audio_chain_area.tcl": "389da72b45353f93a76ddba7b98fac69bd95941008d7fa71665fc51165eb5f8d",
+          "tools/synthesize_audio_chain.py": "3b99980968c5874c7b43f611f7cb58d874325a8860bed38ad16b1d6334058959"
+        },
+        "top": "sb_audio_chain",
+        "clock_hz": 50000000,
+        "output_hz": 384000,
+        "pcm_hz": 48000,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "scope": "authored full audio-to-PCM chain; MCU and native OPL/CMS engines excluded"
+      }
+    },
+    "cv-28125000-384000": {
+      "logic": 4377,
+      "logic_unit": "estimated ALM",
+      "registers": 4269,
+      "multipliers": 35,
+      "multiplier_unit": "DSP block",
+      "memory_bits": 32768,
+      "ram_parameters": {
+        "left": {
+          "OPERATION_MODE": "DUAL_PORT",
+          "WIDTH_A": "32",
+          "WIDTH_B": "32",
+          "NUMWORDS_A": "512",
+          "NUMWORDS_B": "512",
+          "ADDRESS_REG_B": "CLOCK0",
+          "RDCONTROL_REG_B": "CLOCK0",
+          "OUTDATA_REG_B": "UNREGISTERED",
+          "READ_DURING_WRITE_MODE_MIXED_PORTS": "DONT_CARE",
+          "INIT_FILE": "UNUSED"
+        },
+        "right": {
+          "OPERATION_MODE": "DUAL_PORT",
+          "WIDTH_A": "32",
+          "WIDTH_B": "32",
+          "NUMWORDS_A": "512",
+          "NUMWORDS_B": "512",
+          "ADDRESS_REG_B": "CLOCK0",
+          "RDCONTROL_REG_B": "CLOCK0",
+          "OUTDATA_REG_B": "UNREGISTERED",
+          "READ_DURING_WRITE_MODE_MIXED_PORTS": "DONT_CARE",
+          "INIT_FILE": "UNUSED"
+        }
+      },
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_audio_aperture.sv": "ca371b6b5da36e4f4b4106b1d0cc66c454bc3de5512492f7f1bb61933ecebe66",
+          "rtl/analog/sb_audio_chain.sv": "26d558337c877882da12d6ecbebd32f160299abd6c29da870f0dee1b6875db79",
+          "rtl/analog/sb_audio_decimator.sv": "3b3b7bc859471f6bf188e1b183c35afbacc43142a3dc8f9cd3cd99f4829e6b9f",
+          "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+          "rtl/analog/sb_audio_fine_sources.sv": "9d8312f34e4f454e39e441834dc042966a6807d79de1e2a6e48c16eb5e8d7f61",
+          "rtl/analog/sb_audio_frame_sum.sv": "8179e0ab60841630e3885e5d345daf7751b311633813128b2aed5bb8d25bea47",
+          "rtl/analog/sb_audio_normalize.sv": "a5a59c7ce5a15b1a85e6e6b6fa21496b341624fbf96ddcc53477dec768a7e09f",
+          "rtl/analog/sb_audio_output.sv": "6c390a206c5bce18ba62c4921e1fd3f4f8164c83c967894e306586d12a289542",
+          "rtl/analog/sb_cms_prefilter.sv": "40d177f24670525a4003f81e78cf3364657a991a04710b2458cadef3314720a4",
+          "rtl/analog/sb_dac_linear.sv": "a843357908473330e2fe29f4bb5bdcb29eb49bd00610baf0f1682061009060f8",
+          "rtl/analog/sb_dac_switched.sv": "50331c37ce5e1a898a02da13ec428f27a3909dba29592629c758d66042ddf813",
+          "rtl/analog/sb_dac_volume.sv": "7f021ae594f2dafeae98b79f0cad2e60915f7621957bf5ef72fd375021567cd4",
+          "rtl/analog/sb_dsp_event_filter.sv": "dd6de78f077a10668129927543302939438495b4cb98d1531623d1750ef63d96",
+          "rtl/analog/sb_linear_biquad.sv": "52734ca6aea73aef58725cd34f8652f56fb31b4b588a243683b5c4220754b713",
+          "rtl/analog/sb_mixer_equiv.sv": "0efe594a5daee5ed763a95f3295b118d65ec5857d5c98cc41c7a10715ce86379",
+          "rtl/analog/sb_opl_prefilter.sv": "6e25e5bdc244d2921f5d8dea93db26101210a2ce306d1da2bb28d0f77d1c9d8c",
+          "rtl/analog/sb_audio_decimator_coeffs.svh": "97e02cd25281660d5cdb8db2b09689a0c18bb3a74a314535c98f76e214d7b649",
+          "rtl/analog/sb_audio_output_coeffs.svh": "1e930d00fcadd49714e8028a15a821f6d44c8b90b844afb07108b247802a701f",
+          "rtl/analog/sb_cms_prefilter_coeffs.svh": "1b6b7515dc32ec798a2bf8702b783ed2178f499f5342e006773aba39a8cbea59",
+          "rtl/analog/sb_dac_switched_coeffs.svh": "35584ff91e6fa4d4ce8c1c58f7eeb917d4c51dd23bacf154ee07b236f68b9086",
+          "rtl/analog/sb_dac_volume_coeffs.svh": "332ce7d1276deba4465f3fd133f9ff9d5e64195ed126b4f0d1ea482906cb41a8",
+          "rtl/analog/sb_dsp_event_coeffs.svh": "2e1d21483c908fdbbd971d333ac782b87e7d3c8160fee1d519203bdd5b4afd6c",
+          "rtl/analog/sb_mixer_equiv_coeffs.svh": "3df714b6d7fe339667249e83eb8e90caf743df421adce15d9012fe33eea21101",
+          "rtl/analog/sb_opl_prefilter_coeffs.svh": "7744e6b689be7f43273e148be3f212edfc7665d436e743fde11586554495283b",
+          "synth/audio_chain_area.tcl": "389da72b45353f93a76ddba7b98fac69bd95941008d7fa71665fc51165eb5f8d",
+          "tools/synthesize_audio_chain.py": "3b99980968c5874c7b43f611f7cb58d874325a8860bed38ad16b1d6334058959"
+        },
+        "top": "sb_audio_chain",
+        "clock_hz": 28125000,
+        "output_hz": 384000,
+        "pcm_hz": 48000,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "scope": "authored full audio-to-PCM chain; MCU and native OPL/CMS engines excluded"
+      }
+    },
+    "civ-50000000-384000": {
+      "logic": 14320,
+      "logic_unit": "LE",
+      "registers": 4265,
+      "multipliers": 116,
+      "multiplier_unit": "9-bit element",
+      "memory_bits": 32768,
+      "ram_parameters": {
+        "left": {
+          "OPERATION_MODE": "DUAL_PORT",
+          "WIDTH_A": "32",
+          "WIDTH_B": "32",
+          "NUMWORDS_A": "512",
+          "NUMWORDS_B": "512",
+          "ADDRESS_REG_B": "CLOCK1",
+          "RDCONTROL_REG_B": "CLOCK1",
+          "OUTDATA_REG_B": "UNREGISTERED",
+          "READ_DURING_WRITE_MODE_MIXED_PORTS": "DONT_CARE",
+          "INIT_FILE": "UNUSED"
+        },
+        "right": {
+          "OPERATION_MODE": "DUAL_PORT",
+          "WIDTH_A": "32",
+          "WIDTH_B": "32",
+          "NUMWORDS_A": "512",
+          "NUMWORDS_B": "512",
+          "ADDRESS_REG_B": "CLOCK1",
+          "RDCONTROL_REG_B": "CLOCK1",
+          "OUTDATA_REG_B": "UNREGISTERED",
+          "READ_DURING_WRITE_MODE_MIXED_PORTS": "DONT_CARE",
+          "INIT_FILE": "UNUSED"
+        }
+      },
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_audio_aperture.sv": "ca371b6b5da36e4f4b4106b1d0cc66c454bc3de5512492f7f1bb61933ecebe66",
+          "rtl/analog/sb_audio_chain.sv": "26d558337c877882da12d6ecbebd32f160299abd6c29da870f0dee1b6875db79",
+          "rtl/analog/sb_audio_decimator.sv": "3b3b7bc859471f6bf188e1b183c35afbacc43142a3dc8f9cd3cd99f4829e6b9f",
+          "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+          "rtl/analog/sb_audio_fine_sources.sv": "9d8312f34e4f454e39e441834dc042966a6807d79de1e2a6e48c16eb5e8d7f61",
+          "rtl/analog/sb_audio_frame_sum.sv": "8179e0ab60841630e3885e5d345daf7751b311633813128b2aed5bb8d25bea47",
+          "rtl/analog/sb_audio_normalize.sv": "a5a59c7ce5a15b1a85e6e6b6fa21496b341624fbf96ddcc53477dec768a7e09f",
+          "rtl/analog/sb_audio_output.sv": "6c390a206c5bce18ba62c4921e1fd3f4f8164c83c967894e306586d12a289542",
+          "rtl/analog/sb_cms_prefilter.sv": "40d177f24670525a4003f81e78cf3364657a991a04710b2458cadef3314720a4",
+          "rtl/analog/sb_dac_linear.sv": "a843357908473330e2fe29f4bb5bdcb29eb49bd00610baf0f1682061009060f8",
+          "rtl/analog/sb_dac_switched.sv": "50331c37ce5e1a898a02da13ec428f27a3909dba29592629c758d66042ddf813",
+          "rtl/analog/sb_dac_volume.sv": "7f021ae594f2dafeae98b79f0cad2e60915f7621957bf5ef72fd375021567cd4",
+          "rtl/analog/sb_dsp_event_filter.sv": "dd6de78f077a10668129927543302939438495b4cb98d1531623d1750ef63d96",
+          "rtl/analog/sb_linear_biquad.sv": "52734ca6aea73aef58725cd34f8652f56fb31b4b588a243683b5c4220754b713",
+          "rtl/analog/sb_mixer_equiv.sv": "0efe594a5daee5ed763a95f3295b118d65ec5857d5c98cc41c7a10715ce86379",
+          "rtl/analog/sb_opl_prefilter.sv": "6e25e5bdc244d2921f5d8dea93db26101210a2ce306d1da2bb28d0f77d1c9d8c",
+          "rtl/analog/sb_audio_decimator_coeffs.svh": "97e02cd25281660d5cdb8db2b09689a0c18bb3a74a314535c98f76e214d7b649",
+          "rtl/analog/sb_audio_output_coeffs.svh": "1e930d00fcadd49714e8028a15a821f6d44c8b90b844afb07108b247802a701f",
+          "rtl/analog/sb_cms_prefilter_coeffs.svh": "1b6b7515dc32ec798a2bf8702b783ed2178f499f5342e006773aba39a8cbea59",
+          "rtl/analog/sb_dac_switched_coeffs.svh": "35584ff91e6fa4d4ce8c1c58f7eeb917d4c51dd23bacf154ee07b236f68b9086",
+          "rtl/analog/sb_dac_volume_coeffs.svh": "332ce7d1276deba4465f3fd133f9ff9d5e64195ed126b4f0d1ea482906cb41a8",
+          "rtl/analog/sb_dsp_event_coeffs.svh": "2e1d21483c908fdbbd971d333ac782b87e7d3c8160fee1d519203bdd5b4afd6c",
+          "rtl/analog/sb_mixer_equiv_coeffs.svh": "3df714b6d7fe339667249e83eb8e90caf743df421adce15d9012fe33eea21101",
+          "rtl/analog/sb_opl_prefilter_coeffs.svh": "7744e6b689be7f43273e148be3f212edfc7665d436e743fde11586554495283b",
+          "synth/audio_chain_area.tcl": "389da72b45353f93a76ddba7b98fac69bd95941008d7fa71665fc51165eb5f8d",
+          "tools/synthesize_audio_chain.py": "3b99980968c5874c7b43f611f7cb58d874325a8860bed38ad16b1d6334058959"
+        },
+        "top": "sb_audio_chain",
+        "clock_hz": 50000000,
+        "output_hz": 384000,
+        "pcm_hz": 48000,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "scope": "authored full audio-to-PCM chain; MCU and native OPL/CMS engines excluded"
+      }
+    },
+    "civ-28125000-384000": {
+      "logic": 13707,
+      "logic_unit": "LE",
+      "registers": 4265,
+      "multipliers": 116,
+      "multiplier_unit": "9-bit element",
+      "memory_bits": 32768,
+      "ram_parameters": {
+        "left": {
+          "OPERATION_MODE": "DUAL_PORT",
+          "WIDTH_A": "32",
+          "WIDTH_B": "32",
+          "NUMWORDS_A": "512",
+          "NUMWORDS_B": "512",
+          "ADDRESS_REG_B": "CLOCK1",
+          "RDCONTROL_REG_B": "CLOCK1",
+          "OUTDATA_REG_B": "UNREGISTERED",
+          "READ_DURING_WRITE_MODE_MIXED_PORTS": "DONT_CARE",
+          "INIT_FILE": "UNUSED"
+        },
+        "right": {
+          "OPERATION_MODE": "DUAL_PORT",
+          "WIDTH_A": "32",
+          "WIDTH_B": "32",
+          "NUMWORDS_A": "512",
+          "NUMWORDS_B": "512",
+          "ADDRESS_REG_B": "CLOCK1",
+          "RDCONTROL_REG_B": "CLOCK1",
+          "OUTDATA_REG_B": "UNREGISTERED",
+          "READ_DURING_WRITE_MODE_MIXED_PORTS": "DONT_CARE",
+          "INIT_FILE": "UNUSED"
+        }
+      },
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_audio_aperture.sv": "ca371b6b5da36e4f4b4106b1d0cc66c454bc3de5512492f7f1bb61933ecebe66",
+          "rtl/analog/sb_audio_chain.sv": "26d558337c877882da12d6ecbebd32f160299abd6c29da870f0dee1b6875db79",
+          "rtl/analog/sb_audio_decimator.sv": "3b3b7bc859471f6bf188e1b183c35afbacc43142a3dc8f9cd3cd99f4829e6b9f",
+          "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+          "rtl/analog/sb_audio_fine_sources.sv": "9d8312f34e4f454e39e441834dc042966a6807d79de1e2a6e48c16eb5e8d7f61",
+          "rtl/analog/sb_audio_frame_sum.sv": "8179e0ab60841630e3885e5d345daf7751b311633813128b2aed5bb8d25bea47",
+          "rtl/analog/sb_audio_normalize.sv": "a5a59c7ce5a15b1a85e6e6b6fa21496b341624fbf96ddcc53477dec768a7e09f",
+          "rtl/analog/sb_audio_output.sv": "6c390a206c5bce18ba62c4921e1fd3f4f8164c83c967894e306586d12a289542",
+          "rtl/analog/sb_cms_prefilter.sv": "40d177f24670525a4003f81e78cf3364657a991a04710b2458cadef3314720a4",
+          "rtl/analog/sb_dac_linear.sv": "a843357908473330e2fe29f4bb5bdcb29eb49bd00610baf0f1682061009060f8",
+          "rtl/analog/sb_dac_switched.sv": "50331c37ce5e1a898a02da13ec428f27a3909dba29592629c758d66042ddf813",
+          "rtl/analog/sb_dac_volume.sv": "7f021ae594f2dafeae98b79f0cad2e60915f7621957bf5ef72fd375021567cd4",
+          "rtl/analog/sb_dsp_event_filter.sv": "dd6de78f077a10668129927543302939438495b4cb98d1531623d1750ef63d96",
+          "rtl/analog/sb_linear_biquad.sv": "52734ca6aea73aef58725cd34f8652f56fb31b4b588a243683b5c4220754b713",
+          "rtl/analog/sb_mixer_equiv.sv": "0efe594a5daee5ed763a95f3295b118d65ec5857d5c98cc41c7a10715ce86379",
+          "rtl/analog/sb_opl_prefilter.sv": "6e25e5bdc244d2921f5d8dea93db26101210a2ce306d1da2bb28d0f77d1c9d8c",
+          "rtl/analog/sb_audio_decimator_coeffs.svh": "97e02cd25281660d5cdb8db2b09689a0c18bb3a74a314535c98f76e214d7b649",
+          "rtl/analog/sb_audio_output_coeffs.svh": "1e930d00fcadd49714e8028a15a821f6d44c8b90b844afb07108b247802a701f",
+          "rtl/analog/sb_cms_prefilter_coeffs.svh": "1b6b7515dc32ec798a2bf8702b783ed2178f499f5342e006773aba39a8cbea59",
+          "rtl/analog/sb_dac_switched_coeffs.svh": "35584ff91e6fa4d4ce8c1c58f7eeb917d4c51dd23bacf154ee07b236f68b9086",
+          "rtl/analog/sb_dac_volume_coeffs.svh": "332ce7d1276deba4465f3fd133f9ff9d5e64195ed126b4f0d1ea482906cb41a8",
+          "rtl/analog/sb_dsp_event_coeffs.svh": "2e1d21483c908fdbbd971d333ac782b87e7d3c8160fee1d519203bdd5b4afd6c",
+          "rtl/analog/sb_mixer_equiv_coeffs.svh": "3df714b6d7fe339667249e83eb8e90caf743df421adce15d9012fe33eea21101",
+          "rtl/analog/sb_opl_prefilter_coeffs.svh": "7744e6b689be7f43273e148be3f212edfc7665d436e743fde11586554495283b",
+          "synth/audio_chain_area.tcl": "389da72b45353f93a76ddba7b98fac69bd95941008d7fa71665fc51165eb5f8d",
+          "tools/synthesize_audio_chain.py": "3b99980968c5874c7b43f611f7cb58d874325a8860bed38ad16b1d6334058959"
+        },
+        "top": "sb_audio_chain",
+        "clock_hz": 28125000,
+        "output_hz": 384000,
+        "pcm_hz": 48000,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "scope": "authored full audio-to-PCM chain; MCU and native OPL/CMS engines excluded"
+      }
+    }
+  },
+  "reused_area_validation_sha256": "594518ec5e943407044bf0c10dfd66072d3507d82c4d87e06b23573986244a9b",
+  "hdl_regression": {
+    "result": "pass",
+    "tests": [
+      {
+        "name": "dsp-50000000",
+        "clock_hz": 50000000,
+        "result": "pass",
+        "summary": "PASS DSP clock=50000000 checks=196734 samples=65549"
+      },
+      {
+        "name": "dsp-28125000",
+        "clock_hz": 28125000,
+        "result": "pass",
+        "summary": "PASS DSP clock=28125000 checks=196734 samples=65549"
+      },
+      {
+        "name": "dsp-12000000",
+        "clock_hz": 12000000,
+        "result": "pass",
+        "summary": "PASS DSP clock=12000000 checks=196734 samples=65549"
+      },
+      {
+        "name": "bus",
+        "clock_hz": null,
+        "result": "pass",
+        "summary": "PASS BYTE BUS: reset, response, stalls, absent card, OPL passthrough, aliases"
+      },
+      {
+        "name": "negative-length",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "summary": "REJECTED negative-length: middle DMA byte"
+      },
+      {
+        "name": "negative-irq",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "summary": "REJECTED negative-irq: reading data does not acknowledge IRQ"
+      }
+    ],
+    "physical_board": false,
+    "provenance": "No third-party HDL, firmware, DOS executables or audio assets",
+    "sources": {
+      "rtl\\sb_dsp.sv": "274b26a8651ebe1ce605ff5c571618b5ab1cc94e5f5f1550ac54c086f1c1cd07",
+      "rtl\\sb_byte_bus.sv": "5bf3798ffb9f0378cdfbb2ce878f8aefd1fbe6a912caf443d123b9fbd25be4b1",
+      "tests\\sb_dsp_tb.sv": "cbea9a63395981e127911bc7c1fd014c825f5b181ea86f35487dabcadd6a2bd8",
+      "tests\\sb_byte_bus_tb.sv": "e31d100b6a354ae38c5e89243d85052cf954d119d85919312dd30988693e0bbc",
+      "tools\\simulate.py": "9d74b9e710497e9884d3cb3dc4cef20876cacdf1fff9ff9a0cf1b61c58eb9cee",
+      "tools\\build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0"
+    }
+  },
+  "hdl_build_configuration": {
+    "makefiles_preload": "tools/low_disk_make.mk",
+    "sha256": "95e3bbaed0d8ba5da4032cf0fd93cd275a56281d08f6c30b3dfc2a924780c01d",
+    "precompiled_headers": false,
+    "reason": "Earlier regression attempts exhausted disk while writing PCH; source and Verilator runtime unchanged."
+  },
+  "reference_intact": true,
+  "evidence_hashes": {
+    "50000000-384000-48000-0-comparison.csv": "d7034fdafbe1610bd715f5b6c927aa0231418c85960b5ae0e58c937db597183e",
+    "50000000-384000-48000-0-events.csv": "4c16dc7dc4bdc8920aaf0e534c0fb0f9654b342beb287babfe6fbfecb095f58c",
+    "50000000-384000-48000-0-fine.csv": "e7f75ae7a53ad55f925f43839294f3485d385d8c5c3f0b44312469ea03056944",
+    "50000000-384000-48000-0-markers.csv": "c487ff2574b48c1f4b55ec8e96ff536d04f6fa866fbecacc02816dc2378914e9",
+    "50000000-384000-48000-0-pcm.csv": "d49dbdd7940f87cbb69e4f50aefc9972da5ccadcbfcf7228a16996774c52b7cc",
+    "50000000-384000-48000-0-simulation.log": "44100994b3027756455ddebb3b48bcd1747bc2e1e489ed5e632973acada3afaf",
+    "50000000-384000-48000-0-sums.csv": "5e9fa7d69d3cd2c3d68637c3d980354b4303286924ce3001bf17280e6e624cc2",
+    "50000000-384000-48000-1-comparison.csv": "3a1f0ef069a522c67379377b0d1ba6c756692a7c1bc491c23ad6a54f2bca65de",
+    "50000000-384000-48000-1-events.csv": "4040588fe3feefcce349b1bf2c8107cf27c52791d2947649d12d9f518758209e",
+    "50000000-384000-48000-1-fine.csv": "c0d84078f8745a46eb8b9981a85bd84435fcd8144235e73928d13ffd98b75161",
+    "50000000-384000-48000-1-markers.csv": "978e287dea1eb5265bf383324625c17688ec921430c6f3b95c279970ffffa5b4",
+    "50000000-384000-48000-1-pcm.csv": "7373e6db8056d199a7083213a559cb0e58d2f75645991f00566020f62874ae74",
+    "50000000-384000-48000-1-simulation.log": "bd4afb98f4230dac9d6d816d4582de91024a238e79a7b9f6236abc5c199890d0",
+    "50000000-384000-48000-1-sums.csv": "790cfba30730bf9023d8727d4cf18b281e87432643a5a8418176b09fdcbd9ddd",
+    "28125000-192000-48000-0-comparison.csv": "39b05a485788880f334c60f7feddafb448a212fdf9127fcf2ecebf7edb2f8257",
+    "28125000-192000-48000-0-events.csv": "d3a3a0be0ae6a87875eb3ae9e44b9725feee6930de5f859c54ccce274c135137",
+    "28125000-192000-48000-0-fine.csv": "d8acc4f28a55c5374a01a0ca7484438313981f5ec7230c40073329f8d3905b68",
+    "28125000-192000-48000-0-markers.csv": "ede7ed0dbf80fdf739512ac4bb84ceadf4440374c9d78669596ea4fd2f925832",
+    "28125000-192000-48000-0-pcm.csv": "55822ebf4a5f602b3cf16e5505c346e8ee65a2c0d37ab6e5062bc49f63f50ddc",
+    "28125000-192000-48000-0-simulation.log": "1fe7c8671797396dd133d94288bf144fa3b0f82b269cb08451ba8a7819dab967",
+    "28125000-192000-48000-0-sums.csv": "e964f4a4105dcffc6fac8dd9ce5058639c30efe9df8a55cbef209021acb886b1",
+    "28125000-192000-48000-1-comparison.csv": "d2bc74112b03ec597b88636dc695d2f19accc5a40f41eaccd0234c743559217e",
+    "28125000-192000-48000-1-events.csv": "75603410b64371985fd50a3cedd5299398ae49122d450b576a2e97b797281a77",
+    "28125000-192000-48000-1-fine.csv": "39b1ea1d28d0b452c020b95d1bd95399658502eae8377eda85661ca2eabf7479",
+    "28125000-192000-48000-1-markers.csv": "328ed80d79150a45551d7bd607444e8bde31094243f160b234a37608f87b0dad",
+    "28125000-192000-48000-1-pcm.csv": "b0c617b2d11a303fc7b20f52b5ee1a6905e0ee0f41a11bacf0f30530e5230a19",
+    "28125000-192000-48000-1-simulation.log": "301dd67ede77e5dc6e5e3ae370b4635f74d400ab9878d2594c249a40d727ed46",
+    "28125000-192000-48000-1-sums.csv": "d88d89e65d1b7600202fb61b20c05147abae1c056b393b91b641236fcc6498d3",
+    "50000000-192000-96000-0-comparison.csv": "9c58a4eb168be21c82a49d573fb567a44aa54fbaab685a8a2d4e9c6a0f7ca44b",
+    "50000000-192000-96000-0-events.csv": "4c16dc7dc4bdc8920aaf0e534c0fb0f9654b342beb287babfe6fbfecb095f58c",
+    "50000000-192000-96000-0-fine.csv": "fbc5c6f4a40c185fc9a6cba1699b6084f8e0842951194d5add104cca733bb857",
+    "50000000-192000-96000-0-markers.csv": "c487ff2574b48c1f4b55ec8e96ff536d04f6fa866fbecacc02816dc2378914e9",
+    "50000000-192000-96000-0-pcm.csv": "982d0eda2f87d810e6c3bf974120a6cabb1ae1deede6025e50fcf0773fe03401",
+    "50000000-192000-96000-0-simulation.log": "933204e7d97d15948c34ebbb583b7bb2a9d5eca9c436f3e5f53e9b017cda08bc",
+    "50000000-192000-96000-0-sums.csv": "0f0e068b024dbdb8503ed93beb052af746dc6e2734a6d78a8b9ac117fe1fa694",
+    "50000000-192000-96000-1-comparison.csv": "aae3c454a2a77953ccc62e3ae6f353d74c463a557ae727552df4d3e1d8cbc213",
+    "50000000-192000-96000-1-events.csv": "4040588fe3feefcce349b1bf2c8107cf27c52791d2947649d12d9f518758209e",
+    "50000000-192000-96000-1-fine.csv": "e8255256f13e9e32a353930aa21821b9e91dc322cc1372bd982751b2d3e01b94",
+    "50000000-192000-96000-1-markers.csv": "978e287dea1eb5265bf383324625c17688ec921430c6f3b95c279970ffffa5b4",
+    "50000000-192000-96000-1-pcm.csv": "2d00683818dfe61d3478c82c94cda1d2fa7bba1b34bc82b8851d0b93fb02fe3d",
+    "50000000-192000-96000-1-simulation.log": "6e0df78a02cfb732ee4ce9e2c87a2de147cb0b49fc402cc7ac99d3a6789fd934",
+    "50000000-192000-96000-1-sums.csv": "71dbf53909fce6c8dd9c9c6da0fbedfc90e8a5e88c38217314f16d79ccbc9e32",
+    "28125000-384000-96000-0-comparison.csv": "b5cacfa5accb978ede56b95165e98538309e0c298af616f8e9a962c2d12cf348",
+    "28125000-384000-96000-0-events.csv": "d3a3a0be0ae6a87875eb3ae9e44b9725feee6930de5f859c54ccce274c135137",
+    "28125000-384000-96000-0-fine.csv": "d8acc4f28a55c5374a01a0ca7484438313981f5ec7230c40073329f8d3905b68",
+    "28125000-384000-96000-0-markers.csv": "ede7ed0dbf80fdf739512ac4bb84ceadf4440374c9d78669596ea4fd2f925832",
+    "28125000-384000-96000-0-pcm.csv": "76c26c4d7cd4fdc4b55a5cc5b50de6d88d58a05824f679e960b8074a62e12afa",
+    "28125000-384000-96000-0-simulation.log": "78fcce27d7f26d77ce553626e4d0f5dd28284bccdc18156b6bf5de420def8a44",
+    "28125000-384000-96000-0-sums.csv": "e964f4a4105dcffc6fac8dd9ce5058639c30efe9df8a55cbef209021acb886b1",
+    "28125000-384000-96000-1-comparison.csv": "9d78deb686b61dea8bb1addb8e4fcfc49491467c381d5361fc69061adb082a0b",
+    "28125000-384000-96000-1-events.csv": "75603410b64371985fd50a3cedd5299398ae49122d450b576a2e97b797281a77",
+    "28125000-384000-96000-1-fine.csv": "39b1ea1d28d0b452c020b95d1bd95399658502eae8377eda85661ca2eabf7479",
+    "28125000-384000-96000-1-markers.csv": "328ed80d79150a45551d7bd607444e8bde31094243f160b234a37608f87b0dad",
+    "28125000-384000-96000-1-pcm.csv": "2f0f0b8c55e8b152780590f4a96c9461b24aaba4fd027f42b46f7f73acb65355",
+    "28125000-384000-96000-1-simulation.log": "f942a8f0c3cc9d6c3f71725a80fe308c1e29f756b5fa718bfb0c60caa5769c8a",
+    "28125000-384000-96000-1-sums.csv": "d88d89e65d1b7600202fb61b20c05147abae1c056b393b91b641236fcc6498d3",
+    "compile-28125000-192000-48000-compile.log": "20b60105abf51308c259a885892eda1c8aea136fc9ec5507c563870df0e1c226",
+    "compile-28125000-192000-48000-build.log": "1bcae570354480c724d1d73e2fbe26c91a8586abf598294262f7779c2a0e0cf7",
+    "compile-28125000-384000-96000-compile.log": "53092dabc937968b0576ed90cba7eaf63a48a950da7721ef39301c40e8e4b778",
+    "compile-28125000-384000-96000-build.log": "5ec2b58d53f13c6fba0d0adf1d96d691036582f7e5e78d4ebdbd84e79c96bd20",
+    "compile-50000000-192000-96000-compile.log": "0c137c655b9ac2d3cdd469bc7c1c90bae5f782c31802fffd00e7e8237eb06d8f",
+    "compile-50000000-192000-96000-build.log": "1496e18613c2f78210681a7f278eec6ddc7afda898293eb6b82d1765c8b4dfd3",
+    "compile-50000000-384000-48000-compile.log": "8344a43977b2163c9519275e5efe16fb40bf2651dca680f4b32edbcf4a4bc3e2",
+    "compile-50000000-384000-48000-build.log": "3f7f240103b4cae650627291f4925f979fdf1462f47c9cd1f3c6415c21376b1b",
+    "inputs.json": "12cb45aac702e8942d8bf604445c5737c4b466384c738f42ec110a6d3769df04",
+    "result.json": "a1149451a937ffc2bcab128d36e9a62f3527db8fa8936c4ac750f227559b8b9b",
+    "diagnostic-first-probe-inputs.json": "8e8697f1397f2f593711cd93756148d0827b6e549f0b7894995b99db53ed129e",
+    "diagnostic-first-probe-failure.log": "2233b4356f962ab6279633dc33b1dedca64d62270da54ceec8ed0628c7df8e5e",
+    "hdl-dsp-50000000.log": "340877d624557ffd71ec7c98dd29f4153dec1ff8a7e83ec8eb7948707865d6f4",
+    "hdl-dsp-50000000-build.log": "d874f91a7ffa3b79b16b9bd99e8042abb3218c5ea948b8b4921e3927652f1322",
+    "hdl-dsp-28125000.log": "1fca02ba5048644cc4c6fbc87bba15c8e39426fc9d1c32d1c84c5d7fb7000234",
+    "hdl-dsp-28125000-build.log": "d9a98f53c14e4418567ad635809167f73f6fac2ab4f23f60dc56ba7ab7497747",
+    "hdl-dsp-12000000.log": "0df02c3a613f9b70a7e8f3e872e8aeae37bea44880693091eb44f5d6cd9a07c2",
+    "hdl-dsp-12000000-build.log": "95c5c28ec8fd86e2da728da113c8446973e2f21ad9075fd2b6aa345f8ee52009",
+    "hdl-bus.log": "a58776b5093f6287d49d3a8c9499d080b2768542f654e99c4d5ee6f6867f0e4b",
+    "hdl-bus-build.log": "105ea68fe9f8091e4ea2b219c842fdc18d5c9b9693e20c1abd6a28a1696cef66",
+    "hdl-negative-length.log": "cec9812997af2861f1e383a214fe1228737294e9286ad6322441127914283bc6",
+    "hdl-negative-length-build.log": "ef3ce1d7770ff04375b0304a4877ec36e55b4faf28ecc98e058c86001ac22d02",
+    "hdl-negative-irq.log": "7dfa886a8d71332bf7a39d6b7b307d6db784f3c8bc76cdffd9fa33ebf2882b0a",
+    "hdl-negative-irq-build.log": "6d236aafabcc50b92b15f096e2efa932d7002685ed2e6b90a1605bdbc407d612",
+    "hdl-low-disk-make.mk": "95e3bbaed0d8ba5da4032cf0fd93cd275a56281d08f6c30b3dfc2a924780c01d",
+    "hdl.json": "b38f3b8b9a7bb47982732f23dd548dc61ba86d7deff44eb7853d1f45d74e1fc6",
+    "cv-50000000-384000-reused.map.summary": "d6051d569f9b24b78767ce332c8a9196210b864b4c4a73ee48288fe8a84e11b3",
+    "cv-28125000-384000-reused.map.summary": "bf4950f18069c885b12652f5a591ccbb8b3fa90528667f2555c798a6d9ead214",
+    "civ-50000000-384000-reused.map.summary": "2f152bfdaa3277c9a06f7fcde82cf733206fb6940c88e8cc5debd163d6782072",
+    "civ-28125000-384000-reused.map.summary": "ffb199336ca38dbd8088140e6ed6e47feef48dd9442537b76f7718da1b8f83ca",
+    "reused-audio-chain-validation.json": "594518ec5e943407044bf0c10dfd66072d3507d82c4d87e06b23573986244a9b",
+    "reused-area-inputs.json": "510281634a436b3c54810155f3313c28c1fc8684e660bda871470e16be637616"
+  },
+  "documentation_sha256": "4b50107c2cf3efcb29ebaa7d3d9ec6b2d399e6c3fa297c9ecf669fc2ff8a9767",
+  "packager_sha256": "0aece72789a0b65167a44d9f401ca73be050804680e978664a4eaafb886a7e3e",
+  "plot_sha256": "743f7e331f9ee1f0ffe17ab09b877c51b6ade333dda908583aba8cece19e13ac"
+}

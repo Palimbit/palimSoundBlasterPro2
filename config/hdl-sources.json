@@ -1,0 +1,57 @@
+{
+  "schema": "soundblaster-hdl-sources-v1",
+  "generic": [
+    "rtl/card/sb_card_production.sv",
+    "rtl/card/sb_card_mcu.sv",
+    "rtl/card/sb_card_bridge.sv",
+    "rtl/card/sb_gameport.sv",
+    "rtl/mcu/sb_firmware_store.sv",
+    "rtl/mcu/sb_mcu_iram.sv",
+    "rtl/analog/sb_audio_pcm.sv",
+    "rtl/analog/sb_pcm_output.sv",
+    "rtl/analog/sb_audio_chain.sv",
+    "rtl/analog/sb_audio_economy.sv",
+    "rtl/analog/sb_audio_output.sv",
+    "rtl/analog/sb_audio_output_serial.sv",
+    "rtl/analog/sb_audio_mac_pipeline.sv",
+    "rtl/analog/sb_audio_pipelined_sources.sv",
+    "rtl/analog/sb_audio_fine_sources.sv",
+    "rtl/analog/sb_audio_fast_aperture.sv",
+    "rtl/analog/sb_audio_frame_sum.sv",
+    "rtl/analog/sb_audio_decimator.sv",
+    "rtl/analog/sb_audio_decimator_serial.sv",
+    "rtl/analog/sb_audio_normalize.sv"
+  ],
+  "mister_pcs86_additions": [
+    "rtl/card/sb_cms_pair.sv",
+    "rtl/opl/sb_opl_request_bridge.sv",
+    "rtl/mister/sb_cdc_request.sv",
+    "rtl/mister/sb_cms_scale.sv",
+    "rtl/mister/sb_mister_endpoint.sv",
+    "rtl/mister/sb_mister_ioctl.sv",
+    "rtl/mister/sb_mister_pcs86.sv",
+    "rtl/mister/sb_pcs86_bus.sv"
+  ],
+  "include_directories": [
+    "rtl/analog"
+  ],
+  "mister_constraints": "synth/mister_snark.sdc",
+  "host_owned_modules": [
+    "cpu_pcs86_adlib_byte",
+    "pcs86_audio_mix"
+  ],
+  "default_generic_parameters": {
+    "CLOCK_HZ": 50000000,
+    "COMPACT_PCM": 0,
+    "ECONOMY": 1,
+    "GRID_HZ": 384000,
+    "PCM_HZ": 48000,
+    "BANKS": 2
+  },
+  "default_mister_parameters": {
+    "COMPACT_PCM": 1,
+    "ECONOMY": 1,
+    "INTERNAL_CMS": 1
+  },
+  "firmware_included": false
+}

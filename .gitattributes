@@ -1,0 +1,7 @@
+# Preserve exact source bytes: validation manifests identify files by SHA-256.
+# New authored files use LF; do not normalize historical inputs implicitly.
+* -text
+# Recognize preserved CRLF endings during whitespace review.
+* whitespace=trailing-space,space-before-tab,cr-at-eol
+# Patches reproduce upstream context lines exactly, including trailing spaces.
+patches/** whitespace=-trailing-space,cr-at-eol

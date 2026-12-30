@@ -1,0 +1,1022 @@
+{
+  "result": "pass",
+  "source_hashes": {
+    "rtl/analog/sb_linear_biquad.sv": "52734ca6aea73aef58725cd34f8652f56fb31b4b588a243683b5c4220754b713",
+    "rtl/analog/sb_dac_linear.sv": "a843357908473330e2fe29f4bb5bdcb29eb49bd00610baf0f1682061009060f8",
+    "tests/sb_dac_linear_tb.sv": "f457a5021a7e1ff38ab237c605fa458db5b4589480439a341cf2aa3b036990bf",
+    "tools/qualify_dac_linear.py": "1b3989b0fbc6a0f07bec8f9b441373bf126236709732cc219055abfea5488230",
+    "tools/dac_linear_model.py": "e2165688438f4cc36ebcacfd8893beecbd2b614ff37ade246e375fe0f3440aed",
+    "tools/build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0"
+  },
+  "runs": [
+    {
+      "name": "50000000-192000",
+      "clock_hz": 50000000,
+      "sample_hz": 192000,
+      "trace_sha256": "c56b8fa7010885e9d7ba4a377763c41e527ce2a7c285d06c6779414ed0141684",
+      "analysis": {
+        "samples": 202752,
+        "segments": {
+          "0": 1024,
+          "1": 4096,
+          "2": 4096,
+          "3": 131072,
+          "4": 8192,
+          "5": 8192,
+          "6": 8192,
+          "7": 8192,
+          "8": 8192,
+          "9": 8192,
+          "10": 8192,
+          "11": 4096,
+          "12": 1024
+        },
+        "max_float_error_volts": [
+          6.894650023703264e-05,
+          2.4489446458830777e-05
+        ],
+        "max_dc_error_volts": 2.27552238007446e-05,
+        "tones": [
+          {
+            "frequency_hz": 100,
+            "observed": [
+              0.8148358798089781,
+              0.301785390802373
+            ],
+            "bilinear": [
+              0.8148193824427236,
+              0.3017789996297411
+            ],
+            "analog": [
+              0.8148193819763475,
+              0.3017789994676444
+            ],
+            "error_db": [
+              0.0001758584234705145,
+              0.00018395061412032943
+            ],
+            "discretization_error_db": [
+              4.971520820815111e-09,
+              4.665512714678449e-09
+            ]
+          },
+          {
+            "frequency_hz": 1000,
+            "observed": [
+              0.8403260419137026,
+              0.31061918736246397
+            ],
+            "bilinear": [
+              0.840307739933765,
+              0.310612459147825
+            ],
+            "analog": [
+              0.8403032298769053,
+              0.3106109010646711
+            ],
+            "error_db": [
+              0.00018917741583049833,
+              0.00018814408488684975
+            ],
+            "discretization_error_db": [
+              4.66185891301641e-05,
+              4.356995949724526e-05
+            ]
+          },
+          {
+            "frequency_hz": 3000,
+            "observed": [
+              0.9514099747437715,
+              0.34626678144629264
+            ],
+            "bilinear": [
+              0.9513889527398727,
+              0.34625885779775417
+            ],
+            "analog": [
+              0.9514348590328767,
+              0.3462851212340594
+            ],
+            "error_db": [
+              0.0001919223342068329,
+              0.00019876213338239517
+            ],
+            "discretization_error_db": [
+              -0.000419100278582354,
+              -0.0006587922681583123
+            ]
+          },
+          {
+            "frequency_hz": 4000,
+            "observed": [
+              0.8325368798884518,
+              0.2990215368249116
+            ],
+            "bilinear": [
+              0.8325232282428329,
+              0.29901655559977997
+            ],
+            "analog": [
+              0.8336942776003589,
+              0.29946262371360854
+            ],
+            "error_db": [
+              0.00014242931729249074,
+              0.00014469436748196525
+            ],
+            "discretization_error_db": [
+              -0.012209218927658652,
+              -0.012947815927971205
+            ]
+          },
+          {
+            "frequency_hz": 8000,
+            "observed": [
+              0.22669423366940256,
+              0.07492987407572275
+            ],
+            "bilinear": [
+              0.22668955741450159,
+              0.07492835326492753
+            ],
+            "analog": [
+              0.22952423214388762,
+              0.07595351018006029
+            ],
+            "error_db": [
+              0.00017917461889601678,
+              0.00017629455469446713
+            ],
+            "discretization_error_db": [
+              -0.10794057211356471,
+              -0.11803323009053907
+            ]
+          },
+          {
+            "frequency_hz": 12000,
+            "observed": [
+              0.09390739859958645,
+              0.027639855895258476
+            ],
+            "bilinear": [
+              0.0939081671260308,
+              0.027640167436797515
+            ],
+            "analog": [
+              0.09650135064444973,
+              0.028538349969540612
+            ],
+            "error_db": [
+              -7.108394720907765e-05,
+              -9.790210867072231e-05
+            ],
+            "discretization_error_db": [
+              -0.2366005527042264,
+              -0.2777637982637382
+            ]
+          },
+          {
+            "frequency_hz": 18000,
+            "observed": [
+              0.039200352269632935,
+              0.009457138773578724
+            ],
+            "bilinear": [
+              0.03920015212395718,
+              0.009457043652330783
+            ],
+            "analog": [
+              0.041642448389272196,
+              0.010216231649603101
+            ],
+            "error_db": [
+              4.4347756804911316e-05,
+              8.736435371610729e-05
+            ],
+            "discretization_error_db": [
+              -0.5249700753632759,
+              -0.6707067633399262
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "50000000-384000",
+      "clock_hz": 50000000,
+      "sample_hz": 384000,
+      "trace_sha256": "54382a7f3b7af775ee20c905ffe582434dad82c1398d440236f197cc911c78ec",
+      "analysis": {
+        "samples": 202752,
+        "segments": {
+          "0": 1024,
+          "1": 4096,
+          "2": 4096,
+          "3": 131072,
+          "4": 8192,
+          "5": 8192,
+          "6": 8192,
+          "7": 8192,
+          "8": 8192,
+          "9": 8192,
+          "10": 8192,
+          "11": 4096,
+          "12": 1024
+        },
+        "max_float_error_volts": [
+          0.00015105905131473918,
+          5.437923465723138e-05
+        ],
+        "max_dc_error_volts": 0.00014357729360314764,
+        "tones": [
+          {
+            "frequency_hz": 100,
+            "observed": [
+              0.8148292318574487,
+              0.30178286685497585
+            ],
+            "bilinear": [
+              0.8148193820928935,
+              0.30177899950815096
+            ],
+            "analog": [
+              0.8148193819763475,
+              0.3017789994676444
+            ],
+            "error_db": [
+              0.00010499682834303163,
+              0.00011131037126571122
+            ],
+            "discretization_error_db": [
+              1.2423681475858804e-09,
+              1.1658699783297463e-09
+            ]
+          },
+          {
+            "frequency_hz": 1000,
+            "observed": [
+              0.8403290989412219,
+              0.3106204033651717
+            ],
+            "bilinear": [
+              0.8403043572662251,
+              0.31061129054249365
+            ],
+            "analog": [
+              0.8403032298769053,
+              0.3106109010646711
+            ],
+            "error_db": [
+              0.00025574102158360483,
+              0.00025482593001826756
+            ],
+            "discretization_error_db": [
+              1.1653379749011345e-05,
+              1.0891308870685538e-05
+            ]
+          },
+          {
+            "frequency_hz": 3000,
+            "observed": [
+              0.9514543040240887,
+              0.34628991753208327
+            ],
+            "bilinear": [
+              0.9514234912944726,
+              0.3462785972726954
+            ],
+            "analog": [
+              0.9514348590328767,
+              0.3462851212340594
+            ],
+            "error_db": [
+              0.0002812960134123646,
+              0.00028394742649850274
+            ],
+            "discretization_error_db": [
+              -0.00010377958106812189,
+              -0.0001636424401053173
+            ]
+          },
+          {
+            "frequency_hz": 4000,
+            "observed": [
+              0.8334229092532076,
+              0.2993586710201464
+            ],
+            "bilinear": [
+              0.8334022427558168,
+              0.299351372270625
+            ],
+            "analog": [
+              0.8336942776003589,
+              0.29946262371360854
+            ],
+            "error_db": [
+              0.00021538781717518694,
+              0.00021177574537860317
+            ],
+            "discretization_error_db": [
+              -0.003043114091038201,
+              -0.003227438815487528
+            ]
+          },
+          {
+            "frequency_hz": 8000,
+            "observed": [
+              0.2288176087649084,
+              0.07569764532076291
+            ],
+            "bilinear": [
+              0.22881434014785165,
+              0.075696743709054
+            ],
+            "analog": [
+              0.22952423214388762,
+              0.07595351018006029
+            ],
+            "error_db": [
+              0.0001240772069866455,
+              0.00010345561483768492
+            ],
+            "discretization_error_db": [
+              -0.026906085744691725,
+              -0.029413038276059587
+            ]
+          },
+          {
+            "frequency_hz": 12000,
+            "observed": [
+              0.0958551969482176,
+              0.028314302394943515
+            ],
+            "bilinear": [
+              0.09585059053277913,
+              0.028312770372054947
+            ],
+            "analog": [
+              0.09650135064444973,
+              0.028538349969540612
+            ],
+            "error_db": [
+              0.00041741896954889995,
+              0.00046998656600553154
+            ],
+            "discretization_error_db": [
+              -0.058771978510184716,
+              -0.06892985607165375
+            ]
+          },
+          {
+            "frequency_hz": 18000,
+            "observed": [
+              0.04102686938486151,
+              0.010023905660466691
+            ],
+            "bilinear": [
+              0.04102717366454878,
+              0.010024195811857166
+            ],
+            "analog": [
+              0.041642448389272196,
+              0.010216231649603101
+            ],
+            "error_db": [
+              -6.441948950927569e-05,
+              -0.0002514176177383024
+            ],
+            "discretization_error_db": [
+              -0.12929312852355473,
+              -0.16482380608674801
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "28125000-192000",
+      "clock_hz": 28125000,
+      "sample_hz": 192000,
+      "trace_sha256": "28a3377d366b17714bd4fc4f5369586a68a9c5f3bca73d29f0bc0e38101db89a",
+      "analysis": {
+        "samples": 202752,
+        "segments": {
+          "0": 1024,
+          "1": 4096,
+          "2": 4096,
+          "3": 131072,
+          "4": 8192,
+          "5": 8192,
+          "6": 8192,
+          "7": 8192,
+          "8": 8192,
+          "9": 8192,
+          "10": 8192,
+          "11": 4096,
+          "12": 1024
+        },
+        "max_float_error_volts": [
+          6.894650023703264e-05,
+          2.4489446458830777e-05
+        ],
+        "max_dc_error_volts": 2.27552238007446e-05,
+        "tones": [
+          {
+            "frequency_hz": 100,
+            "observed": [
+              0.8148358798089781,
+              0.301785390802373
+            ],
+            "bilinear": [
+              0.8148193824427236,
+              0.3017789996297411
+            ],
+            "analog": [
+              0.8148193819763475,
+              0.3017789994676444
+            ],
+            "error_db": [
+              0.0001758584234705145,
+              0.00018395061412032943
+            ],
+            "discretization_error_db": [
+              4.971520820815111e-09,
+              4.665512714678449e-09
+            ]
+          },
+          {
+            "frequency_hz": 1000,
+            "observed": [
+              0.8403260419137026,
+              0.31061918736246397
+            ],
+            "bilinear": [
+              0.840307739933765,
+              0.310612459147825
+            ],
+            "analog": [
+              0.8403032298769053,
+              0.3106109010646711
+            ],
+            "error_db": [
+              0.00018917741583049833,
+              0.00018814408488684975
+            ],
+            "discretization_error_db": [
+              4.66185891301641e-05,
+              4.356995949724526e-05
+            ]
+          },
+          {
+            "frequency_hz": 3000,
+            "observed": [
+              0.9514099747437715,
+              0.34626678144629264
+            ],
+            "bilinear": [
+              0.9513889527398727,
+              0.34625885779775417
+            ],
+            "analog": [
+              0.9514348590328767,
+              0.3462851212340594
+            ],
+            "error_db": [
+              0.0001919223342068329,
+              0.00019876213338239517
+            ],
+            "discretization_error_db": [
+              -0.000419100278582354,
+              -0.0006587922681583123
+            ]
+          },
+          {
+            "frequency_hz": 4000,
+            "observed": [
+              0.8325368798884518,
+              0.2990215368249116
+            ],
+            "bilinear": [
+              0.8325232282428329,
+              0.29901655559977997
+            ],
+            "analog": [
+              0.8336942776003589,
+              0.29946262371360854
+            ],
+            "error_db": [
+              0.00014242931729249074,
+              0.00014469436748196525
+            ],
+            "discretization_error_db": [
+              -0.012209218927658652,
+              -0.012947815927971205
+            ]
+          },
+          {
+            "frequency_hz": 8000,
+            "observed": [
+              0.22669423366940256,
+              0.07492987407572275
+            ],
+            "bilinear": [
+              0.22668955741450159,
+              0.07492835326492753
+            ],
+            "analog": [
+              0.22952423214388762,
+              0.07595351018006029
+            ],
+            "error_db": [
+              0.00017917461889601678,
+              0.00017629455469446713
+            ],
+            "discretization_error_db": [
+              -0.10794057211356471,
+              -0.11803323009053907
+            ]
+          },
+          {
+            "frequency_hz": 12000,
+            "observed": [
+              0.09390739859958645,
+              0.027639855895258476
+            ],
+            "bilinear": [
+              0.0939081671260308,
+              0.027640167436797515
+            ],
+            "analog": [
+              0.09650135064444973,
+              0.028538349969540612
+            ],
+            "error_db": [
+              -7.108394720907765e-05,
+              -9.790210867072231e-05
+            ],
+            "discretization_error_db": [
+              -0.2366005527042264,
+              -0.2777637982637382
+            ]
+          },
+          {
+            "frequency_hz": 18000,
+            "observed": [
+              0.039200352269632935,
+              0.009457138773578724
+            ],
+            "bilinear": [
+              0.03920015212395718,
+              0.009457043652330783
+            ],
+            "analog": [
+              0.041642448389272196,
+              0.010216231649603101
+            ],
+            "error_db": [
+              4.4347756804911316e-05,
+              8.736435371610729e-05
+            ],
+            "discretization_error_db": [
+              -0.5249700753632759,
+              -0.6707067633399262
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "28125000-384000",
+      "clock_hz": 28125000,
+      "sample_hz": 384000,
+      "trace_sha256": "197602e847a3a56a931e143523ba6c57b7324a058d18c1b5a7ff731f014fe2f7",
+      "analysis": {
+        "samples": 202752,
+        "segments": {
+          "0": 1024,
+          "1": 4096,
+          "2": 4096,
+          "3": 131072,
+          "4": 8192,
+          "5": 8192,
+          "6": 8192,
+          "7": 8192,
+          "8": 8192,
+          "9": 8192,
+          "10": 8192,
+          "11": 4096,
+          "12": 1024
+        },
+        "max_float_error_volts": [
+          0.00015105905131473918,
+          5.437923465723138e-05
+        ],
+        "max_dc_error_volts": 0.00014357729360314764,
+        "tones": [
+          {
+            "frequency_hz": 100,
+            "observed": [
+              0.8148292318574487,
+              0.30178286685497585
+            ],
+            "bilinear": [
+              0.8148193820928935,
+              0.30177899950815096
+            ],
+            "analog": [
+              0.8148193819763475,
+              0.3017789994676444
+            ],
+            "error_db": [
+              0.00010499682834303163,
+              0.00011131037126571122
+            ],
+            "discretization_error_db": [
+              1.2423681475858804e-09,
+              1.1658699783297463e-09
+            ]
+          },
+          {
+            "frequency_hz": 1000,
+            "observed": [
+              0.8403290989412219,
+              0.3106204033651717
+            ],
+            "bilinear": [
+              0.8403043572662251,
+              0.31061129054249365
+            ],
+            "analog": [
+              0.8403032298769053,
+              0.3106109010646711
+            ],
+            "error_db": [
+              0.00025574102158360483,
+              0.00025482593001826756
+            ],
+            "discretization_error_db": [
+              1.1653379749011345e-05,
+              1.0891308870685538e-05
+            ]
+          },
+          {
+            "frequency_hz": 3000,
+            "observed": [
+              0.9514543040240887,
+              0.34628991753208327
+            ],
+            "bilinear": [
+              0.9514234912944726,
+              0.3462785972726954
+            ],
+            "analog": [
+              0.9514348590328767,
+              0.3462851212340594
+            ],
+            "error_db": [
+              0.0002812960134123646,
+              0.00028394742649850274
+            ],
+            "discretization_error_db": [
+              -0.00010377958106812189,
+              -0.0001636424401053173
+            ]
+          },
+          {
+            "frequency_hz": 4000,
+            "observed": [
+              0.8334229092532076,
+              0.2993586710201464
+            ],
+            "bilinear": [
+              0.8334022427558168,
+              0.299351372270625
+            ],
+            "analog": [
+              0.8336942776003589,
+              0.29946262371360854
+            ],
+            "error_db": [
+              0.00021538781717518694,
+              0.00021177574537860317
+            ],
+            "discretization_error_db": [
+              -0.003043114091038201,
+              -0.003227438815487528
+            ]
+          },
+          {
+            "frequency_hz": 8000,
+            "observed": [
+              0.2288176087649084,
+              0.07569764532076291
+            ],
+            "bilinear": [
+              0.22881434014785165,
+              0.075696743709054
+            ],
+            "analog": [
+              0.22952423214388762,
+              0.07595351018006029
+            ],
+            "error_db": [
+              0.0001240772069866455,
+              0.00010345561483768492
+            ],
+            "discretization_error_db": [
+              -0.026906085744691725,
+              -0.029413038276059587
+            ]
+          },
+          {
+            "frequency_hz": 12000,
+            "observed": [
+              0.0958551969482176,
+              0.028314302394943515
+            ],
+            "bilinear": [
+              0.09585059053277913,
+              0.028312770372054947
+            ],
+            "analog": [
+              0.09650135064444973,
+              0.028538349969540612
+            ],
+            "error_db": [
+              0.00041741896954889995,
+              0.00046998656600553154
+            ],
+            "discretization_error_db": [
+              -0.058771978510184716,
+              -0.06892985607165375
+            ]
+          },
+          {
+            "frequency_hz": 18000,
+            "observed": [
+              0.04102686938486151,
+              0.010023905660466691
+            ],
+            "bilinear": [
+              0.04102717366454878,
+              0.010024195811857166
+            ],
+            "analog": [
+              0.041642448389272196,
+              0.010216231649603101
+            ],
+            "error_db": [
+              -6.441948950927569e-05,
+              -0.0002514176177383024
+            ],
+            "discretization_error_db": [
+              -0.12929312852355473,
+              -0.16482380608674801
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "negative_controls": [
+    {
+      "name": "negative-bypass",
+      "result": "rejected",
+      "reason": "fixed-point DAC path differs from reference",
+      "mutant_sha256": "968f7d3362e53bf367bc59319ab8e850f1632d62670d287a6afda076a94c7009",
+      "trace_sha256": "411cc7268df26f7a9ce3e190516cf550774b37a347d701ea04a55aff4c9d373a"
+    },
+    {
+      "name": "negative-polarity",
+      "result": "rejected",
+      "reason": "fixed-point DAC path differs from reference",
+      "mutant_sha256": "1b40b449d42cf2bfe0756caf9f054cb71b64d738cf29a8237fbc77cb4924829b",
+      "trace_sha256": "5eda5e945643187c7a2e8ffd112f4d8bb496746faefd0e0c73051336a02be1c8"
+    }
+  ],
+  "integrated_in_card": false,
+  "board_test": false,
+  "firmware_used": false,
+  "area": {
+    "cv-192000": {
+      "logic": 376,
+      "unit": "estimated ALM",
+      "registers": 144,
+      "multipliers": 15,
+      "multiplier_unit": "DSP blocks",
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_dac_linear.sv": "a843357908473330e2fe29f4bb5bdcb29eb49bd00610baf0f1682061009060f8",
+          "rtl/analog/sb_linear_biquad.sv": "52734ca6aea73aef58725cd34f8652f56fb31b4b588a243683b5c4220754b713",
+          "synth/dac_linear_area.tcl": "d16ef68e4cf5f26d1349718a7c7be5ac47bc596baaf8f9f7851a322239f0ea46",
+          "tools/synthesize_dac_linear.py": "ecafc260fa557f78030c8430bbbcd963285173627c0f24eccb16376e3a7c061e",
+          "tools/dac_linear_model.py": "e2165688438f4cc36ebcacfd8893beecbd2b614ff37ade246e375fe0f3440aed"
+        },
+        "top": "sb_dac_linear",
+        "sample_hz": 192000,
+        "scope": "isolated optional DAC linear path; existing card not included",
+        "firmware_used": false,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false
+      }
+    },
+    "cv-384000": {
+      "logic": 376,
+      "unit": "estimated ALM",
+      "registers": 144,
+      "multipliers": 15,
+      "multiplier_unit": "DSP blocks",
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_dac_linear.sv": "a843357908473330e2fe29f4bb5bdcb29eb49bd00610baf0f1682061009060f8",
+          "rtl/analog/sb_linear_biquad.sv": "52734ca6aea73aef58725cd34f8652f56fb31b4b588a243683b5c4220754b713",
+          "synth/dac_linear_area.tcl": "d16ef68e4cf5f26d1349718a7c7be5ac47bc596baaf8f9f7851a322239f0ea46",
+          "tools/synthesize_dac_linear.py": "ecafc260fa557f78030c8430bbbcd963285173627c0f24eccb16376e3a7c061e",
+          "tools/dac_linear_model.py": "e2165688438f4cc36ebcacfd8893beecbd2b614ff37ade246e375fe0f3440aed"
+        },
+        "top": "sb_dac_linear",
+        "sample_hz": 384000,
+        "scope": "isolated optional DAC linear path; existing card not included",
+        "firmware_used": false,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false
+      }
+    },
+    "civ-192000": {
+      "logic": 1380,
+      "unit": "LE",
+      "registers": 142,
+      "multipliers": 59,
+      "multiplier_unit": "9-bit elements",
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_dac_linear.sv": "a843357908473330e2fe29f4bb5bdcb29eb49bd00610baf0f1682061009060f8",
+          "rtl/analog/sb_linear_biquad.sv": "52734ca6aea73aef58725cd34f8652f56fb31b4b588a243683b5c4220754b713",
+          "synth/dac_linear_area.tcl": "d16ef68e4cf5f26d1349718a7c7be5ac47bc596baaf8f9f7851a322239f0ea46",
+          "tools/synthesize_dac_linear.py": "ecafc260fa557f78030c8430bbbcd963285173627c0f24eccb16376e3a7c061e",
+          "tools/dac_linear_model.py": "e2165688438f4cc36ebcacfd8893beecbd2b614ff37ade246e375fe0f3440aed"
+        },
+        "top": "sb_dac_linear",
+        "sample_hz": 192000,
+        "scope": "isolated optional DAC linear path; existing card not included",
+        "firmware_used": false,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false
+      }
+    },
+    "civ-384000": {
+      "logic": 1344,
+      "unit": "LE",
+      "registers": 142,
+      "multipliers": 59,
+      "multiplier_unit": "9-bit elements",
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_dac_linear.sv": "a843357908473330e2fe29f4bb5bdcb29eb49bd00610baf0f1682061009060f8",
+          "rtl/analog/sb_linear_biquad.sv": "52734ca6aea73aef58725cd34f8652f56fb31b4b588a243683b5c4220754b713",
+          "synth/dac_linear_area.tcl": "d16ef68e4cf5f26d1349718a7c7be5ac47bc596baaf8f9f7851a322239f0ea46",
+          "tools/synthesize_dac_linear.py": "ecafc260fa557f78030c8430bbbcd963285173627c0f24eccb16376e3a7c061e",
+          "tools/dac_linear_model.py": "e2165688438f4cc36ebcacfd8893beecbd2b614ff37ade246e375fe0f3440aed"
+        },
+        "top": "sb_dac_linear",
+        "sample_hz": 384000,
+        "scope": "isolated optional DAC linear path; existing card not included",
+        "firmware_used": false,
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false
+      }
+    }
+  },
+  "topology": {
+    "result": "pass",
+    "connected_groups_checked": 11,
+    "reference_rails_checked": 2,
+    "distinct_nets_checked": 11,
+    "components": {
+      "R38": "2.70K 1%",
+      "R18": "1.5K 1%",
+      "R10": "39K",
+      "R11": "68K",
+      "R12": "470K",
+      "C51": "2200p",
+      "C35": "330p",
+      "R22": "27K",
+      "R25": "27K",
+      "R23": "10K",
+      "R24": "10K",
+      "C49": "1000p",
+      "C54": "1000p",
+      "U5": "LM324",
+      "U11": "NJM3403A"
+    },
+    "reference_commit": "56ed836bd18a120ae084216a1a2f9f8f1fc77076",
+    "reference_intact": true,
+    "source_hashes": {
+      "SnarkBarker.sch": "87b345abdb15a5c743ec1454f8f7e80957cc0e9c7f4a18706737c7076396c4e9",
+      "SnarkBarker-cache.lib": "ed959c42a0aa0549bf8655ec40570324158b82eb1dc6e37485a62022eccd5903",
+      "SnarkBarker.csv": "d45bbbcce606efabc89350973b5333bf5a14d39514e4a632d55fd8dfd8ac0bd8"
+    },
+    "recipe_sha256": "01f425b96f39ea0b950605b2fa086cd0a149506bc4b191fc65242679f754ce56",
+    "scope": "selected DAC/filter/DSP mixer branch; not a complete electrical design audit"
+  },
+  "hdl_regression": {
+    "result": "pass",
+    "tests": [
+      {
+        "name": "dsp-50000000",
+        "clock_hz": 50000000,
+        "result": "pass",
+        "summary": "PASS DSP clock=50000000 checks=196734 samples=65549"
+      },
+      {
+        "name": "dsp-28125000",
+        "clock_hz": 28125000,
+        "result": "pass",
+        "summary": "PASS DSP clock=28125000 checks=196734 samples=65549"
+      },
+      {
+        "name": "dsp-12000000",
+        "clock_hz": 12000000,
+        "result": "pass",
+        "summary": "PASS DSP clock=12000000 checks=196734 samples=65549"
+      },
+      {
+        "name": "bus",
+        "clock_hz": null,
+        "result": "pass",
+        "summary": "PASS BYTE BUS: reset, response, stalls, absent card, OPL passthrough, aliases"
+      },
+      {
+        "name": "negative-length",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "summary": "REJECTED negative-length: middle DMA byte"
+      },
+      {
+        "name": "negative-irq",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "summary": "REJECTED negative-irq: reading data does not acknowledge IRQ"
+      }
+    ],
+    "physical_board": false,
+    "provenance": "No third-party HDL, firmware, DOS executables or audio assets",
+    "sources": {
+      "rtl\\sb_dsp.sv": "274b26a8651ebe1ce605ff5c571618b5ab1cc94e5f5f1550ac54c086f1c1cd07",
+      "rtl\\sb_byte_bus.sv": "5bf3798ffb9f0378cdfbb2ce878f8aefd1fbe6a912caf443d123b9fbd25be4b1",
+      "tests\\sb_dsp_tb.sv": "cbea9a63395981e127911bc7c1fd014c825f5b181ea86f35487dabcadd6a2bd8",
+      "tests\\sb_byte_bus_tb.sv": "e31d100b6a354ae38c5e89243d85052cf954d119d85919312dd30988693e0bbc",
+      "tools\\simulate.py": "9d74b9e710497e9884d3cb3dc4cef20876cacdf1fff9ff9a0cf1b61c58eb9cee",
+      "tools\\build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0"
+    }
+  },
+  "evidence_hashes": {
+    "50000000-192000-trace.csv": "c56b8fa7010885e9d7ba4a377763c41e527ce2a7c285d06c6779414ed0141684",
+    "50000000-192000-simulation.log": "8a5d5f57ebc5f6ef0b766ec2277ece4b6e8dea46fad38a6bb6cc1e57778aa31f",
+    "50000000-384000-trace.csv": "54382a7f3b7af775ee20c905ffe582434dad82c1398d440236f197cc911c78ec",
+    "50000000-384000-simulation.log": "8dac1b1bf28cad8836e3cd7ca33c667492e1b5863f01658e5c0fd2e0443831c9",
+    "28125000-192000-trace.csv": "28a3377d366b17714bd4fc4f5369586a68a9c5f3bca73d29f0bc0e38101db89a",
+    "28125000-192000-simulation.log": "98ee82bb00a19435cb3fe4e5c033f99b92642b2874cf86b6d6a4a8c81405bcb9",
+    "28125000-384000-trace.csv": "197602e847a3a56a931e143523ba6c57b7324a058d18c1b5a7ff731f014fe2f7",
+    "28125000-384000-simulation.log": "035e67228dce12f658201d52b878ad94acdbb6f9861b4313e3384270e56ab5c2",
+    "negative-bypass.log": "9b462c070fa0840b353f16b407ccf4dd1e24e21231546c6ba5403b787660ab30",
+    "negative-polarity.log": "555417cb94333ef1014fdee037a03d638fdc7f3bf872e58a2d703cad95e603f0",
+    "suite.json": "00006ebb410af6238ddf0b8dad78d4a5359efe4b2bdadc4344cc7e14a6c01737",
+    "hdl-dsp-50000000.log": "acb2732eb70b5453be226d68df55e05f63a34d686abf1c6068ba35a7dfcaf980",
+    "hdl-dsp-28125000.log": "8652478755caa9c483207a6eef917b6b8d8fbafb4c80dbca56ba5f8753c63be3",
+    "hdl-dsp-12000000.log": "9b0620104135a207a0608303dd78b70952850d2d387d49210822438e81e6ab22",
+    "hdl-bus.log": "a58776b5093f6287d49d3a8c9499d080b2768542f654e99c4d5ee6f6867f0e4b",
+    "hdl-negative-length.log": "cec9812997af2861f1e383a214fe1228737294e9286ad6322441127914283bc6",
+    "hdl-negative-irq.log": "7dfa886a8d71332bf7a39d6b7b307d6db784f3c8bc76cdffd9fa33ebf2882b0a",
+    "hdl.json": "b38f3b8b9a7bb47982732f23dd548dc61ba86d7deff44eb7853d1f45d74e1fc6",
+    "cv-192000-source_manifest.json": "878a494e8ff3f408d7404b25abd55a056c199aec52d7f06589dcfc3d1fe9e0f3",
+    "cv-192000-quartus.log": "caa6ec4b5fd9c33699b18db75a972e23f1e0a369fb094fa15bbaa7825c72827e",
+    "cv-192000-sb_dac_linear_area.map.summary": "6340af22b1a01dcae1b4a4bb2bfc27b45b177bf143601e3327f7a445ca1436ce",
+    "cv-192000-sb_dac_linear_area.map.rpt": "c1d8170166424f1d6e1cf3a5aa124c30b61fe9b038cc6751d6f2cc97c64b5117",
+    "cv-384000-source_manifest.json": "303a0343f464351bf9d31cff54905f51df211fcc6e29df8b04a7337639e894c3",
+    "cv-384000-quartus.log": "4916c1d2168b798ec44f89b1bdce8d3de67438b4c94cd3073ae546c74a0f9a96",
+    "cv-384000-sb_dac_linear_area.map.summary": "630a7e051ba2f29d4829d5c78e39d1152acbd78c9d564addf3cd9ba7e9abf842",
+    "cv-384000-sb_dac_linear_area.map.rpt": "ac8fbdc2e093dc0b87cdf2efe8d27320a70c9e1914d3573bb26e4e182ff9e333",
+    "civ-192000-source_manifest.json": "878a494e8ff3f408d7404b25abd55a056c199aec52d7f06589dcfc3d1fe9e0f3",
+    "civ-192000-quartus.log": "8f088cf92906cd306ba3602439a93ed44a6c77a51d6bce5666cea397e4fff631",
+    "civ-192000-sb_dac_linear_area.map.summary": "699720602abfcfa25865a024b5c718e9497fae57a8d8d246a71a1f09acc91e80",
+    "civ-192000-sb_dac_linear_area.map.rpt": "9509cbe72ff5c2b8812440b854f3df2f6cf42fef8bef8d59aee7d0907a6cfcff",
+    "civ-384000-source_manifest.json": "303a0343f464351bf9d31cff54905f51df211fcc6e29df8b04a7337639e894c3",
+    "civ-384000-quartus.log": "2b74bcc356ed87552487c6cdd1fc01861fa0da70fc4f8904c6c455eec1bb8832",
+    "civ-384000-sb_dac_linear_area.map.summary": "961bd0fd9fde46ba0397e8869969340b7ed07be8170da63a119d26b3215b547a",
+    "civ-384000-sb_dac_linear_area.map.rpt": "3b0a46a249182c3e63ffba18b03fbabbc695878e6456b71e82de37d34a43c3ca"
+  },
+  "previous_sources_unchanged": true,
+  "datasheet": {
+    "url": "https://www.ti.com/lit/ds/symlink/dac0808.pdf",
+    "sha256": "bd317bc3970bd837bfb1db387ba289c01421f59a4317f8ac7e2302911c3c9c00",
+    "figure": 1
+  },
+  "chart_sha256": "a12f1febbb3401fca02bf548d4f6d095a0f5e0290626437620eb17d2c85e935a",
+  "chart_recipe_sha256": "dc82814f33d770c82607deec42974926ae48d191c6cd1e7d2d3e233bb526dc5b",
+  "packager_sha256": "79a8a889bdfceacd97a433c656f342adbad78bf9fb181589acf589d563d1ae31"
+}

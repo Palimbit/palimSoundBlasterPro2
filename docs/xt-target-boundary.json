@@ -1,0 +1,77 @@
+{
+  "scope": "Static composition and platform-boundary review; no RTL change, no machine integration, no synthesis or board test",
+  "source_hashes": {
+    "rtl/card/sb_card.sv": "1b797ce72fc1de546835ea3988c066a6ec0e9c0f50417ab89dc278eb9f535c30",
+    "rtl/card/sb_card_mcu.sv": "8943f2534823f065ff5244c7b53c2861bf484f8664b1488324c0e3b35842308f",
+    "rtl/card/sb_card_audio.sv": "e54cd6fb5f5ae1136a7518965f3d36fad148125a0e7655bdc6db66b800164ded",
+    "rtl/card/sb_card_isa.sv": "bbd9cc184c814b59dec2cfe485b054e0be73f74a0652703515d177f4746c5dfc",
+    "rtl/card/sb_gameport.sv": "98c850834130a1a1352e4e43d8125630ba7bab9839a1a6cc4115e2033298289a",
+    "rtl/opl/sb_card_opl_system.sv": "4164a77194da914c70eceb03a7d6b7f641145b5727f7a11f8e87e65d4412e7dc",
+    "rtl/opl/sb_card_opl_isa.sv": "1df2f3bf9c6ed9365625a2a8571737b8eb8d917156f245fe6ab2409751d090e2",
+    "rtl/analog/sb_audio_chain.sv": "26d558337c877882da12d6ecbebd32f160299abd6c29da870f0dee1b6875db79",
+    "tests/sb_audio_chain_tb.sv": "e353f982ea88f25975280e1de8319fbb770e551e70dfbc367d3b9801acf42a3d",
+    "synth/card_area.tcl": "2a0298d5c3721de6d7461d5fc3d50f502704cded93bff5c2de44fb34498a904e",
+    "synth/audio_chain_area.tcl": "389da72b45353f93a76ddba7b98fac69bd95941008d7fa71665fc51165eb5f8d"
+  },
+  "findings": {
+    "development_mcu_and_command_prototype_both_instantiated": true,
+    "native_audio_test_uses_old_card_sum": false,
+    "audio_chain_repeats_full_dac_volume_or_mixer": false,
+    "host_xt_checked": false,
+    "target_fit_established": false
+  },
+  "historical_area": {
+    "audio-chain": {
+      "validation_sha256": "594518ec5e943407044bf0c10dfd66072d3507d82c4d87e06b23573986244a9b",
+      "isolated_maps": {
+        "cv-50000000-384000": {
+          "logic": 4556,
+          "logic_unit": "estimated ALM",
+          "multipliers": 35,
+          "multiplier_unit": "DSP block",
+          "memory_bits": 32768
+        },
+        "cv-28125000-384000": {
+          "logic": 4377,
+          "logic_unit": "estimated ALM",
+          "multipliers": 35,
+          "multiplier_unit": "DSP block",
+          "memory_bits": 32768
+        },
+        "civ-50000000-384000": {
+          "logic": 14320,
+          "logic_unit": "LE",
+          "multipliers": 116,
+          "multiplier_unit": "9-bit element",
+          "memory_bits": 32768
+        },
+        "civ-28125000-384000": {
+          "logic": 13707,
+          "logic_unit": "LE",
+          "multipliers": 116,
+          "multiplier_unit": "9-bit element",
+          "memory_bits": 32768
+        }
+      }
+    },
+    "card": {
+      "validation_sha256": "3684a71c9c431170b954e1f3b9bda7952f76ed55c2f4a132a15f79b02cb8627c",
+      "isolated_maps": {
+        "cv": {
+          "logic": 3821,
+          "unit": "estimated ALM"
+        },
+        "civ": {
+          "logic": 9456,
+          "unit": "LE"
+        }
+      }
+    }
+  },
+  "policy_sha256": "187dea972d3bb598a0b1e9a8d530bb4688a5ec6cecf5b93349fb735eae4fb006",
+  "documentation_sha256": "4c38a6b9683e64c1fbadeb8b0e458f5424da7b5c4e6b1ca94ef7ec08cc8c055a",
+  "followup": "2026-10-24: active targets changed to MiSTer and EP4CE55 with DeMiSTify. Listed preexisting card RTL is unchanged; new firmware loader and explicit Intel RAM qualified separately.",
+  "previous_policy_sha256": "d39c0acd4631d0b068236f7981cd70e8d1926f73723c53679de042d9d552d376",
+  "previous_documentation_sha256": "979e7bd05e55df449bfdb599a75e9bd0c641e877ee589440d32491330fe427fb",
+  "firmware_loader_validation_sha256": "02e225dcb3f67d309eef4c53e81d7adba7b469a1663c71caa229cb0a508fcf88"
+}

@@ -1,0 +1,34 @@
+{
+  "consulted": "2026-10-19",
+  "scope": "Nominal parameters and incremental input network only",
+  "sources": [
+    {
+      "author": "STMicroelectronics",
+      "url": "https://www.st.com/resource/en/datasheet/tea2025.pdf",
+      "document": "TEA2025, DocID1523 Rev 4, October 2012",
+      "location": "Table 4, page 3",
+      "fact": "Typical input impedance 30 kohm, stereo 9V at 25C",
+      "access": "official PDF text via web"
+    },
+    {
+      "author": "SGS-Thomson Microelectronics",
+      "url": "https://www.rcscomponents.kiev.ua/datasheets/1523sf.pdf",
+      "document": "TEA2025B/TEA2025D, June 1994",
+      "location": "Page 3 of 9, electrical characteristics, Ri",
+      "fact": "Same typical input impedance; visually checked local rendering",
+      "local_sha256": "b12c990f54a3008a472a3fb6d2c963f13942df68b5ca63d2bb1a9191c3acbfcc",
+      "bytes": 716530,
+      "distribution": "local research only, not packaged"
+    },
+    {
+      "author": "ALPS Electric",
+      "url": "https://docs.rs-online.com/35f5/A700000006802130.pdf",
+      "document": "RK08H series catalogue, pages 373-378",
+      "location": "Product table and dual-unit drawing, pages 373-376",
+      "interpretation": "RK08H12100F3 nominal 10 kohm, 15C taper",
+      "limitation": "Flattened extracted table; visual row verification and angular calibration outstanding. Four resistance fractions only."
+    }
+  ],
+  "source_documents_distributed": false,
+  "hardware_measurement": false
+}

@@ -1,0 +1,601 @@
+{
+  "result": "pass",
+  "spice": {
+    "source_hashes": {
+      "tools/qualify_agc_spice.py": "65328b3e1b29472fd951d85d7a0f1028213484c7e67cf68a29c8eef5a39107e2",
+      "tools/acquire_agc_spice.py": "07bea845ca7b41c87cba6b030541de9c679a958e19f5a5b3ab0662513e22529a",
+      "tools/mic_model.py": "5ad524c6624d991b27d2764f9c715492b2d74112c08775fccf22fb14020e94e0",
+      "tools/mic_reference.py": "c82f53004095cd351812810e39527fd50b2252ea688a7bb550eb9920f6526ea2",
+      "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+      "tools/audio_output_model.py": "dddc03b2aaa8d5a9f7eec49809333c5e357081e31f79972949dbdb23903852a5",
+      "tools/dac_switched_model.py": "6cb9558f93acc193c839ef77384c08bf66cf5916c6e70fee341a892e3f1d534b",
+      "tools/dac_volume_model.py": "29f731e7b137b64ebd9c4e0bf68e8b275ff3e480274c190f1b3759f9e97f9e6c",
+      "tools/dac_linear_model.py": "e2165688438f4cc36ebcacfd8893beecbd2b614ff37ade246e375fe0f3440aed",
+      "tools/switched_reference.py": "06fa1253e289e4de551068461765639b2d82f818283bca0c5d82e6e4ef7daff9",
+      "tools/dac_topology.py": "01f425b96f39ea0b950605b2fa086cd0a149506bc4b191fc65242679f754ce56"
+    },
+    "engine_sha256": "22d5cae2bd32b2e39157a8d27bf457122f68285b72a9ebefdf41551b628233ab",
+    "runtime_hashes": {
+      "ngspice/Spice64/bin/libomp140.x86_64.dll": "644c49149f8a5d9275a83e9331a0adbd14620f930190e985d30b842107123597",
+      "ngspice/Spice64/bin/samplerate.dll": "2e24802f94b584173de7358a5f26d3147226f417dcebeb69bee98994022483ce",
+      "ngspice/Spice64/bin/sndfile.dll": "4e3bd2de8e1485110eaebef8e1239471f73d608773831c323bf528e05645655e",
+      "ngspice/Spice64/bin/ngspice_con.exe": "22d5cae2bd32b2e39157a8d27bf457122f68285b72a9ebefdf41551b628233ab",
+      "ngspice/Spice64/share/ngspice/scripts/spinit": "8107a9b6a05e34da5865fe2fe467bfa11d0e3dbdabb705039de62cf19c5ff6f7"
+    },
+    "vendor_models": {
+      "2n3904-2n3904_spice.lib": {
+        "url": "https://diotec.com/request/spice/2n3904.zip",
+        "sha256": "585faaf7d06eb2888f62e18cd8b4c2d3593e255923eff1451a77c70251882053"
+      },
+      "1n4148-1n4148_spice.lib": {
+        "url": "https://diotec.com/request/spice/1n4148.zip",
+        "sha256": "f48fd3b8722660f0dc06039a58b67a6b6423628b10276128246971aa5b78be47"
+      }
+    },
+    "engine_archive": {
+      "url": "https://downloads.sourceforge.net/project/ngspice/ng-spice-rework/47/ngspice-47_64.7z",
+      "sha256": "59225971bd68cdd1199443649aa4615a9e6d684933f205ab49006a3942518f5a"
+    },
+    "reference": {
+      "components": {
+        "R5": "470K",
+        "R6": "68K",
+        "R7": "68K",
+        "R8": "10K",
+        "R9": "470K",
+        "R13": "39.0K 1%",
+        "R14": "100.0K 1%",
+        "R15": "470",
+        "R16": "470",
+        "R17": "33K",
+        "C30": "10uF 16V",
+        "C31": "1000p",
+        "C32": "330p",
+        "C38": "10uF 16V",
+        "C39": "10uF 16V",
+        "C40": "100uF 16V",
+        "C41": "47p",
+        "C89": "0.1u",
+        "T2": "2N3904",
+        "D1": "1N4148",
+        "D2": "1N4148",
+        "R_BODGE1": "4.7K",
+        "U5": "LM324",
+        "U6": "LM393"
+      },
+      "schematic_and_pcb_groups_checked": 17,
+      "bodge": "schematic and README U5 pins 4..14, no PCB footprint",
+      "reference_commit": "56ed836bd18a120ae084216a1a2f9f8f1fc77076",
+      "reference_intact": true,
+      "source_hashes": {
+        "SnarkBarker.sch": "87b345abdb15a5c743ec1454f8f7e80957cc0e9c7f4a18706737c7076396c4e9",
+        "SnarkBarker-cache.lib": "ed959c42a0aa0549bf8655ec40570324158b82eb1dc6e37485a62022eccd5903",
+        "SnarkBarker.kicad_pcb": "cb458c35d7d5ba8fa10f7f85f98d08c5a088fe7dea6a3d13039b16a156e5d15b",
+        "SnarkBarker.csv": "d45bbbcce606efabc89350973b5333bf5a14d39514e4a632d55fd8dfd8ac0bd8",
+        "README.md": "000ec3f94d45880d02ab5052cf789876619308aa0da57f1f76f9a17d0c696ebb"
+      }
+    },
+    "numerical_approximations": {
+      "op_amp_open_loop_gain": 1000000.0,
+      "input_transition_seconds": 1e-09,
+      "assumed_diode_on_ohms": 0.1,
+      "assumed_diode_off_ohms": 1000000000000.0,
+      "method": "gear2",
+      "temperature_celsius": 26.85
+    },
+    "compatibility": "ngbehavior=lt, unmodified vendor includes; rating/breakdown parameters listed per run when ignored",
+    "result": "pass",
+    "probe": false,
+    "runs": [
+      {
+        "name": "assumed",
+        "parameters": {},
+        "analysis": {
+          "rows": 115201,
+          "high_ac_rms_volts": 1.035465563962834,
+          "high_mean_volts": 1.2015440993740085,
+          "high_envelope_volts": 1.0534689308221326,
+          "low_mean_volts": 1.4337867913263513,
+          "final_envelope_volts": 0.757224379227051,
+          "min_output_volts": -0.649262787672976,
+          "max_output_volts": 2.862906723556737
+        },
+        "ignored_model_parameters": [],
+        "artifact_hashes": {
+          "engine.log": "82f77f9c268e17c3324f5b80baad937b864e131f0c5fef6649a9cc2732e23641",
+          "input.pwl": "142074380d43ecb86ff4c2049592e7689a61447485300724ed3453c7626c4b46",
+          "mic.cir": "9d4edf4a09d2340a95b925b505f800abe61a058c698be70edb969a0caea196a0",
+          "trace.csv": "57a945b187233fb4a024001fedade6bac92a38043b9413ba5b01bb7a87e2636d"
+        }
+      },
+      {
+        "name": "vendor",
+        "parameters": {
+          "vendor": true
+        },
+        "analysis": {
+          "rows": 115201,
+          "high_ac_rms_volts": 1.0290031118892387,
+          "high_mean_volts": 1.3938305861463283,
+          "high_envelope_volts": 1.2891361595839483,
+          "low_mean_volts": 1.4236843394152678,
+          "final_envelope_volts": 0.5505572050300643,
+          "min_output_volts": -0.9181455199129491,
+          "max_output_volts": 2.853596100469233
+        },
+        "ignored_model_parameters": [
+          "bvbe",
+          "bvcbo",
+          "iave",
+          "vpk"
+        ],
+        "artifact_hashes": {
+          "engine.log": "05a765e8dee63a4871865a3cbff966cec145cf606c4287602e091da89d8552b4",
+          "input.pwl": "142074380d43ecb86ff4c2049592e7689a61447485300724ed3453c7626c4b46",
+          "mic.cir": "0773dda10a26a80f4d83d469e5789ea5297573813e9cb80eca2ed9ab8cab05cc",
+          "trace.csv": "27c311a993b8b58a365fe4cee86c802ef069932b8899b54ce932b9ba709a5488"
+        }
+      },
+      {
+        "name": "assumed-open",
+        "parameters": {
+          "off": true
+        },
+        "analysis": {
+          "rows": 115201,
+          "high_ac_rms_volts": 1.030886688673127,
+          "high_mean_volts": 1.4032626984213925,
+          "high_envelope_volts": 1.1473544100720001,
+          "low_mean_volts": 1.402824925348367,
+          "final_envelope_volts": 1.1839205461028,
+          "min_output_volts": -0.0545322726798787,
+          "max_output_volts": 2.862906734964278
+        },
+        "ignored_model_parameters": [],
+        "artifact_hashes": {
+          "engine.log": "3be2c5f96781ce81c635d5fde1914ca2c961bdc4b71b81d1bfc0cf84eeea1002",
+          "input.pwl": "142074380d43ecb86ff4c2049592e7689a61447485300724ed3453c7626c4b46",
+          "mic.cir": "ada5b744b9dc3dac1e78778fa728eb1ec57aed69632d0081cba587e6969b8e3f",
+          "trace.csv": "c9e73119a9fd3302dd322ee263486c7a350dd7747f5b640d2ff7e286f413af69"
+        }
+      },
+      {
+        "name": "vendor-open",
+        "parameters": {
+          "vendor": true,
+          "off": true
+        },
+        "analysis": {
+          "rows": 115201,
+          "high_ac_rms_volts": 1.030886685147761,
+          "high_mean_volts": 1.4032626979914744,
+          "high_envelope_volts": 1.2083054129793145,
+          "low_mean_volts": 1.402824925348367,
+          "final_envelope_volts": 1.24617309327142,
+          "min_output_volts": -0.0545322726798787,
+          "max_output_volts": 2.862906868468061
+        },
+        "ignored_model_parameters": [
+          "iave",
+          "vpk"
+        ],
+        "artifact_hashes": {
+          "engine.log": "b3cfd0116bd7524709e591079a8ca63a8a67fadbafd8665ba048f68f71fdf693",
+          "input.pwl": "142074380d43ecb86ff4c2049592e7689a61447485300724ed3453c7626c4b46",
+          "mic.cir": "cc46c1b035545b399f5d712d056123629f61df3e567619d1750c1004e91b97a2",
+          "trace.csv": "1b4adcc2eb176ea40d0da3c651b4c2a6c86127dcb212051deb4005fac27a9235"
+        }
+      },
+      {
+        "name": "assumed-fine",
+        "parameters": {
+          "maxstep": 2.5e-07
+        },
+        "analysis": {
+          "rows": 115201,
+          "high_ac_rms_volts": 1.0354459697781508,
+          "high_mean_volts": 1.2014899797936158,
+          "high_envelope_volts": 1.0533810605165506,
+          "low_mean_volts": 1.4337890198368646,
+          "final_envelope_volts": 0.7571940542806589,
+          "min_output_volts": -0.6492139899262686,
+          "max_output_volts": 2.862880769203997
+        },
+        "ignored_model_parameters": [],
+        "artifact_hashes": {
+          "engine.log": "0651a45de052ad850feff9ad21e4d0a46a01bcf63adcba1d63d8abc00944f0c0",
+          "input.pwl": "142074380d43ecb86ff4c2049592e7689a61447485300724ed3453c7626c4b46",
+          "mic.cir": "93f0db19878109aaecd7635727e17ef609261e4c2d5f79456679353120386690",
+          "trace.csv": "83a22b25e2ff2481e7412a6138313db77fb6030b742592ead030c5829936c494"
+        }
+      },
+      {
+        "name": "vendor-fine",
+        "parameters": {
+          "vendor": true,
+          "maxstep": 2.5e-07
+        },
+        "analysis": {
+          "rows": 115201,
+          "high_ac_rms_volts": 1.0289827942374892,
+          "high_mean_volts": 1.3938290964094309,
+          "high_envelope_volts": 1.2890896355369852,
+          "low_mean_volts": 1.4236848667126816,
+          "final_envelope_volts": 0.5505426135286623,
+          "min_output_volts": -0.9180930547661825,
+          "max_output_volts": 2.853565183153311
+        },
+        "ignored_model_parameters": [
+          "bvbe",
+          "bvcbo",
+          "iave",
+          "vpk"
+        ],
+        "artifact_hashes": {
+          "engine.log": "d369aefdadef63c395f6632e19c62c1d329371c043ad62e4d557a0d755ba6747",
+          "input.pwl": "142074380d43ecb86ff4c2049592e7689a61447485300724ed3453c7626c4b46",
+          "mic.cir": "7cd15cb6e9a83a0719af1f9b93bdd088bdc4ca17313bd4eb646f8278a4679bf3",
+          "trace.csv": "93d9e6f5a1c4059cd7009e424218b1fc1dcad8faee45f2a99a1f818ab4bda96c"
+        }
+      },
+      {
+        "name": "diagnostic-small-C38",
+        "parameters": {
+          "c38": "10n"
+        },
+        "analysis": {
+          "rows": 115201,
+          "high_ac_rms_volts": 0.5484640368623629,
+          "high_mean_volts": 1.4028762238565888,
+          "high_envelope_volts": 0.20196695525084946,
+          "low_mean_volts": 1.4028762909468773,
+          "final_envelope_volts": 0.2089797368454443,
+          "min_output_volts": 0.6272078901725424,
+          "max_output_volts": 2.180126574623446
+        },
+        "ignored_model_parameters": [],
+        "artifact_hashes": {
+          "engine.log": "070559554d780a2b6af26c3646e44cbf88ae040e8a1f36f0377aa564e998cf3c",
+          "input.pwl": "142074380d43ecb86ff4c2049592e7689a61447485300724ed3453c7626c4b46",
+          "mic.cir": "7e368f206e7f742c590e13746311c95697e43e9ec4601175260cc005b69d1615",
+          "trace.csv": "e5bce547c2fcf7dad7908d6b248b5d6dc05fb4dfa20d738139bed1e6b629bda4"
+        }
+      },
+      {
+        "name": "diagnostic-reversed-T2",
+        "parameters": {
+          "reverse": true
+        },
+        "analysis": {
+          "rows": 115201,
+          "high_ac_rms_volts": 1.0305149350778504,
+          "high_mean_volts": 1.402348239700283,
+          "high_envelope_volts": 1.0932520052728003,
+          "low_mean_volts": 1.4034994073268796,
+          "final_envelope_volts": 0.7201440752162663,
+          "min_output_volts": -0.0680759291257953,
+          "max_output_volts": 2.862906728970056
+        },
+        "ignored_model_parameters": [],
+        "artifact_hashes": {
+          "engine.log": "7d63cdcd1ae5e4ae638c465c1d10fa2211478db9f0dab68e3d63a7ac04fe5bec",
+          "input.pwl": "142074380d43ecb86ff4c2049592e7689a61447485300724ed3453c7626c4b46",
+          "mic.cir": "77be1df4ae5b07f1fc5b15dc1258d884eec94e56b7d2f22fc35a32fd108ab8fe",
+          "trace.csv": "56127b66b5055247f689d3252899edbd2ec90ebc9a00e430393874eeee422246"
+        }
+      }
+    ],
+    "metrics": {
+      "authored_vs_spice_max_volts": 0.0011931875682313908,
+      "comparison_criterion_volts": 0.002,
+      "assumed_refinement_max_volts": 9.851589678078199e-05,
+      "assumed_ac_change_db": 0.03849456981914489,
+      "vendor_refinement_max_volts": 7.533655616498436e-05,
+      "vendor_ac_change_db": -0.01588484396800545
+    },
+    "negative_controls": [
+      {
+        "name": "diagnostic-small-C38",
+        "result": "rejected",
+        "assertion": "independent SPICE vs authored equations",
+        "max_difference_volts": 1.823158987306795,
+        "criterion_volts": 0.002
+      },
+      {
+        "name": "diagnostic-reversed-T2",
+        "result": "rejected",
+        "assertion": "independent SPICE vs authored equations",
+        "max_difference_volts": 0.5961893215656948,
+        "criterion_volts": 0.002
+      },
+      {
+        "name": "assumed-open",
+        "result": "rejected",
+        "assertion": "independent SPICE vs authored equations",
+        "max_difference_volts": 0.6072647572089505,
+        "criterion_volts": 0.002
+      }
+    ],
+    "nonlinear_agc_rtl": false,
+    "original_card_calibration": false,
+    "fitter_run": false,
+    "board_test": false,
+    "firmware_used": false,
+    "scope": "Independent SPICE equation/topology check with ideal amplifiers. Vendor model variant is not validation of original silicon; vendor files excluded from package."
+  },
+  "shunt": {
+    "result": "pass",
+    "source_hashes": {
+      "tools/analyze_agc_shunt.py": "90966afe84ecad9a2752fdc9b55581b9a21471c9a0cc136dcf27b38f741834e3",
+      "tools/mic_model.py": "5ad524c6624d991b27d2764f9c715492b2d74112c08775fccf22fb14020e94e0",
+      "tools/mic_reference.py": "c82f53004095cd351812810e39527fd50b2252ea688a7bb550eb9920f6526ea2"
+    },
+    "reference": {
+      "components": {
+        "R5": "470K",
+        "R6": "68K",
+        "R7": "68K",
+        "R8": "10K",
+        "R9": "470K",
+        "R13": "39.0K 1%",
+        "R14": "100.0K 1%",
+        "R15": "470",
+        "R16": "470",
+        "R17": "33K",
+        "C30": "10uF 16V",
+        "C31": "1000p",
+        "C32": "330p",
+        "C38": "10uF 16V",
+        "C39": "10uF 16V",
+        "C40": "100uF 16V",
+        "C41": "47p",
+        "C89": "0.1u",
+        "T2": "2N3904",
+        "D1": "1N4148",
+        "D2": "1N4148",
+        "R_BODGE1": "4.7K",
+        "U5": "LM324",
+        "U6": "LM393"
+      },
+      "schematic_and_pcb_groups_checked": 17,
+      "bodge": "schematic and README U5 pins 4..14, no PCB footprint",
+      "reference_commit": "56ed836bd18a120ae084216a1a2f9f8f1fc77076",
+      "reference_intact": true,
+      "source_hashes": {
+        "SnarkBarker.sch": "87b345abdb15a5c743ec1454f8f7e80957cc0e9c7f4a18706737c7076396c4e9",
+        "SnarkBarker-cache.lib": "ed959c42a0aa0549bf8655ec40570324158b82eb1dc6e37485a62022eccd5903",
+        "SnarkBarker.kicad_pcb": "cb458c35d7d5ba8fa10f7f85f98d08c5a088fe7dea6a3d13039b16a156e5d15b",
+        "SnarkBarker.csv": "d45bbbcce606efabc89350973b5333bf5a14d39514e4a632d55fd8dfd8ac0bd8",
+        "README.md": "000ec3f94d45880d02ab5052cf789876619308aa0da57f1f76f9a17d0c696ebb"
+      }
+    },
+    "points": 404,
+    "max_complex_ratio_difference": 7.776515945702112e-16,
+    "half_power_targets": [
+      {
+        "hz": 100,
+        "half_power_shunt_ohms": 161.68732611825183,
+        "capacitor_reactance_ohms": 159.15494309189532
+      },
+      {
+        "hz": 1000,
+        "half_power_shunt_ohms": 15.940824540886835,
+        "capacitor_reactance_ohms": 15.915494309189533
+      },
+      {
+        "hz": 4000,
+        "half_power_shunt_ohms": 3.980456720541111,
+        "capacitor_reactance_ohms": 3.9788735772973833
+      }
+    ],
+    "diagnostic_1k_1kohm_change_db": -0.0013198929958245593,
+    "negative_controls": [
+      {
+        "name": "C38-10n-instead-of-10u",
+        "result": "rejected",
+        "complex_ratio_difference": 0.9065649619029095
+      }
+    ],
+    "response_sha256": "020a8f78a8b9da1647797497efbb3db010bf2fea9ef1d2b8ac52bb4b4c21430a",
+    "scope": "Linearized fixed resistive shunt only; does not replace the nonlinear BJT or establish measured AGC attenuation."
+  },
+  "hdl_regression": {
+    "result": "pass",
+    "tests": [
+      {
+        "name": "dsp-50000000",
+        "clock_hz": 50000000,
+        "result": "pass",
+        "summary": "PASS DSP clock=50000000 checks=196734 samples=65549"
+      },
+      {
+        "name": "dsp-28125000",
+        "clock_hz": 28125000,
+        "result": "pass",
+        "summary": "PASS DSP clock=28125000 checks=196734 samples=65549"
+      },
+      {
+        "name": "dsp-12000000",
+        "clock_hz": 12000000,
+        "result": "pass",
+        "summary": "PASS DSP clock=12000000 checks=196734 samples=65549"
+      },
+      {
+        "name": "bus",
+        "clock_hz": null,
+        "result": "pass",
+        "summary": "PASS BYTE BUS: reset, response, stalls, absent card, OPL passthrough, aliases"
+      },
+      {
+        "name": "negative-length",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "summary": "REJECTED negative-length: middle DMA byte"
+      },
+      {
+        "name": "negative-irq",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "summary": "REJECTED negative-irq: reading data does not acknowledge IRQ"
+      }
+    ],
+    "physical_board": false,
+    "provenance": "No third-party HDL, firmware, DOS executables or audio assets",
+    "sources": {
+      "rtl\\sb_dsp.sv": "274b26a8651ebe1ce605ff5c571618b5ab1cc94e5f5f1550ac54c086f1c1cd07",
+      "rtl\\sb_byte_bus.sv": "5bf3798ffb9f0378cdfbb2ce878f8aefd1fbe6a912caf443d123b9fbd25be4b1",
+      "tests\\sb_dsp_tb.sv": "cbea9a63395981e127911bc7c1fd014c825f5b181ea86f35487dabcadd6a2bd8",
+      "tests\\sb_byte_bus_tb.sv": "e31d100b6a354ae38c5e89243d85052cf954d119d85919312dd30988693e0bbc",
+      "tools\\simulate.py": "9d74b9e710497e9884d3cb3dc4cef20876cacdf1fff9ff9a0cf1b61c58eb9cee",
+      "tools\\build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0"
+    }
+  },
+  "reused_linear_area": [
+    {
+      "target": "cv",
+      "clock_hz": 50000000,
+      "registers": 830,
+      "memory_bits": 0,
+      "estimated_alm": 932,
+      "dsp_blocks": 22
+    },
+    {
+      "target": "cv",
+      "clock_hz": 28125000,
+      "registers": 828,
+      "memory_bits": 0,
+      "estimated_alm": 936,
+      "dsp_blocks": 22
+    },
+    {
+      "target": "civ",
+      "clock_hz": 50000000,
+      "registers": 830,
+      "memory_bits": 0,
+      "logic_elements": 3358,
+      "multiplier_9bit_elements": 58
+    },
+    {
+      "target": "civ",
+      "clock_hz": 28125000,
+      "registers": 828,
+      "memory_bits": 0,
+      "logic_elements": 3346,
+      "multiplier_9bit_elements": 58
+    }
+  ],
+  "reused_validation_sha256": "e148e674d7f4b1852c171dd244e077ed63eece128cb708dbd1d01ac85fdcf35c",
+  "source_hashes": {
+    "tools/qualify_agc_spice.py": "65328b3e1b29472fd951d85d7a0f1028213484c7e67cf68a29c8eef5a39107e2",
+    "tools/acquire_agc_spice.py": "07bea845ca7b41c87cba6b030541de9c679a958e19f5a5b3ab0662513e22529a",
+    "tools/mic_model.py": "5ad524c6624d991b27d2764f9c715492b2d74112c08775fccf22fb14020e94e0",
+    "tools/mic_reference.py": "c82f53004095cd351812810e39527fd50b2252ea688a7bb550eb9920f6526ea2",
+    "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+    "tools/audio_output_model.py": "dddc03b2aaa8d5a9f7eec49809333c5e357081e31f79972949dbdb23903852a5",
+    "tools/dac_switched_model.py": "6cb9558f93acc193c839ef77384c08bf66cf5916c6e70fee341a892e3f1d534b",
+    "tools/dac_volume_model.py": "29f731e7b137b64ebd9c4e0bf68e8b275ff3e480274c190f1b3759f9e97f9e6c",
+    "tools/dac_linear_model.py": "e2165688438f4cc36ebcacfd8893beecbd2b614ff37ade246e375fe0f3440aed",
+    "tools/switched_reference.py": "06fa1253e289e4de551068461765639b2d82f818283bca0c5d82e6e4ef7daff9",
+    "tools/dac_topology.py": "01f425b96f39ea0b950605b2fa086cd0a149506bc4b191fc65242679f754ce56",
+    "tools/analyze_agc_shunt.py": "90966afe84ecad9a2752fdc9b55581b9a21471c9a0cc136dcf27b38f741834e3",
+    "rtl\\sb_dsp.sv": "274b26a8651ebe1ce605ff5c571618b5ab1cc94e5f5f1550ac54c086f1c1cd07",
+    "rtl\\sb_byte_bus.sv": "5bf3798ffb9f0378cdfbb2ce878f8aefd1fbe6a912caf443d123b9fbd25be4b1",
+    "tests\\sb_dsp_tb.sv": "cbea9a63395981e127911bc7c1fd014c825f5b181ea86f35487dabcadd6a2bd8",
+    "tests\\sb_byte_bus_tb.sv": "e31d100b6a354ae38c5e89243d85052cf954d119d85919312dd30988693e0bbc",
+    "tools\\simulate.py": "9d74b9e710497e9884d3cb3dc4cef20876cacdf1fff9ff9a0cf1b61c58eb9cee",
+    "tools\\build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0"
+  },
+  "evidence_hashes": {
+    "spice-inputs.json": "f17a2795515e3f12d343447c71e5215d82143b5f2ad465fb617bc2a6ac2c024a",
+    "spice-result.json": "80dfbc25288edba54c6dfeff2228264e6de5c4bb19837ff9aced5a9c0a8783fc",
+    "spice-engine-version.txt": "32eb6e6fdf14952b7d172e036a175a299e0a68096c26a98bc4881fdc7ab10ed3",
+    "acquisition.json": "8c986017e3a591666444545a72c3f01d02e2153cfe38a4af50a33111f80bee92",
+    "assumed-engine.log": "82f77f9c268e17c3324f5b80baad937b864e131f0c5fef6649a9cc2732e23641",
+    "assumed-input.pwl": "142074380d43ecb86ff4c2049592e7689a61447485300724ed3453c7626c4b46",
+    "assumed-mic.cir": "9d4edf4a09d2340a95b925b505f800abe61a058c698be70edb969a0caea196a0",
+    "assumed-trace.csv": "57a945b187233fb4a024001fedade6bac92a38043b9413ba5b01bb7a87e2636d",
+    "vendor-engine.log": "430a6f34ea899d68c4c1a83fd5394d06ee20088b47f1d0cf53f1e7712aa0774a",
+    "vendor-input.pwl": "142074380d43ecb86ff4c2049592e7689a61447485300724ed3453c7626c4b46",
+    "vendor-mic.cir": "0773dda10a26a80f4d83d469e5789ea5297573813e9cb80eca2ed9ab8cab05cc",
+    "vendor-trace.csv": "27c311a993b8b58a365fe4cee86c802ef069932b8899b54ce932b9ba709a5488",
+    "assumed-open-engine.log": "3be2c5f96781ce81c635d5fde1914ca2c961bdc4b71b81d1bfc0cf84eeea1002",
+    "assumed-open-input.pwl": "142074380d43ecb86ff4c2049592e7689a61447485300724ed3453c7626c4b46",
+    "assumed-open-mic.cir": "ada5b744b9dc3dac1e78778fa728eb1ec57aed69632d0081cba587e6969b8e3f",
+    "assumed-open-trace.csv": "c9e73119a9fd3302dd322ee263486c7a350dd7747f5b640d2ff7e286f413af69",
+    "vendor-open-engine.log": "8f1c69fb8b2c47171509f64d40639c37c49de188585d279f835012ee8e19104f",
+    "vendor-open-input.pwl": "142074380d43ecb86ff4c2049592e7689a61447485300724ed3453c7626c4b46",
+    "vendor-open-mic.cir": "cc46c1b035545b399f5d712d056123629f61df3e567619d1750c1004e91b97a2",
+    "vendor-open-trace.csv": "1b4adcc2eb176ea40d0da3c651b4c2a6c86127dcb212051deb4005fac27a9235",
+    "assumed-fine-engine.log": "0651a45de052ad850feff9ad21e4d0a46a01bcf63adcba1d63d8abc00944f0c0",
+    "assumed-fine-input.pwl": "142074380d43ecb86ff4c2049592e7689a61447485300724ed3453c7626c4b46",
+    "assumed-fine-mic.cir": "93f0db19878109aaecd7635727e17ef609261e4c2d5f79456679353120386690",
+    "assumed-fine-trace.csv": "83a22b25e2ff2481e7412a6138313db77fb6030b742592ead030c5829936c494",
+    "vendor-fine-engine.log": "f2207ea870ed44a57b6cb2b0abb2a4f9e2559d701210b573a6f460b85bc9c58d",
+    "vendor-fine-input.pwl": "142074380d43ecb86ff4c2049592e7689a61447485300724ed3453c7626c4b46",
+    "vendor-fine-mic.cir": "7cd15cb6e9a83a0719af1f9b93bdd088bdc4ca17313bd4eb646f8278a4679bf3",
+    "vendor-fine-trace.csv": "93d9e6f5a1c4059cd7009e424218b1fc1dcad8faee45f2a99a1f818ab4bda96c",
+    "diagnostic-small-C38-engine.log": "070559554d780a2b6af26c3646e44cbf88ae040e8a1f36f0377aa564e998cf3c",
+    "diagnostic-small-C38-input.pwl": "142074380d43ecb86ff4c2049592e7689a61447485300724ed3453c7626c4b46",
+    "diagnostic-small-C38-mic.cir": "7e368f206e7f742c590e13746311c95697e43e9ec4601175260cc005b69d1615",
+    "diagnostic-small-C38-trace.csv": "e5bce547c2fcf7dad7908d6b248b5d6dc05fb4dfa20d738139bed1e6b629bda4",
+    "diagnostic-reversed-T2-engine.log": "7d63cdcd1ae5e4ae638c465c1d10fa2211478db9f0dab68e3d63a7ac04fe5bec",
+    "diagnostic-reversed-T2-input.pwl": "142074380d43ecb86ff4c2049592e7689a61447485300724ed3453c7626c4b46",
+    "diagnostic-reversed-T2-mic.cir": "77be1df4ae5b07f1fc5b15dc1258d884eec94e56b7d2f22fc35a32fd108ab8fe",
+    "diagnostic-reversed-T2-trace.csv": "56127b66b5055247f689d3252899edbd2ec90ebc9a00e430393874eeee422246",
+    "shunt-response.csv": "020a8f78a8b9da1647797497efbb3db010bf2fea9ef1d2b8ac52bb4b4c21430a",
+    "shunt-result.json": "4bd66909a8bf6a90655fb1af326011633079f9f09ca303294fb6e6d4aea5ce55",
+    "hdl-result.json": "b38f3b8b9a7bb47982732f23dd548dc61ba86d7deff44eb7853d1f45d74e1fc6",
+    "hdl-dsp-50000000-build.log": "ca0e8556ff5bbef589c16d846490385a1f401bf9749736a5214136056ab164ba",
+    "hdl-dsp-50000000-simulation.log": "98cfb5bf19aca4b114c9a94511db95f7209683682789e6131a293bfa8fd4f1b6",
+    "hdl-dsp-28125000-build.log": "e3479ecd80644527146ff557a40b08eaea974caef1c0d6f9827af5b08b7aff95",
+    "hdl-dsp-28125000-simulation.log": "d101e067fdb31cf2d206f71b16324cbba677f6e8a44ae77a7099567a5f8af049",
+    "hdl-dsp-12000000-build.log": "7ff868fa8a7991dc15fbebba36f2a446407e9960e9f344302290a16b78fdc414",
+    "hdl-dsp-12000000-simulation.log": "0aca953c9f3816bee3a0d41f36a9a99c36e2bb2b035670463a71b31e6fb3871f",
+    "hdl-bus-build.log": "8fe5019ce430c4194e801a89f62c876b7ef2802cd0564703f3519af4049c2813",
+    "hdl-bus-simulation.log": "3431f7473d5b293216965ba9e77e733fbddf849d15195ab4e9b612830b7f16d2",
+    "hdl-negative-length-build.log": "c4397f02526c6e4d60034433f36ac8a331d33eef697b74b3d46f90224e4b4495",
+    "hdl-negative-length-simulation.log": "cec9812997af2861f1e383a214fe1228737294e9286ad6322441127914283bc6",
+    "hdl-negative-irq-build.log": "b90b21c293bf4b492707734c4d0d4b3f8cb2a72a1f51f149f2ae45dfe180386f",
+    "hdl-negative-irq-simulation.log": "7dfa886a8d71332bf7a39d6b7b307d6db784f3c8bc76cdffd9fa33ebf2882b0a",
+    "reused-mic-input-validation.json": "e148e674d7f4b1852c171dd244e077ed63eece128cb708dbd1d01ac85fdcf35c",
+    "reused-cv-50000000-sources.json": "22658110b6151d322da52f9aa75e92dc61bbaeac924feebde1b131f35a6f1332",
+    "reused-cv-50000000-quartus.log": "25d3e135106b430a4f58a788ff8daddee477c374011d715ae9a235eb18cd1cbc",
+    "reused-cv-50000000-sb_mic_linear_area.map.rpt": "7da117f8ffe8dd025a065e3e6c8181d0874eb41bf8123e546e339913e8e69267",
+    "reused-cv-50000000-sb_mic_linear_area.map.summary": "ab040ff734e681bb98d41d041407fabfe30ae057762170a9bee6ef07e056461b",
+    "reused-cv-28125000-sources.json": "bce5f240479811f1e15f528a367fedcdd0436f5589a931618b5aa115b6e66001",
+    "reused-cv-28125000-quartus.log": "26c99130dbedf8e692604e4cbcc1d96e674a6ad95d4588738e79f6d1a7007266",
+    "reused-cv-28125000-sb_mic_linear_area.map.rpt": "f47f02db0ff93508a476d8ef0325bc04d055945596332367203d13f6fdaa91f6",
+    "reused-cv-28125000-sb_mic_linear_area.map.summary": "16e68400a53dbfba20abdbeb36ed87993143f053894adb1e24c3b9e06b29b173",
+    "reused-civ-50000000-sources.json": "22658110b6151d322da52f9aa75e92dc61bbaeac924feebde1b131f35a6f1332",
+    "reused-civ-50000000-quartus.log": "425d3811fe3614a25c87e6a9929e3f630473c01971ded36f0533d30df4c5be2f",
+    "reused-civ-50000000-sb_mic_linear_area.map.rpt": "d1758a9a85ed9c92304b6912b038a769df74ae0ca2aaf182b5de37636b438844",
+    "reused-civ-50000000-sb_mic_linear_area.map.summary": "4414af83de15851cb3fb0c0ee473afa96ec69bba8bf760c27a4472b0578c7ad1",
+    "reused-civ-28125000-sources.json": "bce5f240479811f1e15f528a367fedcdd0436f5589a931618b5aa115b6e66001",
+    "reused-civ-28125000-quartus.log": "031ec4463d5308a7f3e8af94732a972161d51a5bc5556d6e6cd7bc84e25b54dc",
+    "reused-civ-28125000-sb_mic_linear_area.map.rpt": "7b926eef2824759d7eb15a5a1fb5e1f36c3116f7f4e2aaae7015880ac0958d07",
+    "reused-civ-28125000-sb_mic_linear_area.map.summary": "27b0dda031ab7ea2282c60c6a901feba93a6d3f3b4fb16817d30dd465b41cad6",
+    "prior-authored-model.csv": "c8ff65514ec28ff8e9e8af3ba4a6d0a716b990cc110c6e7d7934eab2079f7a9d"
+  },
+  "sanitized_logs": {
+    "vendor-engine.log": {
+      "original_sha256": "05a765e8dee63a4871865a3cbff966cec145cf606c4287602e091da89d8552b4",
+      "transformation": "Omit elaborated vendor model source line; retain diagnostics and ignored parameter warnings."
+    },
+    "vendor-open-engine.log": {
+      "original_sha256": "b3cfd0116bd7524709e591079a8ca63a8a67fadbafd8665ba048f68f71fdf693",
+      "transformation": "Omit elaborated vendor model source line; retain diagnostics and ignored parameter warnings."
+    },
+    "vendor-fine-engine.log": {
+      "original_sha256": "d369aefdadef63c395f6632e19c62c1d329371c043ad62e4d557a0d755ba6747",
+      "transformation": "Omit elaborated vendor model source line; retain diagnostics and ignored parameter warnings."
+    }
+  },
+  "documentation_sha256": "9a9c733bacb0ac13fe29c3c15515965f5df54ac9551625f1ab1f1d72e3177df6",
+  "packager_sha256": "2907f0441415962ba0725a72586385fe67431b6c5749ae5d6161caa48ac25a10",
+  "plot_sha256": "906af1ef933cd2ae63f4d5733ef34787bb23c1901dfe2d38f388dfa502336d33",
+  "rtl_changed": false,
+  "nonlinear_agc_rtl": false,
+  "original_card_calibration": false,
+  "board_test": false,
+  "fitter_run": false
+}

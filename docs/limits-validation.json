@@ -1,0 +1,2763 @@
+{
+  "result": "pass",
+  "source_hashes": {
+    "reference/jtcores/modules/jt8051/hdl/jt8051.v": "9df4fc226a51d356f1319de24b0eda6c5cde99fce7a7ca96169a08db1e80f429",
+    "reference/jtcores/modules/jt8051/hdl/jt8051_alu.v": "05902227f8a70957272872e8fc1ebea94abdb5fbd3f523bcb9d75279f290f24e",
+    "reference/jtcores/modules/jt8051/hdl/jt8051_ctrl.v": "2f79a61355728072e670140a59d28e619276e45a0f4648eb843b8b0e6b52a3af",
+    "reference/jtcores/modules/jt8051/hdl/jt8051_periph.v": "e11b5b5591a43bd0ddeb1000614300c337a2250731df86bed620b5556d6850cf",
+    "reference/jtcores/modules/jt8051/hdl/jt8051_regs.v": "6197e2defe920db1104ca653b10c2bae1610ff853050f8154ac4ba7f13e23d21",
+    "reference/jtcores/modules/jt8051/hdl/jt8051_serial.v": "e15b523910eea759cc15d271989e9af6cfdb2842c6b2110902255309119d1869",
+    "rtl/mcu/sb_mcu.sv": "4378d3edf361556cff0dde682569b41444d52766d283fd7403a2119a7524f400",
+    "rtl/mcu/sb_mcu_bridge.sv": "f062057e291497c04ce35518b42bcc374534d17126e4b53162913991a41d33a8",
+    "rtl/mcu/sb_mcu_iram.sv": "c0dc7873b3224cc425c910e48d9367f0591fe57898ac0a41cfc828c61d13e8b5",
+    "tests/sb_limits_tb.sv": "2781fb3381b2d2e8f24c2aab02c87b70ae23beb0d059063dfd72ca390cd0d8f6",
+    "tools/qualify_limits.py": "3460c7dd65feaeb3d1bdacc71abea75227b189984ee5befc73cdc0ed92f0d377",
+    "tools/qualify_fidelity.py": "877e358f1317618f4552f6ccd9f1031ce0eed11d9009e9189fc6c900f3d4a4e0",
+    "tools/firmware_identity.py": "a4578262f605dbbcdd3c0ffdc56835111134a7ca6e72271555c73ea6bb4a5fa6",
+    "tools/build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0"
+  },
+  "generated_hashes": {
+    "jt8051.vh": "cd4d7bc8b5024eec1fb121168143ea1e93aad72bc41d25215e1da8d997d30e08",
+    "jt8051_param.vh": "f70d3e42c85f54cb4623d0001459df6cea8178203dcf78f400759fa7c0d7ec56",
+    "jt8051.uc": "0dfcd34958469026ea0ab7bf19cb96000be32605b0cdaa187a93dd57422ea4df"
+  },
+  "core_commit": "f64dbe2fd4a93df954d74248bf65b4abe8d97a57",
+  "quick": false,
+  "stimulus_sha256": "9ae19514fffb0a6b0f1d499b793b633595efadc63e9f9cc977852827bc711560",
+  "runs": [
+    {
+      "profile": "creative",
+      "clock_hz": 50000000,
+      "result": "pass",
+      "firmware_file_sha256": "993ff1e228433339b7f239cd8d147dfa9a258f73e4167bd6b9d3cf70a4693635",
+      "trace_sha256": "abd0f058301a93dc24bfcc776ca8c2493802214a4f5013ed75a1189fc83b198d",
+      "cases": [
+        {
+          "id": 0,
+          "label": "pcm-length-1",
+          "command": 20,
+          "length": 1,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 1,
+          "dac_samples": 1,
+          "dac_sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+          "dma_sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+          "oscillator_intervals": null,
+          "rate_is_simulated": true
+        },
+        {
+          "id": 1,
+          "label": "pcm-length-2",
+          "command": 20,
+          "length": 2,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 2,
+          "dac_samples": 2,
+          "dac_sha256": "05ed04814d4da344294a7972d36bc4b01c54a03daa7cecb3cacfb1ad47d51b5b",
+          "dma_sha256": "05ed04814d4da344294a7972d36bc4b01c54a03daa7cecb3cacfb1ad47d51b5b",
+          "oscillator_intervals": {
+            "min": 552,
+            "max": 552,
+            "median": 552
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 2,
+          "label": "pcm-length-255",
+          "command": 20,
+          "length": 255,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 255,
+          "dac_samples": 255,
+          "dac_sha256": "d4a44284ed074142d00ea7edcd5783390037c3489db5998933d6c215fce8b2ff",
+          "dma_sha256": "d4a44284ed074142d00ea7edcd5783390037c3489db5998933d6c215fce8b2ff",
+          "oscillator_intervals": {
+            "min": 552,
+            "max": 552,
+            "median": 552.0
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 3,
+          "label": "pcm-length-256",
+          "command": 20,
+          "length": 256,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 256,
+          "dac_samples": 256,
+          "dac_sha256": "32cd1f29553c09d947e4c32168131f636543b37858d7ade3862675b990ea3e1c",
+          "dma_sha256": "32cd1f29553c09d947e4c32168131f636543b37858d7ade3862675b990ea3e1c",
+          "oscillator_intervals": {
+            "min": 552,
+            "max": 552,
+            "median": 552
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 4,
+          "label": "pcm-length-257",
+          "command": 20,
+          "length": 257,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 257,
+          "dac_samples": 257,
+          "dac_sha256": "6a6ca0aba39abecc94b86d6ddb92c475139ad4fa8d0d4ad5669deb9238a7c348",
+          "dma_sha256": "6a6ca0aba39abecc94b86d6ddb92c475139ad4fa8d0d4ad5669deb9238a7c348",
+          "oscillator_intervals": {
+            "min": 552,
+            "max": 588,
+            "median": 552.0
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 5,
+          "label": "pcm-length-65536",
+          "command": 20,
+          "length": 65536,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 65536,
+          "dac_samples": 65536,
+          "dac_sha256": "f115cc53022f107c144d69b8399f168a40797a2602d0886f48bd697b5dee8d27",
+          "dma_sha256": "f115cc53022f107c144d69b8399f168a40797a2602d0886f48bd697b5dee8d27",
+          "oscillator_intervals": {
+            "min": 552,
+            "max": 588,
+            "median": 552
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 6,
+          "label": "fast-length-1",
+          "command": 145,
+          "length": 1,
+          "time_constant": 233,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 1,
+          "dac_samples": 1,
+          "dac_sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+          "dma_sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+          "oscillator_intervals": null,
+          "rate_is_simulated": true
+        },
+        {
+          "id": 7,
+          "label": "fast-length-255",
+          "command": 145,
+          "length": 255,
+          "time_constant": 233,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 255,
+          "dac_samples": 255,
+          "dac_sha256": "d4a44284ed074142d00ea7edcd5783390037c3489db5998933d6c215fce8b2ff",
+          "dma_sha256": "d4a44284ed074142d00ea7edcd5783390037c3489db5998933d6c215fce8b2ff",
+          "oscillator_intervals": {
+            "min": 264,
+            "max": 288,
+            "median": 276.0
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 8,
+          "label": "fast-length-256",
+          "command": 145,
+          "length": 256,
+          "time_constant": 233,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 256,
+          "dac_samples": 256,
+          "dac_sha256": "32cd1f29553c09d947e4c32168131f636543b37858d7ade3862675b990ea3e1c",
+          "dma_sha256": "32cd1f29553c09d947e4c32168131f636543b37858d7ade3862675b990ea3e1c",
+          "oscillator_intervals": {
+            "min": 264,
+            "max": 288,
+            "median": 288
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 9,
+          "label": "fast-length-257",
+          "command": 145,
+          "length": 257,
+          "time_constant": 233,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 257,
+          "dac_samples": 257,
+          "dac_sha256": "6a6ca0aba39abecc94b86d6ddb92c475139ad4fa8d0d4ad5669deb9238a7c348",
+          "dma_sha256": "6a6ca0aba39abecc94b86d6ddb92c475139ad4fa8d0d4ad5669deb9238a7c348",
+          "oscillator_intervals": {
+            "min": 264,
+            "max": 300,
+            "median": 276.0
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 10,
+          "label": "fast-length-65536",
+          "command": 145,
+          "length": 65536,
+          "time_constant": 233,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 65536,
+          "dac_samples": 65536,
+          "dac_sha256": "f115cc53022f107c144d69b8399f168a40797a2602d0886f48bd697b5dee8d27",
+          "dma_sha256": "f115cc53022f107c144d69b8399f168a40797a2602d0886f48bd697b5dee8d27",
+          "oscillator_intervals": {
+            "min": 264,
+            "max": 300,
+            "median": 264
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 11,
+          "label": "pcm-rate-tc-56",
+          "command": 20,
+          "length": 16,
+          "time_constant": 56,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 2400,
+            "max": 2400,
+            "median": 2400
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 12,
+          "label": "pcm-rate-tc-131",
+          "command": 20,
+          "length": 16,
+          "time_constant": 131,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 1488,
+            "max": 1512,
+            "median": 1512
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 13,
+          "label": "pcm-rate-tc-156",
+          "command": 20,
+          "length": 16,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 1200,
+            "max": 1200,
+            "median": 1200
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 14,
+          "label": "pcm-rate-tc-211",
+          "command": 20,
+          "length": 16,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 552,
+            "max": 552,
+            "median": 552
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 15,
+          "label": "fast-rate-tc-211",
+          "command": 145,
+          "length": 16,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 528,
+            "max": 552,
+            "median": 552
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 16,
+          "label": "fast-rate-tc-233",
+          "command": 145,
+          "length": 16,
+          "time_constant": 233,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 264,
+            "max": 288,
+            "median": 288
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 17,
+          "label": "pcm-late-500us",
+          "command": 20,
+          "length": 32,
+          "time_constant": 156,
+          "delay_index": 15,
+          "delay_us": 500,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 32,
+          "dac_samples": 32,
+          "dac_sha256": "5723c5193f9b6d4c9d5fd64006b2bfeb1a6e417169aa26ce87cc553cf7e5ff01",
+          "dma_sha256": "5723c5193f9b6d4c9d5fd64006b2bfeb1a6e417169aa26ce87cc553cf7e5ff01",
+          "oscillator_intervals": {
+            "min": 552,
+            "max": 7176,
+            "median": 1200
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 18,
+          "label": "fast-late-80us",
+          "command": 145,
+          "length": 16,
+          "time_constant": 233,
+          "delay_index": 7,
+          "delay_us": 80,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 264,
+            "max": 1224,
+            "median": 264
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 19,
+          "label": "irq-arrival-with-status-read",
+          "command": 20,
+          "length": 1,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 1,
+          "pcm_or_count": "pass",
+          "dma_bytes": 1,
+          "dac_samples": 1,
+          "dac_sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+          "dma_sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+          "oscillator_intervals": null,
+          "rate_is_simulated": true
+        },
+        {
+          "id": 20,
+          "label": "4bit-reference-length-1",
+          "command": 117,
+          "length": 1,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 1,
+          "dac_samples": 1,
+          "dac_sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+          "dma_sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+          "oscillator_intervals": null,
+          "rate_is_simulated": true
+        },
+        {
+          "id": 21,
+          "label": "4bit-reference-length-2",
+          "command": 117,
+          "length": 2,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 2,
+          "dac_samples": 3,
+          "dac_sha256": "47a64a28d519705ac05eb78caf6aa73b80b33bf3171521262c04f4e59025b45b",
+          "dma_sha256": "152bb4857de4f765b95e3f5f832c2cc094e072ac75f20f4af5fc6426179500ef",
+          "oscillator_intervals": {
+            "min": 1056,
+            "max": 2232,
+            "median": 1644.0
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 22,
+          "label": "2.6bit-reference-length-1",
+          "command": 119,
+          "length": 1,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 1,
+          "dac_samples": 1,
+          "dac_sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+          "dma_sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+          "oscillator_intervals": null,
+          "rate_is_simulated": true
+        },
+        {
+          "id": 23,
+          "label": "2.6bit-reference-length-2",
+          "command": 119,
+          "length": 2,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 2,
+          "dac_samples": 4,
+          "dac_sha256": "8d65a89d33fc69d31f85fd8ed396d6dd5672cd59f80bd2ced560d4bbaeb43222",
+          "dma_sha256": "152bb4857de4f765b95e3f5f832c2cc094e072ac75f20f4af5fc6426179500ef",
+          "oscillator_intervals": {
+            "min": 1056,
+            "max": 2292,
+            "median": 1224
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 24,
+          "label": "2bit-reference-length-1",
+          "command": 23,
+          "length": 1,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 1,
+          "dac_samples": 1,
+          "dac_sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+          "dma_sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+          "oscillator_intervals": null,
+          "rate_is_simulated": true
+        },
+        {
+          "id": 25,
+          "label": "2bit-reference-length-2",
+          "command": 23,
+          "length": 2,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 2,
+          "dac_samples": 5,
+          "dac_sha256": "08ec33e29e3366676e9a8fcd746e01ec1ca3aca538b41477b33637e8c793fc33",
+          "dma_sha256": "152bb4857de4f765b95e3f5f832c2cc094e072ac75f20f4af5fc6426179500ef",
+          "oscillator_intervals": {
+            "min": 1140,
+            "max": 1992,
+            "median": 1158.0
+          },
+          "rate_is_simulated": true
+        }
+      ]
+    },
+    {
+      "profile": "anchor",
+      "clock_hz": 50000000,
+      "result": "pass",
+      "firmware_file_sha256": "2174ce7def44c6db44f81855e4332d05fb635b6ec55c1bad2ac688ce532ef29d",
+      "trace_sha256": "9f4c1cd9ede69ec852358b92f6101be6117e6598e2f3ae4bac48a306e0462a6e",
+      "cases": [
+        {
+          "id": 0,
+          "label": "pcm-length-1",
+          "command": 20,
+          "length": 1,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 1,
+          "dac_samples": 1,
+          "dac_sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+          "dma_sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+          "oscillator_intervals": null,
+          "rate_is_simulated": true
+        },
+        {
+          "id": 1,
+          "label": "pcm-length-2",
+          "command": 20,
+          "length": 2,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 2,
+          "dac_samples": 2,
+          "dac_sha256": "05ed04814d4da344294a7972d36bc4b01c54a03daa7cecb3cacfb1ad47d51b5b",
+          "dma_sha256": "05ed04814d4da344294a7972d36bc4b01c54a03daa7cecb3cacfb1ad47d51b5b",
+          "oscillator_intervals": {
+            "min": 552,
+            "max": 552,
+            "median": 552
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 2,
+          "label": "pcm-length-255",
+          "command": 20,
+          "length": 255,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 255,
+          "dac_samples": 255,
+          "dac_sha256": "d4a44284ed074142d00ea7edcd5783390037c3489db5998933d6c215fce8b2ff",
+          "dma_sha256": "d4a44284ed074142d00ea7edcd5783390037c3489db5998933d6c215fce8b2ff",
+          "oscillator_intervals": {
+            "min": 528,
+            "max": 552,
+            "median": 540.0
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 3,
+          "label": "pcm-length-256",
+          "command": 20,
+          "length": 256,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 256,
+          "dac_samples": 256,
+          "dac_sha256": "32cd1f29553c09d947e4c32168131f636543b37858d7ade3862675b990ea3e1c",
+          "dma_sha256": "32cd1f29553c09d947e4c32168131f636543b37858d7ade3862675b990ea3e1c",
+          "oscillator_intervals": {
+            "min": 528,
+            "max": 552,
+            "median": 552
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 4,
+          "label": "pcm-length-257",
+          "command": 20,
+          "length": 257,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 257,
+          "dac_samples": 257,
+          "dac_sha256": "6a6ca0aba39abecc94b86d6ddb92c475139ad4fa8d0d4ad5669deb9238a7c348",
+          "dma_sha256": "6a6ca0aba39abecc94b86d6ddb92c475139ad4fa8d0d4ad5669deb9238a7c348",
+          "oscillator_intervals": {
+            "min": 528,
+            "max": 552,
+            "median": 546.0
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 5,
+          "label": "pcm-length-65536",
+          "command": 20,
+          "length": 65536,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 65536,
+          "dac_samples": 65536,
+          "dac_sha256": "f115cc53022f107c144d69b8399f168a40797a2602d0886f48bd697b5dee8d27",
+          "dma_sha256": "f115cc53022f107c144d69b8399f168a40797a2602d0886f48bd697b5dee8d27",
+          "oscillator_intervals": {
+            "min": 528,
+            "max": 552,
+            "median": 540
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 6,
+          "label": "fast-length-1",
+          "command": 145,
+          "length": 1,
+          "time_constant": 233,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 1,
+          "dac_samples": 1,
+          "dac_sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+          "dma_sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+          "oscillator_intervals": null,
+          "rate_is_simulated": true
+        },
+        {
+          "id": 7,
+          "label": "fast-length-255",
+          "command": 145,
+          "length": 255,
+          "time_constant": 233,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 255,
+          "dac_samples": 255,
+          "dac_sha256": "d4a44284ed074142d00ea7edcd5783390037c3489db5998933d6c215fce8b2ff",
+          "dma_sha256": "d4a44284ed074142d00ea7edcd5783390037c3489db5998933d6c215fce8b2ff",
+          "oscillator_intervals": {
+            "min": 276,
+            "max": 276,
+            "median": 276.0
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 8,
+          "label": "fast-length-256",
+          "command": 145,
+          "length": 256,
+          "time_constant": 233,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 256,
+          "dac_samples": 256,
+          "dac_sha256": "32cd1f29553c09d947e4c32168131f636543b37858d7ade3862675b990ea3e1c",
+          "dma_sha256": "32cd1f29553c09d947e4c32168131f636543b37858d7ade3862675b990ea3e1c",
+          "oscillator_intervals": {
+            "min": 276,
+            "max": 276,
+            "median": 276
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 9,
+          "label": "fast-length-257",
+          "command": 145,
+          "length": 257,
+          "time_constant": 233,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 257,
+          "dac_samples": 257,
+          "dac_sha256": "6a6ca0aba39abecc94b86d6ddb92c475139ad4fa8d0d4ad5669deb9238a7c348",
+          "dma_sha256": "6a6ca0aba39abecc94b86d6ddb92c475139ad4fa8d0d4ad5669deb9238a7c348",
+          "oscillator_intervals": {
+            "min": 276,
+            "max": 288,
+            "median": 276.0
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 10,
+          "label": "fast-length-65536",
+          "command": 145,
+          "length": 65536,
+          "time_constant": 233,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 65536,
+          "dac_samples": 65536,
+          "dac_sha256": "f115cc53022f107c144d69b8399f168a40797a2602d0886f48bd697b5dee8d27",
+          "dma_sha256": "f115cc53022f107c144d69b8399f168a40797a2602d0886f48bd697b5dee8d27",
+          "oscillator_intervals": {
+            "min": 264,
+            "max": 288,
+            "median": 276
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 11,
+          "label": "pcm-rate-tc-56",
+          "command": 20,
+          "length": 16,
+          "time_constant": 56,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 2400,
+            "max": 2400,
+            "median": 2400
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 12,
+          "label": "pcm-rate-tc-131",
+          "command": 20,
+          "length": 16,
+          "time_constant": 131,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 1488,
+            "max": 1512,
+            "median": 1512
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 13,
+          "label": "pcm-rate-tc-156",
+          "command": 20,
+          "length": 16,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 1200,
+            "max": 1200,
+            "median": 1200
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 14,
+          "label": "pcm-rate-tc-211",
+          "command": 20,
+          "length": 16,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 528,
+            "max": 552,
+            "median": 552
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 15,
+          "label": "fast-rate-tc-211",
+          "command": 145,
+          "length": 16,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 540,
+            "max": 540,
+            "median": 540
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 16,
+          "label": "fast-rate-tc-233",
+          "command": 145,
+          "length": 16,
+          "time_constant": 233,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 276,
+            "max": 276,
+            "median": 276
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 17,
+          "label": "pcm-late-500us",
+          "command": 20,
+          "length": 32,
+          "time_constant": 156,
+          "delay_index": 15,
+          "delay_us": 500,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 32,
+          "dac_samples": 32,
+          "dac_sha256": "5723c5193f9b6d4c9d5fd64006b2bfeb1a6e417169aa26ce87cc553cf7e5ff01",
+          "dma_sha256": "5723c5193f9b6d4c9d5fd64006b2bfeb1a6e417169aa26ce87cc553cf7e5ff01",
+          "oscillator_intervals": {
+            "min": 408,
+            "max": 7176,
+            "median": 1200
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 18,
+          "label": "fast-late-80us",
+          "command": 145,
+          "length": 16,
+          "time_constant": 233,
+          "delay_index": 7,
+          "delay_us": 80,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 180,
+            "max": 1212,
+            "median": 276
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 19,
+          "label": "irq-arrival-with-status-read",
+          "command": 20,
+          "length": 1,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 1,
+          "pcm_or_count": "pass",
+          "dma_bytes": 1,
+          "dac_samples": 1,
+          "dac_sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+          "dma_sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+          "oscillator_intervals": null,
+          "rate_is_simulated": true
+        },
+        {
+          "id": 20,
+          "label": "4bit-reference-length-1",
+          "command": 117,
+          "length": 1,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 1,
+          "dac_samples": 1,
+          "dac_sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+          "dma_sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+          "oscillator_intervals": null,
+          "rate_is_simulated": true
+        },
+        {
+          "id": 21,
+          "label": "4bit-reference-length-2",
+          "command": 117,
+          "length": 2,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 2,
+          "dac_samples": 3,
+          "dac_sha256": "47a64a28d519705ac05eb78caf6aa73b80b33bf3171521262c04f4e59025b45b",
+          "dma_sha256": "152bb4857de4f765b95e3f5f832c2cc094e072ac75f20f4af5fc6426179500ef",
+          "oscillator_intervals": {
+            "min": 1056,
+            "max": 1896,
+            "median": 1476.0
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 22,
+          "label": "2.6bit-reference-length-1",
+          "command": 119,
+          "length": 1,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 1,
+          "dac_samples": 1,
+          "dac_sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+          "dma_sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+          "oscillator_intervals": null,
+          "rate_is_simulated": true
+        },
+        {
+          "id": 23,
+          "label": "2.6bit-reference-length-2",
+          "command": 119,
+          "length": 2,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 2,
+          "dac_samples": 4,
+          "dac_sha256": "8d65a89d33fc69d31f85fd8ed396d6dd5672cd59f80bd2ced560d4bbaeb43222",
+          "dma_sha256": "152bb4857de4f765b95e3f5f832c2cc094e072ac75f20f4af5fc6426179500ef",
+          "oscillator_intervals": {
+            "min": 1092,
+            "max": 1956,
+            "median": 1188
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 24,
+          "label": "2bit-reference-length-1",
+          "command": 23,
+          "length": 1,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 1,
+          "dac_samples": 1,
+          "dac_sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+          "dma_sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+          "oscillator_intervals": null,
+          "rate_is_simulated": true
+        },
+        {
+          "id": 25,
+          "label": "2bit-reference-length-2",
+          "command": 23,
+          "length": 2,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 2,
+          "dac_samples": 5,
+          "dac_sha256": "08ec33e29e3366676e9a8fcd746e01ec1ca3aca538b41477b33637e8c793fc33",
+          "dma_sha256": "152bb4857de4f765b95e3f5f832c2cc094e072ac75f20f4af5fc6426179500ef",
+          "oscillator_intervals": {
+            "min": 1080,
+            "max": 1896,
+            "median": 1200.0
+          },
+          "rate_is_simulated": true
+        }
+      ]
+    },
+    {
+      "profile": "creative",
+      "clock_hz": 28125000,
+      "result": "pass",
+      "firmware_file_sha256": "993ff1e228433339b7f239cd8d147dfa9a258f73e4167bd6b9d3cf70a4693635",
+      "trace_sha256": "5b3a2faeeea1bfddf037d2bbdda0d8006ed1d3295630879e27e184e5cacf46c0",
+      "cases": [
+        {
+          "id": 0,
+          "label": "pcm-length-1",
+          "command": 20,
+          "length": 1,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 1,
+          "dac_samples": 1,
+          "dac_sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+          "dma_sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+          "oscillator_intervals": null,
+          "rate_is_simulated": true
+        },
+        {
+          "id": 1,
+          "label": "pcm-length-2",
+          "command": 20,
+          "length": 2,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 2,
+          "dac_samples": 2,
+          "dac_sha256": "05ed04814d4da344294a7972d36bc4b01c54a03daa7cecb3cacfb1ad47d51b5b",
+          "dma_sha256": "05ed04814d4da344294a7972d36bc4b01c54a03daa7cecb3cacfb1ad47d51b5b",
+          "oscillator_intervals": {
+            "min": 552,
+            "max": 552,
+            "median": 552
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 2,
+          "label": "pcm-length-255",
+          "command": 20,
+          "length": 255,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 255,
+          "dac_samples": 255,
+          "dac_sha256": "d4a44284ed074142d00ea7edcd5783390037c3489db5998933d6c215fce8b2ff",
+          "dma_sha256": "d4a44284ed074142d00ea7edcd5783390037c3489db5998933d6c215fce8b2ff",
+          "oscillator_intervals": {
+            "min": 552,
+            "max": 552,
+            "median": 552.0
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 3,
+          "label": "pcm-length-256",
+          "command": 20,
+          "length": 256,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 256,
+          "dac_samples": 256,
+          "dac_sha256": "32cd1f29553c09d947e4c32168131f636543b37858d7ade3862675b990ea3e1c",
+          "dma_sha256": "32cd1f29553c09d947e4c32168131f636543b37858d7ade3862675b990ea3e1c",
+          "oscillator_intervals": {
+            "min": 552,
+            "max": 552,
+            "median": 552
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 4,
+          "label": "pcm-length-257",
+          "command": 20,
+          "length": 257,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 257,
+          "dac_samples": 257,
+          "dac_sha256": "6a6ca0aba39abecc94b86d6ddb92c475139ad4fa8d0d4ad5669deb9238a7c348",
+          "dma_sha256": "6a6ca0aba39abecc94b86d6ddb92c475139ad4fa8d0d4ad5669deb9238a7c348",
+          "oscillator_intervals": {
+            "min": 552,
+            "max": 588,
+            "median": 552.0
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 5,
+          "label": "pcm-length-65536",
+          "command": 20,
+          "length": 65536,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 65536,
+          "dac_samples": 65536,
+          "dac_sha256": "f115cc53022f107c144d69b8399f168a40797a2602d0886f48bd697b5dee8d27",
+          "dma_sha256": "f115cc53022f107c144d69b8399f168a40797a2602d0886f48bd697b5dee8d27",
+          "oscillator_intervals": {
+            "min": 552,
+            "max": 588,
+            "median": 552
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 6,
+          "label": "fast-length-1",
+          "command": 145,
+          "length": 1,
+          "time_constant": 233,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 1,
+          "dac_samples": 1,
+          "dac_sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+          "dma_sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+          "oscillator_intervals": null,
+          "rate_is_simulated": true
+        },
+        {
+          "id": 7,
+          "label": "fast-length-255",
+          "command": 145,
+          "length": 255,
+          "time_constant": 233,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 255,
+          "dac_samples": 255,
+          "dac_sha256": "d4a44284ed074142d00ea7edcd5783390037c3489db5998933d6c215fce8b2ff",
+          "dma_sha256": "d4a44284ed074142d00ea7edcd5783390037c3489db5998933d6c215fce8b2ff",
+          "oscillator_intervals": {
+            "min": 264,
+            "max": 288,
+            "median": 276.0
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 8,
+          "label": "fast-length-256",
+          "command": 145,
+          "length": 256,
+          "time_constant": 233,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 256,
+          "dac_samples": 256,
+          "dac_sha256": "32cd1f29553c09d947e4c32168131f636543b37858d7ade3862675b990ea3e1c",
+          "dma_sha256": "32cd1f29553c09d947e4c32168131f636543b37858d7ade3862675b990ea3e1c",
+          "oscillator_intervals": {
+            "min": 264,
+            "max": 288,
+            "median": 288
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 9,
+          "label": "fast-length-257",
+          "command": 145,
+          "length": 257,
+          "time_constant": 233,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 257,
+          "dac_samples": 257,
+          "dac_sha256": "6a6ca0aba39abecc94b86d6ddb92c475139ad4fa8d0d4ad5669deb9238a7c348",
+          "dma_sha256": "6a6ca0aba39abecc94b86d6ddb92c475139ad4fa8d0d4ad5669deb9238a7c348",
+          "oscillator_intervals": {
+            "min": 264,
+            "max": 300,
+            "median": 276.0
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 10,
+          "label": "fast-length-65536",
+          "command": 145,
+          "length": 65536,
+          "time_constant": 233,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 65536,
+          "dac_samples": 65536,
+          "dac_sha256": "f115cc53022f107c144d69b8399f168a40797a2602d0886f48bd697b5dee8d27",
+          "dma_sha256": "f115cc53022f107c144d69b8399f168a40797a2602d0886f48bd697b5dee8d27",
+          "oscillator_intervals": {
+            "min": 264,
+            "max": 300,
+            "median": 264
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 11,
+          "label": "pcm-rate-tc-56",
+          "command": 20,
+          "length": 16,
+          "time_constant": 56,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 2400,
+            "max": 2400,
+            "median": 2400
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 12,
+          "label": "pcm-rate-tc-131",
+          "command": 20,
+          "length": 16,
+          "time_constant": 131,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 1488,
+            "max": 1512,
+            "median": 1512
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 13,
+          "label": "pcm-rate-tc-156",
+          "command": 20,
+          "length": 16,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 1200,
+            "max": 1200,
+            "median": 1200
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 14,
+          "label": "pcm-rate-tc-211",
+          "command": 20,
+          "length": 16,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 552,
+            "max": 552,
+            "median": 552
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 15,
+          "label": "fast-rate-tc-211",
+          "command": 145,
+          "length": 16,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 528,
+            "max": 552,
+            "median": 552
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 16,
+          "label": "fast-rate-tc-233",
+          "command": 145,
+          "length": 16,
+          "time_constant": 233,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 264,
+            "max": 288,
+            "median": 288
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 17,
+          "label": "pcm-late-500us",
+          "command": 20,
+          "length": 32,
+          "time_constant": 156,
+          "delay_index": 15,
+          "delay_us": 500,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 32,
+          "dac_samples": 32,
+          "dac_sha256": "5723c5193f9b6d4c9d5fd64006b2bfeb1a6e417169aa26ce87cc553cf7e5ff01",
+          "dma_sha256": "5723c5193f9b6d4c9d5fd64006b2bfeb1a6e417169aa26ce87cc553cf7e5ff01",
+          "oscillator_intervals": {
+            "min": 552,
+            "max": 7176,
+            "median": 1200
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 18,
+          "label": "fast-late-80us",
+          "command": 145,
+          "length": 16,
+          "time_constant": 233,
+          "delay_index": 7,
+          "delay_us": 80,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 264,
+            "max": 1224,
+            "median": 264
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 19,
+          "label": "irq-arrival-with-status-read",
+          "command": 20,
+          "length": 1,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 1,
+          "pcm_or_count": "pass",
+          "dma_bytes": 1,
+          "dac_samples": 1,
+          "dac_sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+          "dma_sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+          "oscillator_intervals": null,
+          "rate_is_simulated": true
+        },
+        {
+          "id": 20,
+          "label": "4bit-reference-length-1",
+          "command": 117,
+          "length": 1,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 1,
+          "dac_samples": 1,
+          "dac_sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+          "dma_sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+          "oscillator_intervals": null,
+          "rate_is_simulated": true
+        },
+        {
+          "id": 21,
+          "label": "4bit-reference-length-2",
+          "command": 117,
+          "length": 2,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 2,
+          "dac_samples": 3,
+          "dac_sha256": "47a64a28d519705ac05eb78caf6aa73b80b33bf3171521262c04f4e59025b45b",
+          "dma_sha256": "152bb4857de4f765b95e3f5f832c2cc094e072ac75f20f4af5fc6426179500ef",
+          "oscillator_intervals": {
+            "min": 1056,
+            "max": 2232,
+            "median": 1644.0
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 22,
+          "label": "2.6bit-reference-length-1",
+          "command": 119,
+          "length": 1,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 1,
+          "dac_samples": 1,
+          "dac_sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+          "dma_sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+          "oscillator_intervals": null,
+          "rate_is_simulated": true
+        },
+        {
+          "id": 23,
+          "label": "2.6bit-reference-length-2",
+          "command": 119,
+          "length": 2,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 2,
+          "dac_samples": 4,
+          "dac_sha256": "8d65a89d33fc69d31f85fd8ed396d6dd5672cd59f80bd2ced560d4bbaeb43222",
+          "dma_sha256": "152bb4857de4f765b95e3f5f832c2cc094e072ac75f20f4af5fc6426179500ef",
+          "oscillator_intervals": {
+            "min": 1056,
+            "max": 2292,
+            "median": 1224
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 24,
+          "label": "2bit-reference-length-1",
+          "command": 23,
+          "length": 1,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 1,
+          "dac_samples": 1,
+          "dac_sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+          "dma_sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+          "oscillator_intervals": null,
+          "rate_is_simulated": true
+        },
+        {
+          "id": 25,
+          "label": "2bit-reference-length-2",
+          "command": 23,
+          "length": 2,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 2,
+          "dac_samples": 5,
+          "dac_sha256": "08ec33e29e3366676e9a8fcd746e01ec1ca3aca538b41477b33637e8c793fc33",
+          "dma_sha256": "152bb4857de4f765b95e3f5f832c2cc094e072ac75f20f4af5fc6426179500ef",
+          "oscillator_intervals": {
+            "min": 1140,
+            "max": 1992,
+            "median": 1158.0
+          },
+          "rate_is_simulated": true
+        }
+      ]
+    },
+    {
+      "profile": "anchor",
+      "clock_hz": 28125000,
+      "result": "pass",
+      "firmware_file_sha256": "2174ce7def44c6db44f81855e4332d05fb635b6ec55c1bad2ac688ce532ef29d",
+      "trace_sha256": "8d47623103df01839974d7131670f4cd76be0cd2e6a1c28ee2e63017853ab746",
+      "cases": [
+        {
+          "id": 0,
+          "label": "pcm-length-1",
+          "command": 20,
+          "length": 1,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 1,
+          "dac_samples": 1,
+          "dac_sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+          "dma_sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+          "oscillator_intervals": null,
+          "rate_is_simulated": true
+        },
+        {
+          "id": 1,
+          "label": "pcm-length-2",
+          "command": 20,
+          "length": 2,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 2,
+          "dac_samples": 2,
+          "dac_sha256": "05ed04814d4da344294a7972d36bc4b01c54a03daa7cecb3cacfb1ad47d51b5b",
+          "dma_sha256": "05ed04814d4da344294a7972d36bc4b01c54a03daa7cecb3cacfb1ad47d51b5b",
+          "oscillator_intervals": {
+            "min": 552,
+            "max": 552,
+            "median": 552
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 2,
+          "label": "pcm-length-255",
+          "command": 20,
+          "length": 255,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 255,
+          "dac_samples": 255,
+          "dac_sha256": "d4a44284ed074142d00ea7edcd5783390037c3489db5998933d6c215fce8b2ff",
+          "dma_sha256": "d4a44284ed074142d00ea7edcd5783390037c3489db5998933d6c215fce8b2ff",
+          "oscillator_intervals": {
+            "min": 528,
+            "max": 552,
+            "median": 540.0
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 3,
+          "label": "pcm-length-256",
+          "command": 20,
+          "length": 256,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 256,
+          "dac_samples": 256,
+          "dac_sha256": "32cd1f29553c09d947e4c32168131f636543b37858d7ade3862675b990ea3e1c",
+          "dma_sha256": "32cd1f29553c09d947e4c32168131f636543b37858d7ade3862675b990ea3e1c",
+          "oscillator_intervals": {
+            "min": 528,
+            "max": 552,
+            "median": 552
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 4,
+          "label": "pcm-length-257",
+          "command": 20,
+          "length": 257,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 257,
+          "dac_samples": 257,
+          "dac_sha256": "6a6ca0aba39abecc94b86d6ddb92c475139ad4fa8d0d4ad5669deb9238a7c348",
+          "dma_sha256": "6a6ca0aba39abecc94b86d6ddb92c475139ad4fa8d0d4ad5669deb9238a7c348",
+          "oscillator_intervals": {
+            "min": 528,
+            "max": 552,
+            "median": 546.0
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 5,
+          "label": "pcm-length-65536",
+          "command": 20,
+          "length": 65536,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 65536,
+          "dac_samples": 65536,
+          "dac_sha256": "f115cc53022f107c144d69b8399f168a40797a2602d0886f48bd697b5dee8d27",
+          "dma_sha256": "f115cc53022f107c144d69b8399f168a40797a2602d0886f48bd697b5dee8d27",
+          "oscillator_intervals": {
+            "min": 528,
+            "max": 552,
+            "median": 540
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 6,
+          "label": "fast-length-1",
+          "command": 145,
+          "length": 1,
+          "time_constant": 233,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 1,
+          "dac_samples": 1,
+          "dac_sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+          "dma_sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+          "oscillator_intervals": null,
+          "rate_is_simulated": true
+        },
+        {
+          "id": 7,
+          "label": "fast-length-255",
+          "command": 145,
+          "length": 255,
+          "time_constant": 233,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 255,
+          "dac_samples": 255,
+          "dac_sha256": "d4a44284ed074142d00ea7edcd5783390037c3489db5998933d6c215fce8b2ff",
+          "dma_sha256": "d4a44284ed074142d00ea7edcd5783390037c3489db5998933d6c215fce8b2ff",
+          "oscillator_intervals": {
+            "min": 276,
+            "max": 276,
+            "median": 276.0
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 8,
+          "label": "fast-length-256",
+          "command": 145,
+          "length": 256,
+          "time_constant": 233,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 256,
+          "dac_samples": 256,
+          "dac_sha256": "32cd1f29553c09d947e4c32168131f636543b37858d7ade3862675b990ea3e1c",
+          "dma_sha256": "32cd1f29553c09d947e4c32168131f636543b37858d7ade3862675b990ea3e1c",
+          "oscillator_intervals": {
+            "min": 276,
+            "max": 276,
+            "median": 276
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 9,
+          "label": "fast-length-257",
+          "command": 145,
+          "length": 257,
+          "time_constant": 233,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 257,
+          "dac_samples": 257,
+          "dac_sha256": "6a6ca0aba39abecc94b86d6ddb92c475139ad4fa8d0d4ad5669deb9238a7c348",
+          "dma_sha256": "6a6ca0aba39abecc94b86d6ddb92c475139ad4fa8d0d4ad5669deb9238a7c348",
+          "oscillator_intervals": {
+            "min": 276,
+            "max": 288,
+            "median": 276.0
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 10,
+          "label": "fast-length-65536",
+          "command": 145,
+          "length": 65536,
+          "time_constant": 233,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 65536,
+          "dac_samples": 65536,
+          "dac_sha256": "f115cc53022f107c144d69b8399f168a40797a2602d0886f48bd697b5dee8d27",
+          "dma_sha256": "f115cc53022f107c144d69b8399f168a40797a2602d0886f48bd697b5dee8d27",
+          "oscillator_intervals": {
+            "min": 264,
+            "max": 288,
+            "median": 276
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 11,
+          "label": "pcm-rate-tc-56",
+          "command": 20,
+          "length": 16,
+          "time_constant": 56,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 2400,
+            "max": 2400,
+            "median": 2400
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 12,
+          "label": "pcm-rate-tc-131",
+          "command": 20,
+          "length": 16,
+          "time_constant": 131,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 1488,
+            "max": 1512,
+            "median": 1512
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 13,
+          "label": "pcm-rate-tc-156",
+          "command": 20,
+          "length": 16,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 1200,
+            "max": 1200,
+            "median": 1200
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 14,
+          "label": "pcm-rate-tc-211",
+          "command": 20,
+          "length": 16,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 528,
+            "max": 552,
+            "median": 552
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 15,
+          "label": "fast-rate-tc-211",
+          "command": 145,
+          "length": 16,
+          "time_constant": 211,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 540,
+            "max": 540,
+            "median": 540
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 16,
+          "label": "fast-rate-tc-233",
+          "command": 145,
+          "length": 16,
+          "time_constant": 233,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 276,
+            "max": 276,
+            "median": 276
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 17,
+          "label": "pcm-late-500us",
+          "command": 20,
+          "length": 32,
+          "time_constant": 156,
+          "delay_index": 15,
+          "delay_us": 500,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 32,
+          "dac_samples": 32,
+          "dac_sha256": "5723c5193f9b6d4c9d5fd64006b2bfeb1a6e417169aa26ce87cc553cf7e5ff01",
+          "dma_sha256": "5723c5193f9b6d4c9d5fd64006b2bfeb1a6e417169aa26ce87cc553cf7e5ff01",
+          "oscillator_intervals": {
+            "min": 408,
+            "max": 7176,
+            "median": 1200
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 18,
+          "label": "fast-late-80us",
+          "command": 145,
+          "length": 16,
+          "time_constant": 233,
+          "delay_index": 7,
+          "delay_us": 80,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 16,
+          "dac_samples": 16,
+          "dac_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "dma_sha256": "894b7056e3637074dc2da29cc9575aeb645f22b1aa37c3661236333cb3140774",
+          "oscillator_intervals": {
+            "min": 180,
+            "max": 1212,
+            "median": 276
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 19,
+          "label": "irq-arrival-with-status-read",
+          "command": 20,
+          "length": 1,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 1,
+          "pcm_or_count": "pass",
+          "dma_bytes": 1,
+          "dac_samples": 1,
+          "dac_sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+          "dma_sha256": "bbeebd879e1dff6918546dc0c179fdde505f2a21591c9a9c96e36b054ec5af83",
+          "oscillator_intervals": null,
+          "rate_is_simulated": true
+        },
+        {
+          "id": 20,
+          "label": "4bit-reference-length-1",
+          "command": 117,
+          "length": 1,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 1,
+          "dac_samples": 1,
+          "dac_sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+          "dma_sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+          "oscillator_intervals": null,
+          "rate_is_simulated": true
+        },
+        {
+          "id": 21,
+          "label": "4bit-reference-length-2",
+          "command": 117,
+          "length": 2,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 2,
+          "dac_samples": 3,
+          "dac_sha256": "47a64a28d519705ac05eb78caf6aa73b80b33bf3171521262c04f4e59025b45b",
+          "dma_sha256": "152bb4857de4f765b95e3f5f832c2cc094e072ac75f20f4af5fc6426179500ef",
+          "oscillator_intervals": {
+            "min": 1056,
+            "max": 1896,
+            "median": 1476.0
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 22,
+          "label": "2.6bit-reference-length-1",
+          "command": 119,
+          "length": 1,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 1,
+          "dac_samples": 1,
+          "dac_sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+          "dma_sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+          "oscillator_intervals": null,
+          "rate_is_simulated": true
+        },
+        {
+          "id": 23,
+          "label": "2.6bit-reference-length-2",
+          "command": 119,
+          "length": 2,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 2,
+          "dac_samples": 4,
+          "dac_sha256": "8d65a89d33fc69d31f85fd8ed396d6dd5672cd59f80bd2ced560d4bbaeb43222",
+          "dma_sha256": "152bb4857de4f765b95e3f5f832c2cc094e072ac75f20f4af5fc6426179500ef",
+          "oscillator_intervals": {
+            "min": 1092,
+            "max": 1956,
+            "median": 1188
+          },
+          "rate_is_simulated": true
+        },
+        {
+          "id": 24,
+          "label": "2bit-reference-length-1",
+          "command": 23,
+          "length": 1,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 1,
+          "dac_samples": 1,
+          "dac_sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+          "dma_sha256": "76be8b528d0075f7aae98d6fa57a6d3c83ae480a8469e668d7b0af968995ac71",
+          "oscillator_intervals": null,
+          "rate_is_simulated": true
+        },
+        {
+          "id": 25,
+          "label": "2bit-reference-length-2",
+          "command": 23,
+          "length": 2,
+          "time_constant": 156,
+          "delay_index": -1,
+          "delay_us": 0,
+          "irq_race": 0,
+          "pcm_or_count": "pass",
+          "dma_bytes": 2,
+          "dac_samples": 5,
+          "dac_sha256": "08ec33e29e3366676e9a8fcd746e01ec1ca3aca538b41477b33637e8c793fc33",
+          "dma_sha256": "152bb4857de4f765b95e3f5f832c2cc094e072ac75f20f4af5fc6426179500ef",
+          "oscillator_intervals": {
+            "min": 1080,
+            "max": 1896,
+            "median": 1200.0
+          },
+          "rate_is_simulated": true
+        }
+      ]
+    }
+  ],
+  "cross_clock": [
+    {
+      "profile": "creative",
+      "case": 0,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "creative",
+      "case": 1,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "creative",
+      "case": 2,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "creative",
+      "case": 3,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "creative",
+      "case": 4,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "creative",
+      "case": 5,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "creative",
+      "case": 6,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "creative",
+      "case": 7,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "creative",
+      "case": 8,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "creative",
+      "case": 9,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "creative",
+      "case": 10,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "creative",
+      "case": 11,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "creative",
+      "case": 12,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "creative",
+      "case": 13,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "creative",
+      "case": 14,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "creative",
+      "case": 15,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "creative",
+      "case": 16,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "creative",
+      "case": 17,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "creative",
+      "case": 18,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "creative",
+      "case": 19,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "creative",
+      "case": 20,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "creative",
+      "case": 21,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "creative",
+      "case": 22,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "creative",
+      "case": 23,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "creative",
+      "case": 24,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "creative",
+      "case": 25,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "anchor",
+      "case": 0,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "anchor",
+      "case": 1,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "anchor",
+      "case": 2,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "anchor",
+      "case": 3,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "anchor",
+      "case": 4,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "anchor",
+      "case": 5,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "anchor",
+      "case": 6,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "anchor",
+      "case": 7,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "anchor",
+      "case": 8,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "anchor",
+      "case": 9,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "anchor",
+      "case": 10,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "anchor",
+      "case": 11,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "anchor",
+      "case": 12,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "anchor",
+      "case": 13,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "anchor",
+      "case": 14,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "anchor",
+      "case": 15,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "anchor",
+      "case": 16,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "anchor",
+      "case": 17,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "anchor",
+      "case": 18,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "anchor",
+      "case": 19,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "anchor",
+      "case": 20,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "anchor",
+      "case": 21,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "anchor",
+      "case": 22,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "anchor",
+      "case": 23,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "anchor",
+      "case": 24,
+      "clock_hz": 28125000,
+      "equal": true
+    },
+    {
+      "profile": "anchor",
+      "case": 25,
+      "clock_hz": 28125000,
+      "equal": true
+    }
+  ],
+  "negative_controls": [
+    {
+      "name": "host-N-instead-of-N-minus-one",
+      "result": "rejected",
+      "assertion": "completion arrives at specified byte count"
+    },
+    {
+      "name": "IRQ-ack-priority",
+      "result": "rejected",
+      "assertion": "new IRQ survives simultaneous status acknowledgement",
+      "mutant_sha256": "39177d9301d60925d2dc09fc742b1524a91a7abdc1494b5bdf55d54e68e9b929"
+    }
+  ],
+  "rtl_changed": false,
+  "hardware_test": false,
+  "timing_closed": false,
+  "cross_firmware": [
+    {
+      "clock_hz": 50000000,
+      "case": 0,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 50000000,
+      "case": 1,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 50000000,
+      "case": 2,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 50000000,
+      "case": 3,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 50000000,
+      "case": 4,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 50000000,
+      "case": 5,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 50000000,
+      "case": 6,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 50000000,
+      "case": 7,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 50000000,
+      "case": 8,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 50000000,
+      "case": 9,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 50000000,
+      "case": 10,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 50000000,
+      "case": 11,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 50000000,
+      "case": 12,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 50000000,
+      "case": 13,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 50000000,
+      "case": 14,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 50000000,
+      "case": 15,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 50000000,
+      "case": 16,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 50000000,
+      "case": 17,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 50000000,
+      "case": 18,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 50000000,
+      "case": 19,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 50000000,
+      "case": 20,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 50000000,
+      "case": 21,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 50000000,
+      "case": 22,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 50000000,
+      "case": 23,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 50000000,
+      "case": 24,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 50000000,
+      "case": 25,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 28125000,
+      "case": 0,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 28125000,
+      "case": 1,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 28125000,
+      "case": 2,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 28125000,
+      "case": 3,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 28125000,
+      "case": 4,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 28125000,
+      "case": 5,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 28125000,
+      "case": 6,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 28125000,
+      "case": 7,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 28125000,
+      "case": 8,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 28125000,
+      "case": 9,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 28125000,
+      "case": 10,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 28125000,
+      "case": 11,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 28125000,
+      "case": 12,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 28125000,
+      "case": 13,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 28125000,
+      "case": 14,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 28125000,
+      "case": 15,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 28125000,
+      "case": 16,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 28125000,
+      "case": 17,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 28125000,
+      "case": 18,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 28125000,
+      "case": 19,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 28125000,
+      "case": 20,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 28125000,
+      "case": 21,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 28125000,
+      "case": 22,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 28125000,
+      "case": 23,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 28125000,
+      "case": 24,
+      "same_samples": true
+    },
+    {
+      "clock_hz": 28125000,
+      "case": 25,
+      "same_samples": true
+    }
+  ],
+  "evidence_hashes": {
+    "cases.json": "9ae19514fffb0a6b0f1d499b793b633595efadc63e9f9cc977852827bc711560",
+    "creative-50000000-trace.csv": "abd0f058301a93dc24bfcc776ca8c2493802214a4f5013ed75a1189fc83b198d",
+    "creative-50000000-simulation.log": "b436c2a330a6dd6ac2899eadecc6e450cf009cc11260642f3d2cd1e95bff3a55",
+    "creative-50000000-result.json": "b13628b07254bcf77e0ed4e16e4e991179784cacee6af2b68474e4b2d2cbf242",
+    "anchor-50000000-trace.csv": "9f4c1cd9ede69ec852358b92f6101be6117e6598e2f3ae4bac48a306e0462a6e",
+    "anchor-50000000-simulation.log": "e0086ff417ce9fee30717cf19872b9485c74cd1914092dd94b0b1f7d5edeba4b",
+    "anchor-50000000-result.json": "8e80fc0b8df12a4b7f1c30f76476ed1281dd893055fd6c3eabeba13e74a4b985",
+    "creative-28125000-trace.csv": "5b3a2faeeea1bfddf037d2bbdda0d8006ed1d3295630879e27e184e5cacf46c0",
+    "creative-28125000-simulation.log": "99d936cbf9c3040d85c132fd893adad8087cd01181eae196fb6aba5e276d3c9e",
+    "creative-28125000-result.json": "0ecfe1a59cd6c1c8765515a7e9ac2145265f438e9ff067adc7ed6ef9fd99ecb1",
+    "anchor-28125000-trace.csv": "8d47623103df01839974d7131670f4cd76be0cd2e6a1c28ee2e63017853ab746",
+    "anchor-28125000-simulation.log": "e3e10d68c071429b0244039499da132a3be0e60b03ee64a7675fdedfcafcf91d",
+    "anchor-28125000-result.json": "47b34d15d2084e3eefb6bc2b8fbae161f6734ba92f45afed3a29b5e09096364e",
+    "negative-length.log": "4caed5d53b2a679c049538243183c5973f0e5d351f66552e84a85556d304fd99",
+    "negative-irq-race.log": "0a2901c42fe186b4ae20ba028cbe69b6662aa1fae916202fa6435b1e2ef4ce75"
+  },
+  "reference_integrity_and_unchanged_synthesis_sources_verified": true
+}

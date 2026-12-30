@@ -1,0 +1,253 @@
+{
+  "result": "pass",
+  "source_hashes": {
+    "reference/jtcores/modules/jt8051/hdl/jt8051.v": "9df4fc226a51d356f1319de24b0eda6c5cde99fce7a7ca96169a08db1e80f429",
+    "reference/jtcores/modules/jt8051/hdl/jt8051_alu.v": "05902227f8a70957272872e8fc1ebea94abdb5fbd3f523bcb9d75279f290f24e",
+    "reference/jtcores/modules/jt8051/hdl/jt8051_ctrl.v": "2f79a61355728072e670140a59d28e619276e45a0f4648eb843b8b0e6b52a3af",
+    "reference/jtcores/modules/jt8051/hdl/jt8051_periph.v": "e11b5b5591a43bd0ddeb1000614300c337a2250731df86bed620b5556d6850cf",
+    "reference/jtcores/modules/jt8051/hdl/jt8051_regs.v": "6197e2defe920db1104ca653b10c2bae1610ff853050f8154ac4ba7f13e23d21",
+    "reference/jtcores/modules/jt8051/hdl/jt8051_serial.v": "e15b523910eea759cc15d271989e9af6cfdb2842c6b2110902255309119d1869",
+    "rtl/card/sb_card.sv": "1b797ce72fc1de546835ea3988c066a6ec0e9c0f50417ab89dc278eb9f535c30",
+    "rtl/card/sb_card_audio.sv": "e54cd6fb5f5ae1136a7518965f3d36fad148125a0e7655bdc6db66b800164ded",
+    "rtl/card/sb_card_bridge.sv": "4102f508ba8e927b684078c278081efa4d0a295744d09263a39127c739688237",
+    "rtl/card/sb_card_isa.sv": "bbd9cc184c814b59dec2cfe485b054e0be73f74a0652703515d177f4746c5dfc",
+    "rtl/card/sb_card_mcu.sv": "8943f2534823f065ff5244c7b53c2861bf484f8664b1488324c0e3b35842308f",
+    "rtl/card/sb_cms_pair.sv": "ee6f3b41eeb6c133284eb2e0276bc6e4778916ed471c9d0eb271aaed63397523",
+    "rtl/card/sb_gameport.sv": "98c850834130a1a1352e4e43d8125630ba7bab9839a1a6cc4115e2033298289a",
+    "rtl/card/sb_isa_adapter.sv": "d414aada1c805b41f167f7c3495091e0f2f53fbb0bfcf27799c61fc86b782f60",
+    "rtl/mcu/sb_mcu_iram.sv": "c0dc7873b3224cc425c910e48d9367f0591fe57898ac0a41cfc828c61d13e8b5",
+    "rtl/sb_dsp.sv": "274b26a8651ebe1ce605ff5c571618b5ab1cc94e5f5f1550ac54c086f1c1cd07",
+    "reference/saa1099/saa1099.sv": "84a9025e1f9409c7ab9794d577b30244b69700e6861ec1ace49dbef846e1a95d",
+    "tests/sb_card_tb.sv": "e56eb329053f5e0e12accafb48b6ceecc34990e7212cd94c6681c1c4281bb96f",
+    "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+    "tools/firmware_identity.py": "a4578262f605dbbcdd3c0ffdc56835111134a7ca6e72271555c73ea6bb4a5fa6",
+    "tools/build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0"
+  },
+  "generated_hashes": {
+    "jt8051.vh": "cd4d7bc8b5024eec1fb121168143ea1e93aad72bc41d25215e1da8d997d30e08",
+    "jt8051_param.vh": "f70d3e42c85f54cb4623d0001459df6cea8178203dcf78f400759fa7c0d7ec56",
+    "jt8051.uc": "0dfcd34958469026ea0ab7bf19cb96000be32605b0cdaa187a93dd57422ea4df"
+  },
+  "runs": [
+    {
+      "profile": "creative",
+      "clock_hz": 50000000,
+      "firmware_file_sha256": "993ff1e228433339b7f239cd8d147dfa9a258f73e4167bd6b9d3cf70a4693635",
+      "result": "pass",
+      "summary": "PASS CARD minor=2 clock=50000000 checks=860413 direct_adc=256 capture_dma=273 midi_tx=5 midi_rx=17",
+      "trace_sha256": "3c8dde872af0f7334c28f4e4400eb651f8e80a4a92f2e4c51df0fc27f57b24ef"
+    },
+    {
+      "profile": "anchor",
+      "clock_hz": 50000000,
+      "firmware_file_sha256": "2174ce7def44c6db44f81855e4332d05fb635b6ec55c1bad2ac688ce532ef29d",
+      "result": "pass",
+      "summary": "PASS CARD minor=1 clock=50000000 checks=783388 direct_adc=256 capture_dma=273 midi_tx=5 midi_rx=17",
+      "trace_sha256": "6ba5f0a02e56b831bbf205084aee749223a38baee51479ce69eb0167c3f2e713"
+    },
+    {
+      "profile": "creative",
+      "clock_hz": 28125000,
+      "firmware_file_sha256": "993ff1e228433339b7f239cd8d147dfa9a258f73e4167bd6b9d3cf70a4693635",
+      "result": "pass",
+      "summary": "PASS CARD minor=2 clock=28125000 checks=485199 direct_adc=256 capture_dma=273 midi_tx=5 midi_rx=17",
+      "trace_sha256": "eb2e04ab418066568fe94425c223ad2777390d2bc695997ccc2995e520586355"
+    },
+    {
+      "profile": "anchor",
+      "clock_hz": 28125000,
+      "firmware_file_sha256": "2174ce7def44c6db44f81855e4332d05fb635b6ec55c1bad2ac688ce532ef29d",
+      "result": "pass",
+      "summary": "PASS CARD minor=1 clock=28125000 checks=441874 direct_adc=256 capture_dma=273 midi_tx=5 midi_rx=17",
+      "trace_sha256": "cb73325645caf31f932be48ac7c2df6ce8eccccb1e7c5ffc54f5ee609e35afad"
+    }
+  ],
+  "negative_controls": [
+    {
+      "name": "wrong ADC expectation",
+      "result": "rejected"
+    },
+    {
+      "name": "capture ack incorrectly writes DSP input mailbox",
+      "result": "rejected",
+      "mutant_sha256": "c068c5017536f8356b15f1c6a40e7a4d1e03d2131b970039e8095fd801eb0146"
+    }
+  ],
+  "opl_and_cms": "external bus models, synthesis engines excluded",
+  "analog_model": "ideal unsigned comparator; no analog filters or measured gain",
+  "board_test": false,
+  "cms_result": "cms-validation.json",
+  "cross_clock_and_firmware_payloads_equal": true,
+  "area": {
+    "cv": {
+      "logic": 3821,
+      "unit": "estimated ALM",
+      "registers": 2435,
+      "manifest": {
+        "sources": {
+          "reference/jtcores/modules/jt8051/hdl/jt8051.v": "9df4fc226a51d356f1319de24b0eda6c5cde99fce7a7ca96169a08db1e80f429",
+          "reference/jtcores/modules/jt8051/hdl/jt8051_alu.v": "05902227f8a70957272872e8fc1ebea94abdb5fbd3f523bcb9d75279f290f24e",
+          "reference/jtcores/modules/jt8051/hdl/jt8051_ctrl.v": "2f79a61355728072e670140a59d28e619276e45a0f4648eb843b8b0e6b52a3af",
+          "reference/jtcores/modules/jt8051/hdl/jt8051_periph.v": "e11b5b5591a43bd0ddeb1000614300c337a2250731df86bed620b5556d6850cf",
+          "reference/jtcores/modules/jt8051/hdl/jt8051_regs.v": "6197e2defe920db1104ca653b10c2bae1610ff853050f8154ac4ba7f13e23d21",
+          "reference/jtcores/modules/jt8051/hdl/jt8051_serial.v": "e15b523910eea759cc15d271989e9af6cfdb2842c6b2110902255309119d1869",
+          "rtl/card/sb_card.sv": "1b797ce72fc1de546835ea3988c066a6ec0e9c0f50417ab89dc278eb9f535c30",
+          "rtl/card/sb_card_audio.sv": "e54cd6fb5f5ae1136a7518965f3d36fad148125a0e7655bdc6db66b800164ded",
+          "rtl/card/sb_card_bridge.sv": "4102f508ba8e927b684078c278081efa4d0a295744d09263a39127c739688237",
+          "rtl/card/sb_card_isa.sv": "bbd9cc184c814b59dec2cfe485b054e0be73f74a0652703515d177f4746c5dfc",
+          "rtl/card/sb_card_mcu.sv": "8943f2534823f065ff5244c7b53c2861bf484f8664b1488324c0e3b35842308f",
+          "rtl/card/sb_cms_pair.sv": "ee6f3b41eeb6c133284eb2e0276bc6e4778916ed471c9d0eb271aaed63397523",
+          "rtl/card/sb_gameport.sv": "98c850834130a1a1352e4e43d8125630ba7bab9839a1a6cc4115e2033298289a",
+          "rtl/card/sb_isa_adapter.sv": "d414aada1c805b41f167f7c3495091e0f2f53fbb0bfcf27799c61fc86b782f60",
+          "reference/saa1099/saa1099.sv": "84a9025e1f9409c7ab9794d577b30244b69700e6861ec1ace49dbef846e1a95d",
+          "rtl/mcu/sb_mcu_iram.sv": "c0dc7873b3224cc425c910e48d9367f0591fe57898ac0a41cfc828c61d13e8b5",
+          "rtl/sb_dsp.sv": "274b26a8651ebe1ce605ff5c571618b5ab1cc94e5f5f1550ac54c086f1c1cd07",
+          "synth/card_area.tcl": "2a0298d5c3721de6d7461d5fc3d50f502704cded93bff5c2de44fb34498a904e",
+          "tools/synthesize_card.py": "f28093505f3c7728bbd58e49b40c4c1aa348fbdefe59558b084f1a177a3db90f"
+        },
+        "generated": {
+          "jt8051.vh": "cd4d7bc8b5024eec1fb121168143ea1e93aad72bc41d25215e1da8d997d30e08",
+          "jt8051_param.vh": "f70d3e42c85f54cb4623d0001459df6cea8178203dcf78f400759fa7c0d7ec56",
+          "jt8051.uc": "0dfcd34958469026ea0ab7bf19cb96000be32605b0cdaa187a93dd57422ea4df"
+        },
+        "top": "sb_card_isa",
+        "firmware_used": false,
+        "external_program_rom": true,
+        "excluded": [
+          "OPL2 synthesis",
+          "analog filters",
+          "electrical ISA interface"
+        ],
+        "fitter_run": false,
+        "timing_closed": false
+      }
+    },
+    "civ": {
+      "logic": 9456,
+      "unit": "LE",
+      "registers": 2435,
+      "manifest": {
+        "sources": {
+          "reference/jtcores/modules/jt8051/hdl/jt8051.v": "9df4fc226a51d356f1319de24b0eda6c5cde99fce7a7ca96169a08db1e80f429",
+          "reference/jtcores/modules/jt8051/hdl/jt8051_alu.v": "05902227f8a70957272872e8fc1ebea94abdb5fbd3f523bcb9d75279f290f24e",
+          "reference/jtcores/modules/jt8051/hdl/jt8051_ctrl.v": "2f79a61355728072e670140a59d28e619276e45a0f4648eb843b8b0e6b52a3af",
+          "reference/jtcores/modules/jt8051/hdl/jt8051_periph.v": "e11b5b5591a43bd0ddeb1000614300c337a2250731df86bed620b5556d6850cf",
+          "reference/jtcores/modules/jt8051/hdl/jt8051_regs.v": "6197e2defe920db1104ca653b10c2bae1610ff853050f8154ac4ba7f13e23d21",
+          "reference/jtcores/modules/jt8051/hdl/jt8051_serial.v": "e15b523910eea759cc15d271989e9af6cfdb2842c6b2110902255309119d1869",
+          "rtl/card/sb_card.sv": "1b797ce72fc1de546835ea3988c066a6ec0e9c0f50417ab89dc278eb9f535c30",
+          "rtl/card/sb_card_audio.sv": "e54cd6fb5f5ae1136a7518965f3d36fad148125a0e7655bdc6db66b800164ded",
+          "rtl/card/sb_card_bridge.sv": "4102f508ba8e927b684078c278081efa4d0a295744d09263a39127c739688237",
+          "rtl/card/sb_card_isa.sv": "bbd9cc184c814b59dec2cfe485b054e0be73f74a0652703515d177f4746c5dfc",
+          "rtl/card/sb_card_mcu.sv": "8943f2534823f065ff5244c7b53c2861bf484f8664b1488324c0e3b35842308f",
+          "rtl/card/sb_cms_pair.sv": "ee6f3b41eeb6c133284eb2e0276bc6e4778916ed471c9d0eb271aaed63397523",
+          "rtl/card/sb_gameport.sv": "98c850834130a1a1352e4e43d8125630ba7bab9839a1a6cc4115e2033298289a",
+          "rtl/card/sb_isa_adapter.sv": "d414aada1c805b41f167f7c3495091e0f2f53fbb0bfcf27799c61fc86b782f60",
+          "reference/saa1099/saa1099.sv": "84a9025e1f9409c7ab9794d577b30244b69700e6861ec1ace49dbef846e1a95d",
+          "rtl/mcu/sb_mcu_iram.sv": "c0dc7873b3224cc425c910e48d9367f0591fe57898ac0a41cfc828c61d13e8b5",
+          "rtl/sb_dsp.sv": "274b26a8651ebe1ce605ff5c571618b5ab1cc94e5f5f1550ac54c086f1c1cd07",
+          "synth/card_area.tcl": "2a0298d5c3721de6d7461d5fc3d50f502704cded93bff5c2de44fb34498a904e",
+          "tools/synthesize_card.py": "f28093505f3c7728bbd58e49b40c4c1aa348fbdefe59558b084f1a177a3db90f"
+        },
+        "generated": {
+          "jt8051.vh": "cd4d7bc8b5024eec1fb121168143ea1e93aad72bc41d25215e1da8d997d30e08",
+          "jt8051_param.vh": "f70d3e42c85f54cb4623d0001459df6cea8178203dcf78f400759fa7c0d7ec56",
+          "jt8051.uc": "0dfcd34958469026ea0ab7bf19cb96000be32605b0cdaa187a93dd57422ea4df"
+        },
+        "top": "sb_card_isa",
+        "firmware_used": false,
+        "external_program_rom": true,
+        "excluded": [
+          "OPL2 synthesis",
+          "analog filters",
+          "electrical ISA interface"
+        ],
+        "fitter_run": false,
+        "timing_closed": false
+      }
+    }
+  },
+  "original_hdl": {
+    "result": "pass",
+    "tests": [
+      {
+        "name": "dsp-50000000",
+        "clock_hz": 50000000,
+        "result": "pass",
+        "summary": "PASS DSP clock=50000000 checks=196734 samples=65549"
+      },
+      {
+        "name": "dsp-28125000",
+        "clock_hz": 28125000,
+        "result": "pass",
+        "summary": "PASS DSP clock=28125000 checks=196734 samples=65549"
+      },
+      {
+        "name": "dsp-12000000",
+        "clock_hz": 12000000,
+        "result": "pass",
+        "summary": "PASS DSP clock=12000000 checks=196734 samples=65549"
+      },
+      {
+        "name": "bus",
+        "clock_hz": null,
+        "result": "pass",
+        "summary": "PASS BYTE BUS: reset, response, stalls, absent card, OPL passthrough, aliases"
+      },
+      {
+        "name": "negative-length",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "summary": "REJECTED negative-length: middle DMA byte"
+      },
+      {
+        "name": "negative-irq",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "summary": "REJECTED negative-irq: reading data does not acknowledge IRQ"
+      }
+    ],
+    "physical_board": false,
+    "provenance": "No third-party HDL, firmware, DOS executables or audio assets",
+    "sources": {
+      "rtl\\sb_dsp.sv": "274b26a8651ebe1ce605ff5c571618b5ab1cc94e5f5f1550ac54c086f1c1cd07",
+      "rtl\\sb_byte_bus.sv": "5bf3798ffb9f0378cdfbb2ce878f8aefd1fbe6a912caf443d123b9fbd25be4b1",
+      "tests\\sb_dsp_tb.sv": "cbea9a63395981e127911bc7c1fd014c825f5b181ea86f35487dabcadd6a2bd8",
+      "tests\\sb_byte_bus_tb.sv": "e31d100b6a354ae38c5e89243d85052cf954d119d85919312dd30988693e0bbc",
+      "tools\\simulate.py": "9d74b9e710497e9884d3cb3dc4cef20876cacdf1fff9ff9a0cf1b61c58eb9cee",
+      "tools\\build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0"
+    }
+  },
+  "evidence_hashes": {
+    "creative-50000000-trace.csv": "3c8dde872af0f7334c28f4e4400eb651f8e80a4a92f2e4c51df0fc27f57b24ef",
+    "creative-50000000-simulation.log": "197937937874690de380f8640bda87188449b6546a4d2be94f4c948321bda3e9",
+    "anchor-50000000-trace.csv": "6ba5f0a02e56b831bbf205084aee749223a38baee51479ce69eb0167c3f2e713",
+    "anchor-50000000-simulation.log": "1a0d3142277e27eccff572a7187ac1312f2d0a87f0bdfd8851716b8b578c7da4",
+    "creative-28125000-trace.csv": "eb2e04ab418066568fe94425c223ad2777390d2bc695997ccc2995e520586355",
+    "creative-28125000-simulation.log": "056ba56c02d30a1eb7ee867f58b3ade5e327015f5e8625c6652f1fe5825e459d",
+    "anchor-28125000-trace.csv": "cb73325645caf31f932be48ac7c2df6ce8eccccb1e7c5ffc54f5ee609e35afad",
+    "anchor-28125000-simulation.log": "d98fc8ee63c99689d3c1eb346840b18e14e06d9f65c44dad8448ba21bdf1bfcb",
+    "cms-50000000-trace.csv": "f1e7222a0f5970742544e4fe74e6d5faca8350c84356595b6ee10fbd4c9e1da7",
+    "cms-50000000-simulation.log": "0c599b3ff51e4056735f12b2654c994d648301b21774e79900e7083d7b1da1b5",
+    "cms-28125000-trace.csv": "f1e7222a0f5970742544e4fe74e6d5faca8350c84356595b6ee10fbd4c9e1da7",
+    "cms-28125000-simulation.log": "5f2f4dec89f289f2dba0043c041ce0cf0c2908a0a2c1c99f2268bc411ff3c85a",
+    "negative-adc-oracle.log": "ad978874af39c7fddadc78668ae2e4ca4f260681a8aabc7a970df7fd0ceac4ef",
+    "negative-duplex.log": "0f86412ad3cb234786cfb699dcef6559bd79a8abb5eef8c33160197e342ee2e2",
+    "negative-clock.log": "4d228c0e0a7d2a90272a37dab0745b2d728799b262370f396e0cb9c612caa988",
+    "hdl-dsp-50000000.log": "126b44ed09df00423e7095088d6002582e26e9341268e1f05aa4ff06c76dabff",
+    "hdl-dsp-28125000.log": "ab124d656e9185fbd5176727338cef3e26cb0fb7c322f0a997a1c0e651c5a674",
+    "hdl-dsp-12000000.log": "d347382fa9f92b85d3336e1ff11e11f637c494bd4b01a8a7ea77e2184da03a34",
+    "hdl-bus.log": "a58776b5093f6287d49d3a8c9499d080b2768542f654e99c4d5ee6f6867f0e4b",
+    "hdl-negative-length.log": "cec9812997af2861f1e383a214fe1228737294e9286ad6322441127914283bc6",
+    "hdl-negative-irq.log": "7dfa886a8d71332bf7a39d6b7b307d6db784f3c8bc76cdffd9fa33ebf2882b0a",
+    "cv-sources.json": "45cb44f2e3d7b3de92980378991077c6f2cbf25e57e7682d4fc1e807b5c72e00",
+    "cv-quartus.log": "73947ceecde20d8a774e2ddd0311ab0d5c8ecb367293fe9d091f21b6723b36eb",
+    "cv-sb_card_area.map.rpt": "b997cca11ff128dfd4b60874a324e1a37bc55b72827afc62d796cd23786c2c2f",
+    "cv-sb_card_area.map.summary": "3517ecb6ced56ac58a9c439a7b84a33c0ca3ac611c98274cc2022413f9b38bff",
+    "civ-sources.json": "45cb44f2e3d7b3de92980378991077c6f2cbf25e57e7682d4fc1e807b5c72e00",
+    "civ-quartus.log": "fc4f7e426ee3bd249551152632311626bd3c805c2ac8afb461e683b5cc30a8cc",
+    "civ-sb_card_area.map.rpt": "3508757e37878efc359f74b1461437354fc91e2496c3aed9ef7edd154df36614",
+    "civ-sb_card_area.map.summary": "e2b416a16ef1f888e73ead5b14f0a86e971f13f40d21edd4e66c8936f3dd3b49"
+  },
+  "original_reference_intact": true,
+  "historical_production_sources_unchanged": true
+}

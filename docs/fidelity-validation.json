@@ -1,0 +1,1666 @@
+{
+  "harness_result": "pass",
+  "source_hashes": {
+    "reference/jtcores/modules/jt8051/hdl/jt8051.v": "9df4fc226a51d356f1319de24b0eda6c5cde99fce7a7ca96169a08db1e80f429",
+    "reference/jtcores/modules/jt8051/hdl/jt8051_alu.v": "05902227f8a70957272872e8fc1ebea94abdb5fbd3f523bcb9d75279f290f24e",
+    "reference/jtcores/modules/jt8051/hdl/jt8051_ctrl.v": "2f79a61355728072e670140a59d28e619276e45a0f4648eb843b8b0e6b52a3af",
+    "reference/jtcores/modules/jt8051/hdl/jt8051_periph.v": "e11b5b5591a43bd0ddeb1000614300c337a2250731df86bed620b5556d6850cf",
+    "reference/jtcores/modules/jt8051/hdl/jt8051_regs.v": "6197e2defe920db1104ca653b10c2bae1610ff853050f8154ac4ba7f13e23d21",
+    "reference/jtcores/modules/jt8051/hdl/jt8051_serial.v": "e15b523910eea759cc15d271989e9af6cfdb2842c6b2110902255309119d1869",
+    "rtl/mcu/sb_mcu.sv": "4378d3edf361556cff0dde682569b41444d52766d283fd7403a2119a7524f400",
+    "rtl/mcu/sb_mcu_bridge.sv": "f062057e291497c04ce35518b42bcc374534d17126e4b53162913991a41d33a8",
+    "rtl/mcu/sb_mcu_iram.sv": "c0dc7873b3224cc425c910e48d9367f0591fe57898ac0a41cfc828c61d13e8b5",
+    "tests/sb_fidelity_tb.sv": "3e8e057f2b0786a2743fee1253930047e56ed1ac5e3f40c451302db8df36b7c5",
+    "tools/qualify_fidelity.py": "877e358f1317618f4552f6ccd9f1031ce0eed11d9009e9189fc6c900f3d4a4e0",
+    "tools/firmware_identity.py": "a4578262f605dbbcdd3c0ffdc56835111134a7ca6e72271555c73ea6bb4a5fa6",
+    "tools/build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0"
+  },
+  "generated_hashes": {
+    "jt8051.vh": "cd4d7bc8b5024eec1fb121168143ea1e93aad72bc41d25215e1da8d997d30e08",
+    "jt8051_param.vh": "f70d3e42c85f54cb4623d0001459df6cea8178203dcf78f400759fa7c0d7ec56",
+    "jt8051.uc": "0dfcd34958469026ea0ab7bf19cb96000be32605b0cdaa187a93dd57422ea4df"
+  },
+  "core_commit": "f64dbe2fd4a93df954d74248bf65b4abe8d97a57",
+  "ffmpeg": {
+    "version": "ffmpeg version 2023-03-02-git-814178f926-full_build-www.gyan.dev Copyright (c) 2000-2023 the FFmpeg developers",
+    "executable_sha256": "808d901ba7710007d1523201b8ed901a70ce16074308de7a1d7630134df329f1",
+    "role": "independent software comparison, not silicon oracle",
+    "documentation_consulted": "https://www.ffmpeg.org/doxygen/8.1/adpcm_8c_source.html",
+    "normalization": "s16 / 128 + 128"
+  },
+  "stimulus_sha256": "69d4a63d474153d4b6d3129358ab695a7fdc5c0dcb39bbaf9d1d3efcc6dfcd31",
+  "runs": [
+    {
+      "profile": "creative",
+      "clock_hz": 50000000,
+      "firmware_file_sha256": "993ff1e228433339b7f239cd8d147dfa9a258f73e4167bd6b9d3cf70a4693635",
+      "trace_sha256": "d0d8bbc072c1b72c99f28e5a579bf83316387adf41941fddd9e783881b3a02c3",
+      "harness": "pass",
+      "hand_arithmetic": "pass",
+      "adpcm": [
+        {
+          "name": "4bit-hand-arithmetic",
+          "ffmpeg": {
+            "equal": true,
+            "mismatching_samples": 0,
+            "first_mismatch": null,
+            "left_count": 5,
+            "right_count": 5,
+            "first_values": null
+          },
+          "sample_count": 5,
+          "oscillator_intervals": {
+            "min": 1056,
+            "max": 1344,
+            "median": 1056
+          }
+        },
+        {
+          "name": "4bit-reference-128",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 361,
+            "first_mismatch": 13,
+            "left_count": 673,
+            "right_count": 673,
+            "first_values": {
+              "left": 144,
+              "right": 143.0
+            }
+          },
+          "sample_count": 673,
+          "oscillator_intervals": {
+            "min": 936,
+            "max": 1476,
+            "median": 1188
+          }
+        },
+        {
+          "name": "4bit-reference-0",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 375,
+            "first_mismatch": 1,
+            "left_count": 673,
+            "right_count": 673,
+            "first_values": {
+              "left": 0,
+              "right": 128.0
+            }
+          },
+          "sample_count": 673,
+          "oscillator_intervals": {
+            "min": 936,
+            "max": 1476,
+            "median": 1188
+          }
+        },
+        {
+          "name": "4bit-reference-255",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 373,
+            "first_mismatch": 1,
+            "left_count": 673,
+            "right_count": 673,
+            "first_values": {
+              "left": 255,
+              "right": 128.0
+            }
+          },
+          "sample_count": 673,
+          "oscillator_intervals": {
+            "min": 936,
+            "max": 1476,
+            "median": 1176
+          }
+        },
+        {
+          "name": "2.6bit-reference-128",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 783,
+            "first_mismatch": 39,
+            "left_count": 1009,
+            "right_count": 1009,
+            "first_values": {
+              "left": 144,
+              "right": 143.0
+            }
+          },
+          "sample_count": 1009,
+          "oscillator_intervals": {
+            "min": 960,
+            "max": 1440,
+            "median": 1212
+          }
+        },
+        {
+          "name": "2.6bit-reference-0",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 870,
+            "first_mismatch": 1,
+            "left_count": 1009,
+            "right_count": 1009,
+            "first_values": {
+              "left": 0,
+              "right": 128.0
+            }
+          },
+          "sample_count": 1009,
+          "oscillator_intervals": {
+            "min": 960,
+            "max": 1440,
+            "median": 1224
+          }
+        },
+        {
+          "name": "2.6bit-reference-255",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 815,
+            "first_mismatch": 1,
+            "left_count": 1009,
+            "right_count": 1009,
+            "first_values": {
+              "left": 255,
+              "right": 128.0
+            }
+          },
+          "sample_count": 1009,
+          "oscillator_intervals": {
+            "min": 960,
+            "max": 1440,
+            "median": 1212
+          }
+        },
+        {
+          "name": "2bit-reference-128",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 1112,
+            "first_mismatch": 8,
+            "left_count": 1345,
+            "right_count": 1345,
+            "first_values": {
+              "left": 129,
+              "right": 132.0
+            }
+          },
+          "sample_count": 1345,
+          "oscillator_intervals": {
+            "min": 984,
+            "max": 1428,
+            "median": 1200
+          }
+        },
+        {
+          "name": "2bit-reference-0",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 1123,
+            "first_mismatch": 1,
+            "left_count": 1345,
+            "right_count": 1345,
+            "first_values": {
+              "left": 0,
+              "right": 128.0
+            }
+          },
+          "sample_count": 1345,
+          "oscillator_intervals": {
+            "min": 984,
+            "max": 1428,
+            "median": 1200
+          }
+        },
+        {
+          "name": "2bit-reference-255",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 1117,
+            "first_mismatch": 1,
+            "left_count": 1345,
+            "right_count": 1345,
+            "first_values": {
+              "left": 255,
+              "right": 128.0
+            }
+          },
+          "sample_count": 1345,
+          "oscillator_intervals": {
+            "min": 984,
+            "max": 1428,
+            "median": 1200
+          }
+        }
+      ],
+      "reset_to_aa": [
+        {
+          "case": 0,
+          "cycles": 2984,
+          "microseconds": 59.68
+        },
+        {
+          "case": 1,
+          "cycles": 2984,
+          "microseconds": 59.68
+        },
+        {
+          "case": 2,
+          "cycles": 2984,
+          "microseconds": 59.68
+        },
+        {
+          "case": 3,
+          "cycles": 2984,
+          "microseconds": 59.68
+        },
+        {
+          "case": 4,
+          "cycles": 2984,
+          "microseconds": 59.68
+        },
+        {
+          "case": 5,
+          "cycles": 2984,
+          "microseconds": 59.68
+        },
+        {
+          "case": 6,
+          "cycles": 2984,
+          "microseconds": 59.68
+        },
+        {
+          "case": 7,
+          "cycles": 2984,
+          "microseconds": 59.68
+        },
+        {
+          "case": 8,
+          "cycles": 2984,
+          "microseconds": 59.68
+        },
+        {
+          "case": 9,
+          "cycles": 2984,
+          "microseconds": 59.68
+        },
+        {
+          "case": 100,
+          "cycles": 2984,
+          "microseconds": 59.68
+        },
+        {
+          "case": 101,
+          "cycles": 2984,
+          "microseconds": 59.68
+        }
+      ],
+      "busy_pulse_oscillators": {
+        "min": 44,
+        "max": 996,
+        "median": 732.0
+      },
+      "control_cases": [
+        "D0/D4 pause/resume",
+        "DA current-block auto-init exit"
+      ]
+    },
+    {
+      "profile": "anchor",
+      "clock_hz": 50000000,
+      "firmware_file_sha256": "2174ce7def44c6db44f81855e4332d05fb635b6ec55c1bad2ac688ce532ef29d",
+      "trace_sha256": "da78b4e05a4475a1204c0a6c8400cc66a71f9cb484a1c3f7e587492ff1225754",
+      "harness": "pass",
+      "hand_arithmetic": "pass",
+      "adpcm": [
+        {
+          "name": "4bit-hand-arithmetic",
+          "ffmpeg": {
+            "equal": true,
+            "mismatching_samples": 0,
+            "first_mismatch": null,
+            "left_count": 5,
+            "right_count": 5,
+            "first_values": null
+          },
+          "sample_count": 5,
+          "oscillator_intervals": {
+            "min": 1056,
+            "max": 1332,
+            "median": 1080
+          }
+        },
+        {
+          "name": "4bit-reference-128",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 361,
+            "first_mismatch": 13,
+            "left_count": 673,
+            "right_count": 673,
+            "first_values": {
+              "left": 144,
+              "right": 143.0
+            }
+          },
+          "sample_count": 673,
+          "oscillator_intervals": {
+            "min": 1020,
+            "max": 1380,
+            "median": 1116
+          }
+        },
+        {
+          "name": "4bit-reference-0",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 375,
+            "first_mismatch": 1,
+            "left_count": 673,
+            "right_count": 673,
+            "first_values": {
+              "left": 0,
+              "right": 128.0
+            }
+          },
+          "sample_count": 673,
+          "oscillator_intervals": {
+            "min": 1020,
+            "max": 1380,
+            "median": 1116
+          }
+        },
+        {
+          "name": "4bit-reference-255",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 373,
+            "first_mismatch": 1,
+            "left_count": 673,
+            "right_count": 673,
+            "first_values": {
+              "left": 255,
+              "right": 128.0
+            }
+          },
+          "sample_count": 673,
+          "oscillator_intervals": {
+            "min": 1020,
+            "max": 1380,
+            "median": 1116
+          }
+        },
+        {
+          "name": "2.6bit-reference-128",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 783,
+            "first_mismatch": 39,
+            "left_count": 1009,
+            "right_count": 1009,
+            "first_values": {
+              "left": 144,
+              "right": 143.0
+            }
+          },
+          "sample_count": 1009,
+          "oscillator_intervals": {
+            "min": 1020,
+            "max": 1392,
+            "median": 1200
+          }
+        },
+        {
+          "name": "2.6bit-reference-0",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 870,
+            "first_mismatch": 1,
+            "left_count": 1009,
+            "right_count": 1009,
+            "first_values": {
+              "left": 0,
+              "right": 128.0
+            }
+          },
+          "sample_count": 1009,
+          "oscillator_intervals": {
+            "min": 1032,
+            "max": 1368,
+            "median": 1200
+          }
+        },
+        {
+          "name": "2.6bit-reference-255",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 815,
+            "first_mismatch": 1,
+            "left_count": 1009,
+            "right_count": 1009,
+            "first_values": {
+              "left": 255,
+              "right": 128.0
+            }
+          },
+          "sample_count": 1009,
+          "oscillator_intervals": {
+            "min": 1020,
+            "max": 1392,
+            "median": 1200
+          }
+        },
+        {
+          "name": "2bit-reference-128",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 1112,
+            "first_mismatch": 8,
+            "left_count": 1345,
+            "right_count": 1345,
+            "first_values": {
+              "left": 129,
+              "right": 132.0
+            }
+          },
+          "sample_count": 1345,
+          "oscillator_intervals": {
+            "min": 1008,
+            "max": 1380,
+            "median": 1200
+          }
+        },
+        {
+          "name": "2bit-reference-0",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 1123,
+            "first_mismatch": 1,
+            "left_count": 1345,
+            "right_count": 1345,
+            "first_values": {
+              "left": 0,
+              "right": 128.0
+            }
+          },
+          "sample_count": 1345,
+          "oscillator_intervals": {
+            "min": 1008,
+            "max": 1380,
+            "median": 1200
+          }
+        },
+        {
+          "name": "2bit-reference-255",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 1117,
+            "first_mismatch": 1,
+            "left_count": 1345,
+            "right_count": 1345,
+            "first_values": {
+              "left": 255,
+              "right": 128.0
+            }
+          },
+          "sample_count": 1345,
+          "oscillator_intervals": {
+            "min": 1020,
+            "max": 1392,
+            "median": 1200
+          }
+        }
+      ],
+      "reset_to_aa": [
+        {
+          "case": 0,
+          "cycles": 2784,
+          "microseconds": 55.68
+        },
+        {
+          "case": 1,
+          "cycles": 2784,
+          "microseconds": 55.68
+        },
+        {
+          "case": 2,
+          "cycles": 2784,
+          "microseconds": 55.68
+        },
+        {
+          "case": 3,
+          "cycles": 2784,
+          "microseconds": 55.68
+        },
+        {
+          "case": 4,
+          "cycles": 2784,
+          "microseconds": 55.68
+        },
+        {
+          "case": 5,
+          "cycles": 2784,
+          "microseconds": 55.68
+        },
+        {
+          "case": 6,
+          "cycles": 2784,
+          "microseconds": 55.68
+        },
+        {
+          "case": 7,
+          "cycles": 2784,
+          "microseconds": 55.68
+        },
+        {
+          "case": 8,
+          "cycles": 2784,
+          "microseconds": 55.68
+        },
+        {
+          "case": 9,
+          "cycles": 2784,
+          "microseconds": 55.68
+        },
+        {
+          "case": 100,
+          "cycles": 2784,
+          "microseconds": 55.68
+        },
+        {
+          "case": 101,
+          "cycles": 2784,
+          "microseconds": 55.68
+        }
+      ],
+      "busy_pulse_oscillators": {
+        "min": 44,
+        "max": 732,
+        "median": 540.0
+      },
+      "control_cases": [
+        "D0/D4 pause/resume",
+        "DA current-block auto-init exit"
+      ]
+    },
+    {
+      "profile": "creative",
+      "clock_hz": 28125000,
+      "firmware_file_sha256": "993ff1e228433339b7f239cd8d147dfa9a258f73e4167bd6b9d3cf70a4693635",
+      "trace_sha256": "8383b8ad4e22e28bdab23e8960a13dddd2c6a59a8a4b89104fe17e3e473e646e",
+      "harness": "pass",
+      "hand_arithmetic": "pass",
+      "adpcm": [
+        {
+          "name": "4bit-hand-arithmetic",
+          "ffmpeg": {
+            "equal": true,
+            "mismatching_samples": 0,
+            "first_mismatch": null,
+            "left_count": 5,
+            "right_count": 5,
+            "first_values": null
+          },
+          "sample_count": 5,
+          "oscillator_intervals": {
+            "min": 1056,
+            "max": 1344,
+            "median": 1056
+          }
+        },
+        {
+          "name": "4bit-reference-128",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 361,
+            "first_mismatch": 13,
+            "left_count": 673,
+            "right_count": 673,
+            "first_values": {
+              "left": 144,
+              "right": 143.0
+            }
+          },
+          "sample_count": 673,
+          "oscillator_intervals": {
+            "min": 936,
+            "max": 1476,
+            "median": 1188
+          }
+        },
+        {
+          "name": "4bit-reference-0",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 375,
+            "first_mismatch": 1,
+            "left_count": 673,
+            "right_count": 673,
+            "first_values": {
+              "left": 0,
+              "right": 128.0
+            }
+          },
+          "sample_count": 673,
+          "oscillator_intervals": {
+            "min": 936,
+            "max": 1476,
+            "median": 1188
+          }
+        },
+        {
+          "name": "4bit-reference-255",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 373,
+            "first_mismatch": 1,
+            "left_count": 673,
+            "right_count": 673,
+            "first_values": {
+              "left": 255,
+              "right": 128.0
+            }
+          },
+          "sample_count": 673,
+          "oscillator_intervals": {
+            "min": 936,
+            "max": 1476,
+            "median": 1176
+          }
+        },
+        {
+          "name": "2.6bit-reference-128",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 783,
+            "first_mismatch": 39,
+            "left_count": 1009,
+            "right_count": 1009,
+            "first_values": {
+              "left": 144,
+              "right": 143.0
+            }
+          },
+          "sample_count": 1009,
+          "oscillator_intervals": {
+            "min": 960,
+            "max": 1440,
+            "median": 1212
+          }
+        },
+        {
+          "name": "2.6bit-reference-0",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 870,
+            "first_mismatch": 1,
+            "left_count": 1009,
+            "right_count": 1009,
+            "first_values": {
+              "left": 0,
+              "right": 128.0
+            }
+          },
+          "sample_count": 1009,
+          "oscillator_intervals": {
+            "min": 960,
+            "max": 1440,
+            "median": 1224
+          }
+        },
+        {
+          "name": "2.6bit-reference-255",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 815,
+            "first_mismatch": 1,
+            "left_count": 1009,
+            "right_count": 1009,
+            "first_values": {
+              "left": 255,
+              "right": 128.0
+            }
+          },
+          "sample_count": 1009,
+          "oscillator_intervals": {
+            "min": 960,
+            "max": 1440,
+            "median": 1212
+          }
+        },
+        {
+          "name": "2bit-reference-128",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 1112,
+            "first_mismatch": 8,
+            "left_count": 1345,
+            "right_count": 1345,
+            "first_values": {
+              "left": 129,
+              "right": 132.0
+            }
+          },
+          "sample_count": 1345,
+          "oscillator_intervals": {
+            "min": 984,
+            "max": 1428,
+            "median": 1200
+          }
+        },
+        {
+          "name": "2bit-reference-0",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 1123,
+            "first_mismatch": 1,
+            "left_count": 1345,
+            "right_count": 1345,
+            "first_values": {
+              "left": 0,
+              "right": 128.0
+            }
+          },
+          "sample_count": 1345,
+          "oscillator_intervals": {
+            "min": 984,
+            "max": 1428,
+            "median": 1200
+          }
+        },
+        {
+          "name": "2bit-reference-255",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 1117,
+            "first_mismatch": 1,
+            "left_count": 1345,
+            "right_count": 1345,
+            "first_values": {
+              "left": 255,
+              "right": 128.0
+            }
+          },
+          "sample_count": 1345,
+          "oscillator_intervals": {
+            "min": 984,
+            "max": 1428,
+            "median": 1200
+          }
+        }
+      ],
+      "reset_to_aa": [
+        {
+          "case": 0,
+          "cycles": 1694,
+          "microseconds": 60.23111111111111
+        },
+        {
+          "case": 1,
+          "cycles": 1680,
+          "microseconds": 59.733333333333334
+        },
+        {
+          "case": 2,
+          "cycles": 1680,
+          "microseconds": 59.733333333333334
+        },
+        {
+          "case": 3,
+          "cycles": 1680,
+          "microseconds": 59.733333333333334
+        },
+        {
+          "case": 4,
+          "cycles": 1680,
+          "microseconds": 59.733333333333334
+        },
+        {
+          "case": 5,
+          "cycles": 1680,
+          "microseconds": 59.733333333333334
+        },
+        {
+          "case": 6,
+          "cycles": 1680,
+          "microseconds": 59.733333333333334
+        },
+        {
+          "case": 7,
+          "cycles": 1680,
+          "microseconds": 59.733333333333334
+        },
+        {
+          "case": 8,
+          "cycles": 1680,
+          "microseconds": 59.733333333333334
+        },
+        {
+          "case": 9,
+          "cycles": 1680,
+          "microseconds": 59.733333333333334
+        },
+        {
+          "case": 100,
+          "cycles": 1680,
+          "microseconds": 59.733333333333334
+        },
+        {
+          "case": 101,
+          "cycles": 1680,
+          "microseconds": 59.733333333333334
+        }
+      ],
+      "busy_pulse_oscillators": {
+        "min": 43,
+        "max": 996,
+        "median": 732.0
+      },
+      "control_cases": [
+        "D0/D4 pause/resume",
+        "DA current-block auto-init exit"
+      ]
+    },
+    {
+      "profile": "anchor",
+      "clock_hz": 28125000,
+      "firmware_file_sha256": "2174ce7def44c6db44f81855e4332d05fb635b6ec55c1bad2ac688ce532ef29d",
+      "trace_sha256": "8e203d3c5c8b60011049957187b5ce5a7856ef96a8f58dad8e0e59ba4000597e",
+      "harness": "pass",
+      "hand_arithmetic": "pass",
+      "adpcm": [
+        {
+          "name": "4bit-hand-arithmetic",
+          "ffmpeg": {
+            "equal": true,
+            "mismatching_samples": 0,
+            "first_mismatch": null,
+            "left_count": 5,
+            "right_count": 5,
+            "first_values": null
+          },
+          "sample_count": 5,
+          "oscillator_intervals": {
+            "min": 1056,
+            "max": 1332,
+            "median": 1080
+          }
+        },
+        {
+          "name": "4bit-reference-128",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 361,
+            "first_mismatch": 13,
+            "left_count": 673,
+            "right_count": 673,
+            "first_values": {
+              "left": 144,
+              "right": 143.0
+            }
+          },
+          "sample_count": 673,
+          "oscillator_intervals": {
+            "min": 1020,
+            "max": 1380,
+            "median": 1116
+          }
+        },
+        {
+          "name": "4bit-reference-0",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 375,
+            "first_mismatch": 1,
+            "left_count": 673,
+            "right_count": 673,
+            "first_values": {
+              "left": 0,
+              "right": 128.0
+            }
+          },
+          "sample_count": 673,
+          "oscillator_intervals": {
+            "min": 1020,
+            "max": 1380,
+            "median": 1116
+          }
+        },
+        {
+          "name": "4bit-reference-255",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 373,
+            "first_mismatch": 1,
+            "left_count": 673,
+            "right_count": 673,
+            "first_values": {
+              "left": 255,
+              "right": 128.0
+            }
+          },
+          "sample_count": 673,
+          "oscillator_intervals": {
+            "min": 1020,
+            "max": 1380,
+            "median": 1116
+          }
+        },
+        {
+          "name": "2.6bit-reference-128",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 783,
+            "first_mismatch": 39,
+            "left_count": 1009,
+            "right_count": 1009,
+            "first_values": {
+              "left": 144,
+              "right": 143.0
+            }
+          },
+          "sample_count": 1009,
+          "oscillator_intervals": {
+            "min": 1020,
+            "max": 1392,
+            "median": 1200
+          }
+        },
+        {
+          "name": "2.6bit-reference-0",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 870,
+            "first_mismatch": 1,
+            "left_count": 1009,
+            "right_count": 1009,
+            "first_values": {
+              "left": 0,
+              "right": 128.0
+            }
+          },
+          "sample_count": 1009,
+          "oscillator_intervals": {
+            "min": 1032,
+            "max": 1368,
+            "median": 1200
+          }
+        },
+        {
+          "name": "2.6bit-reference-255",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 815,
+            "first_mismatch": 1,
+            "left_count": 1009,
+            "right_count": 1009,
+            "first_values": {
+              "left": 255,
+              "right": 128.0
+            }
+          },
+          "sample_count": 1009,
+          "oscillator_intervals": {
+            "min": 1020,
+            "max": 1392,
+            "median": 1200
+          }
+        },
+        {
+          "name": "2bit-reference-128",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 1112,
+            "first_mismatch": 8,
+            "left_count": 1345,
+            "right_count": 1345,
+            "first_values": {
+              "left": 129,
+              "right": 132.0
+            }
+          },
+          "sample_count": 1345,
+          "oscillator_intervals": {
+            "min": 1008,
+            "max": 1380,
+            "median": 1200
+          }
+        },
+        {
+          "name": "2bit-reference-0",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 1123,
+            "first_mismatch": 1,
+            "left_count": 1345,
+            "right_count": 1345,
+            "first_values": {
+              "left": 0,
+              "right": 128.0
+            }
+          },
+          "sample_count": 1345,
+          "oscillator_intervals": {
+            "min": 1008,
+            "max": 1380,
+            "median": 1200
+          }
+        },
+        {
+          "name": "2bit-reference-255",
+          "ffmpeg": {
+            "equal": false,
+            "mismatching_samples": 1117,
+            "first_mismatch": 1,
+            "left_count": 1345,
+            "right_count": 1345,
+            "first_values": {
+              "left": 255,
+              "right": 128.0
+            }
+          },
+          "sample_count": 1345,
+          "oscillator_intervals": {
+            "min": 1020,
+            "max": 1392,
+            "median": 1200
+          }
+        }
+      ],
+      "reset_to_aa": [
+        {
+          "case": 0,
+          "cycles": 1582,
+          "microseconds": 56.24888888888889
+        },
+        {
+          "case": 1,
+          "cycles": 1568,
+          "microseconds": 55.75111111111111
+        },
+        {
+          "case": 2,
+          "cycles": 1568,
+          "microseconds": 55.75111111111111
+        },
+        {
+          "case": 3,
+          "cycles": 1568,
+          "microseconds": 55.75111111111111
+        },
+        {
+          "case": 4,
+          "cycles": 1568,
+          "microseconds": 55.75111111111111
+        },
+        {
+          "case": 5,
+          "cycles": 1568,
+          "microseconds": 55.75111111111111
+        },
+        {
+          "case": 6,
+          "cycles": 1568,
+          "microseconds": 55.75111111111111
+        },
+        {
+          "case": 7,
+          "cycles": 1568,
+          "microseconds": 55.75111111111111
+        },
+        {
+          "case": 8,
+          "cycles": 1568,
+          "microseconds": 55.75111111111111
+        },
+        {
+          "case": 9,
+          "cycles": 1568,
+          "microseconds": 55.75111111111111
+        },
+        {
+          "case": 100,
+          "cycles": 1568,
+          "microseconds": 55.75111111111111
+        },
+        {
+          "case": 101,
+          "cycles": 1568,
+          "microseconds": 55.75111111111111
+        }
+      ],
+      "busy_pulse_oscillators": {
+        "min": 43,
+        "max": 732,
+        "median": 540.0
+      },
+      "control_cases": [
+        "D0/D4 pause/resume",
+        "DA current-block auto-init exit"
+      ]
+    }
+  ],
+  "cross_firmware": [
+    {
+      "clock_hz": 50000000,
+      "cases": [
+        {
+          "name": "4bit-hand-arithmetic",
+          "comparison": {
+            "equal": true,
+            "mismatching_samples": 0,
+            "first_mismatch": null,
+            "left_count": 5,
+            "right_count": 5,
+            "first_values": null
+          }
+        },
+        {
+          "name": "4bit-reference-128",
+          "comparison": {
+            "equal": true,
+            "mismatching_samples": 0,
+            "first_mismatch": null,
+            "left_count": 673,
+            "right_count": 673,
+            "first_values": null
+          }
+        },
+        {
+          "name": "4bit-reference-0",
+          "comparison": {
+            "equal": true,
+            "mismatching_samples": 0,
+            "first_mismatch": null,
+            "left_count": 673,
+            "right_count": 673,
+            "first_values": null
+          }
+        },
+        {
+          "name": "4bit-reference-255",
+          "comparison": {
+            "equal": true,
+            "mismatching_samples": 0,
+            "first_mismatch": null,
+            "left_count": 673,
+            "right_count": 673,
+            "first_values": null
+          }
+        },
+        {
+          "name": "2.6bit-reference-128",
+          "comparison": {
+            "equal": true,
+            "mismatching_samples": 0,
+            "first_mismatch": null,
+            "left_count": 1009,
+            "right_count": 1009,
+            "first_values": null
+          }
+        },
+        {
+          "name": "2.6bit-reference-0",
+          "comparison": {
+            "equal": true,
+            "mismatching_samples": 0,
+            "first_mismatch": null,
+            "left_count": 1009,
+            "right_count": 1009,
+            "first_values": null
+          }
+        },
+        {
+          "name": "2.6bit-reference-255",
+          "comparison": {
+            "equal": true,
+            "mismatching_samples": 0,
+            "first_mismatch": null,
+            "left_count": 1009,
+            "right_count": 1009,
+            "first_values": null
+          }
+        },
+        {
+          "name": "2bit-reference-128",
+          "comparison": {
+            "equal": true,
+            "mismatching_samples": 0,
+            "first_mismatch": null,
+            "left_count": 1345,
+            "right_count": 1345,
+            "first_values": null
+          }
+        },
+        {
+          "name": "2bit-reference-0",
+          "comparison": {
+            "equal": true,
+            "mismatching_samples": 0,
+            "first_mismatch": null,
+            "left_count": 1345,
+            "right_count": 1345,
+            "first_values": null
+          }
+        },
+        {
+          "name": "2bit-reference-255",
+          "comparison": {
+            "equal": true,
+            "mismatching_samples": 0,
+            "first_mismatch": null,
+            "left_count": 1345,
+            "right_count": 1345,
+            "first_values": null
+          }
+        }
+      ]
+    },
+    {
+      "clock_hz": 28125000,
+      "cases": [
+        {
+          "name": "4bit-hand-arithmetic",
+          "comparison": {
+            "equal": true,
+            "mismatching_samples": 0,
+            "first_mismatch": null,
+            "left_count": 5,
+            "right_count": 5,
+            "first_values": null
+          }
+        },
+        {
+          "name": "4bit-reference-128",
+          "comparison": {
+            "equal": true,
+            "mismatching_samples": 0,
+            "first_mismatch": null,
+            "left_count": 673,
+            "right_count": 673,
+            "first_values": null
+          }
+        },
+        {
+          "name": "4bit-reference-0",
+          "comparison": {
+            "equal": true,
+            "mismatching_samples": 0,
+            "first_mismatch": null,
+            "left_count": 673,
+            "right_count": 673,
+            "first_values": null
+          }
+        },
+        {
+          "name": "4bit-reference-255",
+          "comparison": {
+            "equal": true,
+            "mismatching_samples": 0,
+            "first_mismatch": null,
+            "left_count": 673,
+            "right_count": 673,
+            "first_values": null
+          }
+        },
+        {
+          "name": "2.6bit-reference-128",
+          "comparison": {
+            "equal": true,
+            "mismatching_samples": 0,
+            "first_mismatch": null,
+            "left_count": 1009,
+            "right_count": 1009,
+            "first_values": null
+          }
+        },
+        {
+          "name": "2.6bit-reference-0",
+          "comparison": {
+            "equal": true,
+            "mismatching_samples": 0,
+            "first_mismatch": null,
+            "left_count": 1009,
+            "right_count": 1009,
+            "first_values": null
+          }
+        },
+        {
+          "name": "2.6bit-reference-255",
+          "comparison": {
+            "equal": true,
+            "mismatching_samples": 0,
+            "first_mismatch": null,
+            "left_count": 1009,
+            "right_count": 1009,
+            "first_values": null
+          }
+        },
+        {
+          "name": "2bit-reference-128",
+          "comparison": {
+            "equal": true,
+            "mismatching_samples": 0,
+            "first_mismatch": null,
+            "left_count": 1345,
+            "right_count": 1345,
+            "first_values": null
+          }
+        },
+        {
+          "name": "2bit-reference-0",
+          "comparison": {
+            "equal": true,
+            "mismatching_samples": 0,
+            "first_mismatch": null,
+            "left_count": 1345,
+            "right_count": 1345,
+            "first_values": null
+          }
+        },
+        {
+          "name": "2bit-reference-255",
+          "comparison": {
+            "equal": true,
+            "mismatching_samples": 0,
+            "first_mismatch": null,
+            "left_count": 1345,
+            "right_count": 1345,
+            "first_values": null
+          }
+        }
+      ]
+    }
+  ],
+  "cross_clock": [
+    {
+      "profile": "creative",
+      "clock_hz": 28125000,
+      "case": "4bit-hand-arithmetic",
+      "comparison": {
+        "equal": true,
+        "mismatching_samples": 0,
+        "first_mismatch": null,
+        "left_count": 5,
+        "right_count": 5,
+        "first_values": null
+      }
+    },
+    {
+      "profile": "creative",
+      "clock_hz": 28125000,
+      "case": "4bit-reference-128",
+      "comparison": {
+        "equal": true,
+        "mismatching_samples": 0,
+        "first_mismatch": null,
+        "left_count": 673,
+        "right_count": 673,
+        "first_values": null
+      }
+    },
+    {
+      "profile": "creative",
+      "clock_hz": 28125000,
+      "case": "4bit-reference-0",
+      "comparison": {
+        "equal": true,
+        "mismatching_samples": 0,
+        "first_mismatch": null,
+        "left_count": 673,
+        "right_count": 673,
+        "first_values": null
+      }
+    },
+    {
+      "profile": "creative",
+      "clock_hz": 28125000,
+      "case": "4bit-reference-255",
+      "comparison": {
+        "equal": true,
+        "mismatching_samples": 0,
+        "first_mismatch": null,
+        "left_count": 673,
+        "right_count": 673,
+        "first_values": null
+      }
+    },
+    {
+      "profile": "creative",
+      "clock_hz": 28125000,
+      "case": "2.6bit-reference-128",
+      "comparison": {
+        "equal": true,
+        "mismatching_samples": 0,
+        "first_mismatch": null,
+        "left_count": 1009,
+        "right_count": 1009,
+        "first_values": null
+      }
+    },
+    {
+      "profile": "creative",
+      "clock_hz": 28125000,
+      "case": "2.6bit-reference-0",
+      "comparison": {
+        "equal": true,
+        "mismatching_samples": 0,
+        "first_mismatch": null,
+        "left_count": 1009,
+        "right_count": 1009,
+        "first_values": null
+      }
+    },
+    {
+      "profile": "creative",
+      "clock_hz": 28125000,
+      "case": "2.6bit-reference-255",
+      "comparison": {
+        "equal": true,
+        "mismatching_samples": 0,
+        "first_mismatch": null,
+        "left_count": 1009,
+        "right_count": 1009,
+        "first_values": null
+      }
+    },
+    {
+      "profile": "creative",
+      "clock_hz": 28125000,
+      "case": "2bit-reference-128",
+      "comparison": {
+        "equal": true,
+        "mismatching_samples": 0,
+        "first_mismatch": null,
+        "left_count": 1345,
+        "right_count": 1345,
+        "first_values": null
+      }
+    },
+    {
+      "profile": "creative",
+      "clock_hz": 28125000,
+      "case": "2bit-reference-0",
+      "comparison": {
+        "equal": true,
+        "mismatching_samples": 0,
+        "first_mismatch": null,
+        "left_count": 1345,
+        "right_count": 1345,
+        "first_values": null
+      }
+    },
+    {
+      "profile": "creative",
+      "clock_hz": 28125000,
+      "case": "2bit-reference-255",
+      "comparison": {
+        "equal": true,
+        "mismatching_samples": 0,
+        "first_mismatch": null,
+        "left_count": 1345,
+        "right_count": 1345,
+        "first_values": null
+      }
+    },
+    {
+      "profile": "anchor",
+      "clock_hz": 28125000,
+      "case": "4bit-hand-arithmetic",
+      "comparison": {
+        "equal": true,
+        "mismatching_samples": 0,
+        "first_mismatch": null,
+        "left_count": 5,
+        "right_count": 5,
+        "first_values": null
+      }
+    },
+    {
+      "profile": "anchor",
+      "clock_hz": 28125000,
+      "case": "4bit-reference-128",
+      "comparison": {
+        "equal": true,
+        "mismatching_samples": 0,
+        "first_mismatch": null,
+        "left_count": 673,
+        "right_count": 673,
+        "first_values": null
+      }
+    },
+    {
+      "profile": "anchor",
+      "clock_hz": 28125000,
+      "case": "4bit-reference-0",
+      "comparison": {
+        "equal": true,
+        "mismatching_samples": 0,
+        "first_mismatch": null,
+        "left_count": 673,
+        "right_count": 673,
+        "first_values": null
+      }
+    },
+    {
+      "profile": "anchor",
+      "clock_hz": 28125000,
+      "case": "4bit-reference-255",
+      "comparison": {
+        "equal": true,
+        "mismatching_samples": 0,
+        "first_mismatch": null,
+        "left_count": 673,
+        "right_count": 673,
+        "first_values": null
+      }
+    },
+    {
+      "profile": "anchor",
+      "clock_hz": 28125000,
+      "case": "2.6bit-reference-128",
+      "comparison": {
+        "equal": true,
+        "mismatching_samples": 0,
+        "first_mismatch": null,
+        "left_count": 1009,
+        "right_count": 1009,
+        "first_values": null
+      }
+    },
+    {
+      "profile": "anchor",
+      "clock_hz": 28125000,
+      "case": "2.6bit-reference-0",
+      "comparison": {
+        "equal": true,
+        "mismatching_samples": 0,
+        "first_mismatch": null,
+        "left_count": 1009,
+        "right_count": 1009,
+        "first_values": null
+      }
+    },
+    {
+      "profile": "anchor",
+      "clock_hz": 28125000,
+      "case": "2.6bit-reference-255",
+      "comparison": {
+        "equal": true,
+        "mismatching_samples": 0,
+        "first_mismatch": null,
+        "left_count": 1009,
+        "right_count": 1009,
+        "first_values": null
+      }
+    },
+    {
+      "profile": "anchor",
+      "clock_hz": 28125000,
+      "case": "2bit-reference-128",
+      "comparison": {
+        "equal": true,
+        "mismatching_samples": 0,
+        "first_mismatch": null,
+        "left_count": 1345,
+        "right_count": 1345,
+        "first_values": null
+      }
+    },
+    {
+      "profile": "anchor",
+      "clock_hz": 28125000,
+      "case": "2bit-reference-0",
+      "comparison": {
+        "equal": true,
+        "mismatching_samples": 0,
+        "first_mismatch": null,
+        "left_count": 1345,
+        "right_count": 1345,
+        "first_values": null
+      }
+    },
+    {
+      "profile": "anchor",
+      "clock_hz": 28125000,
+      "case": "2bit-reference-255",
+      "comparison": {
+        "equal": true,
+        "mismatching_samples": 0,
+        "first_mismatch": null,
+        "left_count": 1345,
+        "right_count": 1345,
+        "first_values": null
+      }
+    }
+  ],
+  "negative_controls": [
+    "nibble-order rejected",
+    "changed-only rejected"
+  ],
+  "hardware_test": false,
+  "silicon_timing_validated": false,
+  "rtl_changed": false,
+  "evidence_hashes": {
+    "anchor-28125000-result.json": "9547b2fcc7bcff7c413ff361fb8a877efc02b52022aa0b1005d80acbbc164b9e",
+    "anchor-28125000-simulation.log": "a0b55740965e135d8de282fecee243fef8c7e5090f72fd4f150b43777f7b5c9b",
+    "anchor-28125000-trace.csv": "8e203d3c5c8b60011049957187b5ce5a7856ef96a8f58dad8e0e59ba4000597e",
+    "anchor-50000000-result.json": "b52b2571c13e2f26199f45d09f8b162f71824fe45e85567f8ce2a19cf9aaa497",
+    "anchor-50000000-simulation.log": "cc39a9bd60c34a1187e0cf0222aec69d446bc2e784ef23d45cf4ef8ac257dc3f",
+    "anchor-50000000-trace.csv": "da78b4e05a4475a1204c0a6c8400cc66a71f9cb484a1c3f7e587492ff1225754",
+    "cases.json": "69d4a63d474153d4b6d3129358ab695a7fdc5c0dcb39bbaf9d1d3efcc6dfcd31",
+    "creative-28125000-result.json": "a03a0fd23cda089680dd40e791af7cbe44b1580d0c50b3813ff752ab232bd0aa",
+    "creative-28125000-simulation.log": "6111ad16d5f23549c48ec823b033df7d876ebfd783410c5fda5f74cfa8bc65a7",
+    "creative-28125000-trace.csv": "8383b8ad4e22e28bdab23e8960a13dddd2c6a59a8a4b89104fe17e3e473e646e",
+    "creative-50000000-result.json": "c1614701c7aae4b489eac55ef5fba80b3fa9cb57409878522ba2abe7e9202abd",
+    "creative-50000000-simulation.log": "70fb4cacb35542720f9fe992daef1f601f14b2307c6cef1683ace48429351205",
+    "creative-50000000-trace.csv": "d0d8bbc072c1b72c99f28e5a579bf83316387adf41941fddd9e783881b3a02c3",
+    "negative-rejection.json": "8218ba61a3c00afcae3e2c58bcb4f048e497a47849a0d67c6b26ad434888da0a",
+    "negative-simulation.log": "f1ad1422e2f051cdcaf66a6fd206c8bdab58a13bb63c7152bc5150adfbb18ed0"
+  },
+  "reference_inventory_verified": true,
+  "previous_synthesis_sources_verified": true
+}

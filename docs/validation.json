@@ -1,0 +1,87 @@
+{
+  "date": "2026-10-17",
+  "simulation": {
+    "result": "pass",
+    "tests": [
+      {
+        "name": "dsp-50000000",
+        "clock_hz": 50000000,
+        "result": "pass",
+        "summary": "PASS DSP clock=50000000 checks=196734 samples=65549"
+      },
+      {
+        "name": "dsp-28125000",
+        "clock_hz": 28125000,
+        "result": "pass",
+        "summary": "PASS DSP clock=28125000 checks=196734 samples=65549"
+      },
+      {
+        "name": "dsp-12000000",
+        "clock_hz": 12000000,
+        "result": "pass",
+        "summary": "PASS DSP clock=12000000 checks=196734 samples=65549"
+      },
+      {
+        "name": "bus",
+        "clock_hz": null,
+        "result": "pass",
+        "summary": "PASS BYTE BUS: reset, response, stalls, absent card, OPL passthrough, aliases"
+      },
+      {
+        "name": "negative-length",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "summary": "REJECTED negative-length: middle DMA byte"
+      },
+      {
+        "name": "negative-irq",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "summary": "REJECTED negative-irq: reading data does not acknowledge IRQ"
+      }
+    ],
+    "physical_board": false,
+    "provenance": "No third-party HDL, firmware, DOS executables or audio assets",
+    "sources": {
+      "rtl\\sb_dsp.sv": "274b26a8651ebe1ce605ff5c571618b5ab1cc94e5f5f1550ac54c086f1c1cd07",
+      "rtl\\sb_byte_bus.sv": "5bf3798ffb9f0378cdfbb2ce878f8aefd1fbe6a912caf443d123b9fbd25be4b1",
+      "tests\\sb_dsp_tb.sv": "cbea9a63395981e127911bc7c1fd014c825f5b181ea86f35487dabcadd6a2bd8",
+      "tests\\sb_byte_bus_tb.sv": "e31d100b6a354ae38c5e89243d85052cf954d119d85919312dd30988693e0bbc",
+      "tools\\simulate.py": "da453244c6562dd357fc9933fe05102d98a51124a1f2bf5ed22dbdde7252ef9f"
+    }
+  },
+  "synthesis": {
+    "cv": {
+      "device": "5CSEBA6U23I7",
+      "logic": 259,
+      "logic_unit": "estimated ALMs",
+      "registers": 117,
+      "memory_bits": 0,
+      "dsp_or_multiplier_blocks": 0,
+      "fitted": false,
+      "timing_closed": false
+    },
+    "civ": {
+      "device": "EP4CE55F23C8",
+      "logic": 424,
+      "logic_unit": "synthesis LEs",
+      "registers": 117,
+      "memory_bits": 0,
+      "dsp_or_multiplier_blocks": 0,
+      "fitted": false,
+      "timing_closed": false
+    }
+  },
+  "source_hashes": {
+    "rtl/sb_byte_bus.sv": "5bf3798ffb9f0378cdfbb2ce878f8aefd1fbe6a912caf443d123b9fbd25be4b1",
+    "rtl/sb_dsp.sv": "274b26a8651ebe1ce605ff5c571618b5ab1cc94e5f5f1550ac54c086f1c1cd07",
+    "synth/area.tcl": "9340a7e8d239c5aa9d7d963e0340f6572181fa89301a8cc77439061b6120f9b6"
+  },
+  "limitations": [
+    "isolated synthesis only",
+    "no Fmax or timing closure",
+    "no physical test",
+    "no fpgaMach integration",
+    "no full DSP compatibility"
+  ]
+}

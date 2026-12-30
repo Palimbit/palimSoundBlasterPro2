@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "status": "experimental: fitting and constrained-path timing pass; platform I/O coverage and physical board test pending",
+  "top": "sb_mister_pcs86",
+  "host": "PCS86 MiSTer video-FIFO snapshot 2026-10-22",
+  "host_checkout_head_at_inspection": "a2d63f8764cbe7abd58287506c8c32894022ec4c",
+  "stable_rbf_sha256": "f3efb0777c9b74b2ac7d502eba0bac1f2168f2826583fbe7c8f1937490df25f4",
+  "cpu_mhz": 10,
+  "cpu_8080_retained": true,
+  "service_clock_hz": 28125000,
+  "sound_clock_hz": 50000000,
+  "io_base": "220h",
+  "irq": 3,
+  "dma_channel": 1,
+  "opl": "one existing LGPL synthesizer plus its existing GPL register/timer adapter, used read-only",
+  "cms": "one pair of pinned SAA1099 engines, outside sb_card_production and inside the platform composition",
+  "file_loading": {
+    "transport": "MiSTer HPS ioctl byte stream with ioctl_wait",
+    "index_mask": "ioctl_index[5:0]",
+    "creative_file_number": 1,
+    "anchor_file_number": 2,
+    "format": "4096-byte binary image; not textual Intel HEX",
+    "verification": "sequential addresses, exact length, CRC32; private preparation tool verifies SHA-256",
+    "reset_policy": "whole machine held in cold reset during transfer; other valid bank retained"
+  },
+  "menu_bits": {
+    "card": [
+      12,
+      11
+    ],
+    "firmware": [
+      13
+    ],
+    "card_volume_live": [
+      15,
+      14
+    ],
+    "speaker_volume_live": [
+      9,
+      8
+    ],
+    "cms_installed": [
+      16
+    ],
+    "gameport_installed": [
+      17
+    ]
+  },
+  "audio": {
+    "implementation_default": "equivalent",
+    "implementation_alternative": "reference, selected by the stage preparer at compilation",
+    "pcm_hz": 48000,
+    "speaker": "host-owned filter; independent live gain and available with None",
+    "card_volume": "host mixer gain after card response; original model volume_setting fixed to maximum",
+    "calibration": "nominal engineering scales, not physical calibration"
+  },
+  "external_backends_pending": [
+    "physical microphone/capture input: current digital source 80h",
+    "MIDI transport",
+    "joystick axes/buttons: current disconnected/released inputs"
+  ],
+  "firmware_dsp_in_git_or_bitstream": false,
+  "host_bios": "pre-existing private BIOS of the baseline, retained in local build only",
+  "board_programmed": false,
+  "public_release": false,
+  "timing_evidence": "docs/mister-timing-validation.json",
+  "platform_unconstrained": {
+    "input_ports": 4,
+    "output_ports": 50
+  }
+}

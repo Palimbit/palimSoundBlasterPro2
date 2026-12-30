@@ -1,0 +1,49 @@
+MIT License
+
+Copyright (c) 2026 Palimbit contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Scope: newly authored MIT-marked source and documentation only. The optional
+rtl/mcu/sb_mcu.sv and rtl/sb_profiles.sv compositions, plus their MCU/profile
+testbenches, including tests/sb_fidelity_tb.sv and tests/sb_streams_tb.sv,
+use GPL-3.0-or-later,
+as do their JT8051 dependencies. Per-file SPDX notices take precedence.
+The original clone in reference/ retains its own notices and unresolved
+per-file provenance. This license grants no rights to its firmware/assets.
+
+The optional compositions rtl/card/sb_card.sv, sb_card_isa.sv, sb_card_mcu.sv,
+and sb_cms_pair.sv, and tests/sb_card_tb.sv and sb_cms_tb.sv are also
+GPL-3.0-or-later. The separately fetched, unmodified SAA1099 dependency has
+its own explicit GPL-2.0-or-later notice; see docs/cms-dependency.json and
+reference/saa1099/saa1099.sv. It is not included in authored source archives.
+The MIT-marked card bridge, ISA adapter, gameport and audio sum remain MIT.
+
+The optional rtl/opl/sb_card_opl_isa.sv and sb_card_opl_system.sv compositions,
+and the OPL audio/peripheral testbenches, are GPL-3.0-or-later. The new
+sb_isa_wait_adapter.sv, sb_opl_request_bridge.sv and protocol testbench are MIT.
+The existing external OPL2 sources are not copied into this project or its
+archives; their LGPL/GPL notices and pinned provenance remain separate.
+
+The envelope testbench is GPL-3.0-or-later. The optional correction recipe
+tools/prepare_cms_corrected.py is GPL-3.0-or-later and generates a separately
+identified GPL-2.0-or-later SAA1099 derivative locally. Neither original nor
+corrected external SAA1099 source is included in authored source archives.
+The original dependency metadata applies only to the untouched reference;
+docs/envelopes.md and its correction manifest identify the modified variant.

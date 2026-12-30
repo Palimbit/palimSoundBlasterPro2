@@ -1,0 +1,573 @@
+{
+  "result": "pass",
+  "source_hashes": {
+    "rtl/analog/sb_dac_volume.sv": "7f021ae594f2dafeae98b79f0cad2e60915f7621957bf5ef72fd375021567cd4",
+    "tests/sb_dac_volume_tb.sv": "a19f379300aeea5c962b797182f924d2dad6e41f3a609e81cec19fba9c553f9e",
+    "rtl/analog/sb_dac_volume_coeffs.svh": "332ce7d1276deba4465f3fd133f9ff9d5e64195ed126b4f0d1ea482906cb41a8",
+    "tools/qualify_dac_volume.py": "705ea132250c536ee46a8e64941acbbe6244d27b7aa470d46a0e8f2a7d71604f",
+    "tools/dac_volume_model.py": "29f731e7b137b64ebd9c4e0bf68e8b275ff3e480274c190f1b3759f9e97f9e6c",
+    "tools/volume_reference.py": "8ad553dfd35304cfd5298b7de1ffdeb30dc2c2367896097b733ddeed50b02df8",
+    "tools/dac_switched_model.py": "6cb9558f93acc193c839ef77384c08bf66cf5916c6e70fee341a892e3f1d534b",
+    "tools/switched_reference.py": "06fa1253e289e4de551068461765639b2d82f818283bca0c5d82e6e4ef7daff9",
+    "tools/dac_topology.py": "01f425b96f39ea0b950605b2fa086cd0a149506bc4b191fc65242679f754ce56",
+    "tools/dac_linear_model.py": "e2165688438f4cc36ebcacfd8893beecbd2b614ff37ade246e375fe0f3440aed",
+    "tools/build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0",
+    "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3"
+  },
+  "reference": {
+    "result": "pass",
+    "prior": {
+      "result": "pass",
+      "prior_topology": {
+        "result": "pass",
+        "connected_groups_checked": 11,
+        "reference_rails_checked": 2,
+        "distinct_nets_checked": 11,
+        "components": {
+          "R38": "2.70K 1%",
+          "R18": "1.5K 1%",
+          "R10": "39K",
+          "R11": "68K",
+          "R12": "470K",
+          "C51": "2200p",
+          "C35": "330p",
+          "R22": "27K",
+          "R25": "27K",
+          "R23": "10K",
+          "R24": "10K",
+          "C49": "1000p",
+          "C54": "1000p",
+          "U5": "LM324",
+          "U11": "NJM3403A"
+        },
+        "reference_commit": "56ed836bd18a120ae084216a1a2f9f8f1fc77076",
+        "reference_intact": true,
+        "source_hashes": {
+          "SnarkBarker.sch": "87b345abdb15a5c743ec1454f8f7e80957cc0e9c7f4a18706737c7076396c4e9",
+          "SnarkBarker-cache.lib": "ed959c42a0aa0549bf8655ec40570324158b82eb1dc6e37485a62022eccd5903",
+          "SnarkBarker.csv": "d45bbbcce606efabc89350973b5333bf5a14d39514e4a632d55fd8dfd8ac0bd8"
+        },
+        "recipe_sha256": "01f425b96f39ea0b950605b2fa086cd0a149506bc4b191fc65242679f754ce56",
+        "scope": "selected DAC/filter/DSP mixer branch; not a complete electrical design audit"
+      },
+      "pcb_groups": 7,
+      "pcb_sha256": "cb458c35d7d5ba8fa10f7f85f98d08c5a088fe7dea6a3d13039b16a156e5d15b",
+      "spectral_max_error": 3.497202527569243e-15,
+      "nodal_max_error": 3.3306690738754696e-16,
+      "load_ohms": 10000,
+      "load_status": "explicit assumed termination; S2 total resistance not established here",
+      "components": {
+        "C42": "10uF 16V",
+        "R4": "10K",
+        "C36": "1000p",
+        "R27": "27K",
+        "C52": "330p",
+        "T1": "2N3904"
+      },
+      "numpy_version": "2.5.4",
+      "source_sha256": "06fa1253e289e4de551068461765639b2d82f818283bca0c5d82e6e4ef7daff9"
+    },
+    "pcb_groups": 5,
+    "components": {
+      "C1": "10uF 16V",
+      "C14": "10uF 16V",
+      "S2": "ALPS_RK08H_DUAL",
+      "U4": "TEA2025B"
+    },
+    "part": "RK08H12100F3",
+    "pot_ohms": 10000,
+    "pot_status": "nominal catalogue interpretation; no measured part or angular calibration",
+    "input_ohms": 30000,
+    "input_status": "typical small-signal impedance at 9V/25C; not a guaranteed linear resistor",
+    "fractions": [
+      0.0,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "spectral_max_error": 6.369904603786836e-15,
+    "nodal_max_error": 1.1631705747361534e-16,
+    "poles": {
+      "0-0": [
+        -200005.00012499996,
+        -100000.0000000001,
+        -12393.478444792603,
+        -12393.478444792603,
+        -4.9998749999999745,
+        -3.333333333333333
+      ],
+      "0-1": [
+        -200005.00012500002,
+        -99999.99999999999,
+        -51010.7331133614,
+        -4.999875000000079,
+        -3.333333333333333
+      ],
+      "1-0": [
+        -201965.76635157128,
+        -100000.00000000003,
+        -12393.478444792585,
+        -12393.478444792585,
+        -5.1232154872653695,
+        -3.032001568747461
+      ],
+      "1-1": [
+        -201965.76635157145,
+        -99999.99999999999,
+        -51010.7331133614,
+        -5.123215487265351,
+        -3.032001568747477
+      ],
+      "2-0": [
+        -207697.23658378393,
+        -99999.99999999997,
+        -12393.478444792567,
+        -12393.478444792567,
+        -5.409359014435658,
+        -2.7386725863244203
+      ],
+      "2-1": [
+        -207697.23658378402,
+        -99999.99999999999,
+        -51010.7331133614,
+        -5.409359014435705,
+        -2.738672586324406
+      ],
+      "3-0": [
+        -233338.09533138975,
+        -100000.00000000007,
+        -12393.478444792607,
+        -12393.478444792607,
+        -6.305945927497696,
+        -2.265389349196556
+      ],
+      "3-1": [
+        -233338.09533138998,
+        -99999.99999999999,
+        -51010.7331133614,
+        -6.305945927497665,
+        -2.2653893491966057
+      ]
+    },
+    "numpy_version": "2.5.4",
+    "source_sha256": "8ad553dfd35304cfd5298b7de1ffdeb30dc2c2367896097b733ddeed50b02df8"
+  },
+  "runs": [
+    {
+      "name": "50000000-192000",
+      "clock_hz": 50000000,
+      "sample_hz": 192000,
+      "trace_sha256": "0bf1ded510a02fbe76bd21c5a89a337f3139bb0c07ab79a9682ee55f1d3771c7",
+      "analysis": {
+        "samples": 112512,
+        "counts": {
+          "0": 128,
+          "1": 7680,
+          "2": 7680,
+          "3": 7680,
+          "4": 4096,
+          "5": 4096,
+          "6": 4096,
+          "7": 19200,
+          "8": 57600,
+          "9": 128,
+          "10": 128
+        },
+        "max_float_error_volts": [
+          6.122137863329158e-08,
+          1.1211411843348174e-07,
+          4.247884244357181e-08,
+          1.201798138089627e-05,
+          5.9933134348155725e-06,
+          7.424859558360919e-06,
+          9.123477644937261e-06
+        ],
+        "minimum_first_volts": {
+          "input_cap": -0.038901437073946,
+          "input": 0.038901437073946
+        },
+        "minimum_decay_ratio": 0.7165488232012851,
+        "minimum_expected_ratio": 0.7165437504614716
+      }
+    },
+    {
+      "name": "50000000-384000",
+      "clock_hz": 50000000,
+      "sample_hz": 384000,
+      "trace_sha256": "24b3e21db1fe182fd626fabd1c662df2a7fd0db003b1d5aa6c25ebf1d97bf4fe",
+      "analysis": {
+        "samples": 212352,
+        "counts": {
+          "0": 128,
+          "1": 15360,
+          "2": 15360,
+          "3": 15360,
+          "4": 4096,
+          "5": 4096,
+          "6": 4096,
+          "7": 38400,
+          "8": 115200,
+          "9": 128,
+          "10": 128
+        },
+        "max_float_error_volts": [
+          1.0699352093190839e-07,
+          1.2996978204782295e-07,
+          4.708248002582849e-08,
+          5.4196809154527514e-05,
+          2.7082738602496326e-05,
+          9.887621450987982e-06,
+          2.67193251241582e-05
+        ],
+        "minimum_first_volts": {
+          "input_cap": -0.04228280857205391,
+          "input": 0.04228280857205391
+        },
+        "minimum_decay_ratio": 0.7165304943831411,
+        "minimum_expected_ratio": 0.7165375304906341
+      }
+    },
+    {
+      "name": "28125000-192000",
+      "clock_hz": 28125000,
+      "sample_hz": 192000,
+      "trace_sha256": "c913cdac5e9836bee9c731485ab9df74b8e7758f1d388305d60dae2072ae6b9c",
+      "analysis": {
+        "samples": 112512,
+        "counts": {
+          "0": 128,
+          "1": 7680,
+          "2": 7680,
+          "3": 7680,
+          "4": 4096,
+          "5": 4096,
+          "6": 4096,
+          "7": 19200,
+          "8": 57600,
+          "9": 128,
+          "10": 128
+        },
+        "max_float_error_volts": [
+          6.122137863329158e-08,
+          1.1211411843348174e-07,
+          4.247884244357181e-08,
+          1.201798138089627e-05,
+          5.9933134348155725e-06,
+          7.424859558360919e-06,
+          9.123477644937261e-06
+        ],
+        "minimum_first_volts": {
+          "input_cap": -0.038901437073946,
+          "input": 0.038901437073946
+        },
+        "minimum_decay_ratio": 0.7165488232012851,
+        "minimum_expected_ratio": 0.7165437504614716
+      }
+    },
+    {
+      "name": "28125000-384000",
+      "clock_hz": 28125000,
+      "sample_hz": 384000,
+      "trace_sha256": "b63b633b6876be6b6472b305d21e50a51d6683a5c16e2ffc5ae101e1111473d8",
+      "analysis": {
+        "samples": 212352,
+        "counts": {
+          "0": 128,
+          "1": 15360,
+          "2": 15360,
+          "3": 15360,
+          "4": 4096,
+          "5": 4096,
+          "6": 4096,
+          "7": 38400,
+          "8": 115200,
+          "9": 128,
+          "10": 128
+        },
+        "max_float_error_volts": [
+          1.0699352093190839e-07,
+          1.2996978204782295e-07,
+          4.708248002582849e-08,
+          5.4196809154527514e-05,
+          2.7082738602496326e-05,
+          9.887621450987982e-06,
+          2.67193251241582e-05
+        ],
+        "minimum_first_volts": {
+          "input_cap": -0.04228280857205391,
+          "input": 0.04228280857205391
+        },
+        "minimum_decay_ratio": 0.7165304943831411,
+        "minimum_expected_ratio": 0.7165375304906341
+      }
+    }
+  ],
+  "negative_controls": [
+    {
+      "name": "negative-live-volume",
+      "result": "rejected",
+      "assertion": "captured metadata remains isolated",
+      "mutant_sha256": "6c1e77ad2f33ed06365a36bebb879b6a371948b473fa0cad3605d184d017a3aa",
+      "log_sha256": "339bb894c720c0d8326b3b00f81f41d6562e2073324cd661e7d4127a08d794fa",
+      "analysis_log_sha256": null
+    },
+    {
+      "name": "negative-clear-c1",
+      "result": "rejected",
+      "assertion": "state holds until valid commit",
+      "mutant_sha256": "cbbcdf8e413ab01bb0aa5b035ce0f1197f4ae8b79409c50c8b10eba0438caa1e",
+      "log_sha256": "edde8b5c7149ccd72abe9f36c2be494782186065b3b6d5b6cf5db5a4783ab398",
+      "analysis_log_sha256": null
+    },
+    {
+      "name": "negative-ignore-volume",
+      "result": "rejected",
+      "assertion": "volume state reference mismatch",
+      "mutant_sha256": "84ac777af82c640bc54be3b5b7a5bc3d7c941c70754fa8de87c73f9557837f3d",
+      "log_sha256": "eb7313c40d07c06e705a6724735c066fd944982ee27956647dc7e79d405a9061",
+      "analysis_log_sha256": "794f778fd92ba184a23db19f5ab9d2ac8715e9a0811763d63b74293396af7dc2"
+    }
+  ],
+  "integrated_in_card": false,
+  "board_test": false,
+  "firmware_used": false,
+  "area": {
+    "cv-192000": {
+      "logic": 596,
+      "registers": 565,
+      "multipliers": 4,
+      "memory_bits": 0,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_dac_volume.sv": "7f021ae594f2dafeae98b79f0cad2e60915f7621957bf5ef72fd375021567cd4",
+          "rtl/analog/sb_dac_volume_coeffs.svh": "332ce7d1276deba4465f3fd133f9ff9d5e64195ed126b4f0d1ea482906cb41a8",
+          "synth/dac_volume_area.tcl": "6dc475f5a17e4be5bbb32e2e0b45a74cc2271f17e650650a539170ce280aab2d",
+          "tools/dac_volume_model.py": "29f731e7b137b64ebd9c4e0bf68e8b275ff3e480274c190f1b3759f9e97f9e6c",
+          "tools/dac_switched_model.py": "6cb9558f93acc193c839ef77384c08bf66cf5916c6e70fee341a892e3f1d534b",
+          "tools/dac_linear_model.py": "e2165688438f4cc36ebcacfd8893beecbd2b614ff37ade246e375fe0f3440aed",
+          "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+          "tools/synthesize_dac_volume.py": "5aba28c08707047dfb008183da974601ea0e9456a772eb1faa807944e8fadb52"
+        },
+        "top": "sb_dac_volume",
+        "sample_hz": 192000,
+        "firmware_used": false,
+        "scope": "isolated ideal DAC, nominal 10k pot, typical 30k incremental TEA input",
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false
+      }
+    },
+    "cv-384000": {
+      "logic": 591,
+      "registers": 565,
+      "multipliers": 4,
+      "memory_bits": 0,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_dac_volume.sv": "7f021ae594f2dafeae98b79f0cad2e60915f7621957bf5ef72fd375021567cd4",
+          "rtl/analog/sb_dac_volume_coeffs.svh": "332ce7d1276deba4465f3fd133f9ff9d5e64195ed126b4f0d1ea482906cb41a8",
+          "synth/dac_volume_area.tcl": "6dc475f5a17e4be5bbb32e2e0b45a74cc2271f17e650650a539170ce280aab2d",
+          "tools/dac_volume_model.py": "29f731e7b137b64ebd9c4e0bf68e8b275ff3e480274c190f1b3759f9e97f9e6c",
+          "tools/dac_switched_model.py": "6cb9558f93acc193c839ef77384c08bf66cf5916c6e70fee341a892e3f1d534b",
+          "tools/dac_linear_model.py": "e2165688438f4cc36ebcacfd8893beecbd2b614ff37ade246e375fe0f3440aed",
+          "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+          "tools/synthesize_dac_volume.py": "5aba28c08707047dfb008183da974601ea0e9456a772eb1faa807944e8fadb52"
+        },
+        "top": "sb_dac_volume",
+        "sample_hz": 384000,
+        "firmware_used": false,
+        "scope": "isolated ideal DAC, nominal 10k pot, typical 30k incremental TEA input",
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false
+      }
+    },
+    "civ-192000": {
+      "logic": 2016,
+      "registers": 565,
+      "multipliers": 8,
+      "memory_bits": 0,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_dac_volume.sv": "7f021ae594f2dafeae98b79f0cad2e60915f7621957bf5ef72fd375021567cd4",
+          "rtl/analog/sb_dac_volume_coeffs.svh": "332ce7d1276deba4465f3fd133f9ff9d5e64195ed126b4f0d1ea482906cb41a8",
+          "synth/dac_volume_area.tcl": "6dc475f5a17e4be5bbb32e2e0b45a74cc2271f17e650650a539170ce280aab2d",
+          "tools/dac_volume_model.py": "29f731e7b137b64ebd9c4e0bf68e8b275ff3e480274c190f1b3759f9e97f9e6c",
+          "tools/dac_switched_model.py": "6cb9558f93acc193c839ef77384c08bf66cf5916c6e70fee341a892e3f1d534b",
+          "tools/dac_linear_model.py": "e2165688438f4cc36ebcacfd8893beecbd2b614ff37ade246e375fe0f3440aed",
+          "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+          "tools/synthesize_dac_volume.py": "5aba28c08707047dfb008183da974601ea0e9456a772eb1faa807944e8fadb52"
+        },
+        "top": "sb_dac_volume",
+        "sample_hz": 192000,
+        "firmware_used": false,
+        "scope": "isolated ideal DAC, nominal 10k pot, typical 30k incremental TEA input",
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false
+      }
+    },
+    "civ-384000": {
+      "logic": 1948,
+      "registers": 565,
+      "multipliers": 8,
+      "memory_bits": 0,
+      "manifest": {
+        "sources": {
+          "rtl/analog/sb_dac_volume.sv": "7f021ae594f2dafeae98b79f0cad2e60915f7621957bf5ef72fd375021567cd4",
+          "rtl/analog/sb_dac_volume_coeffs.svh": "332ce7d1276deba4465f3fd133f9ff9d5e64195ed126b4f0d1ea482906cb41a8",
+          "synth/dac_volume_area.tcl": "6dc475f5a17e4be5bbb32e2e0b45a74cc2271f17e650650a539170ce280aab2d",
+          "tools/dac_volume_model.py": "29f731e7b137b64ebd9c4e0bf68e8b275ff3e480274c190f1b3759f9e97f9e6c",
+          "tools/dac_switched_model.py": "6cb9558f93acc193c839ef77384c08bf66cf5916c6e70fee341a892e3f1d534b",
+          "tools/dac_linear_model.py": "e2165688438f4cc36ebcacfd8893beecbd2b614ff37ade246e375fe0f3440aed",
+          "tools/qualify_card.py": "a26e38bb8ec84a0b387c3f50012e2d621fc6e58d2be81f961bff949a4fee5ca3",
+          "tools/synthesize_dac_volume.py": "5aba28c08707047dfb008183da974601ea0e9456a772eb1faa807944e8fadb52"
+        },
+        "top": "sb_dac_volume",
+        "sample_hz": 384000,
+        "firmware_used": false,
+        "scope": "isolated ideal DAC, nominal 10k pot, typical 30k incremental TEA input",
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false
+      }
+    }
+  },
+  "hdl_regression": {
+    "result": "pass",
+    "tests": [
+      {
+        "name": "dsp-50000000",
+        "clock_hz": 50000000,
+        "result": "pass",
+        "summary": "PASS DSP clock=50000000 checks=196734 samples=65549"
+      },
+      {
+        "name": "dsp-28125000",
+        "clock_hz": 28125000,
+        "result": "pass",
+        "summary": "PASS DSP clock=28125000 checks=196734 samples=65549"
+      },
+      {
+        "name": "dsp-12000000",
+        "clock_hz": 12000000,
+        "result": "pass",
+        "summary": "PASS DSP clock=12000000 checks=196734 samples=65549"
+      },
+      {
+        "name": "bus",
+        "clock_hz": null,
+        "result": "pass",
+        "summary": "PASS BYTE BUS: reset, response, stalls, absent card, OPL passthrough, aliases"
+      },
+      {
+        "name": "negative-length",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "summary": "REJECTED negative-length: middle DMA byte"
+      },
+      {
+        "name": "negative-irq",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "summary": "REJECTED negative-irq: reading data does not acknowledge IRQ"
+      }
+    ],
+    "physical_board": false,
+    "provenance": "No third-party HDL, firmware, DOS executables or audio assets",
+    "sources": {
+      "rtl\\sb_dsp.sv": "274b26a8651ebe1ce605ff5c571618b5ab1cc94e5f5f1550ac54c086f1c1cd07",
+      "rtl\\sb_byte_bus.sv": "5bf3798ffb9f0378cdfbb2ce878f8aefd1fbe6a912caf443d123b9fbd25be4b1",
+      "tests\\sb_dsp_tb.sv": "cbea9a63395981e127911bc7c1fd014c825f5b181ea86f35487dabcadd6a2bd8",
+      "tests\\sb_byte_bus_tb.sv": "e31d100b6a354ae38c5e89243d85052cf954d119d85919312dd30988693e0bbc",
+      "tools\\simulate.py": "9d74b9e710497e9884d3cb3dc4cef20876cacdf1fff9ff9a0cf1b61c58eb9cee",
+      "tools\\build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0"
+    }
+  },
+  "evidence_hashes": {
+    "50000000-192000-trace.csv": "0bf1ded510a02fbe76bd21c5a89a337f3139bb0c07ab79a9682ee55f1d3771c7",
+    "50000000-192000-simulation.log": "d0b9733f32a7c778f54aff0832292b7f30720b43b9f4db29c375eb48cc77b5c5",
+    "50000000-192000-compile.log": "4733eefe02574ae70151b122cf49eaac50e6ca939663172354bc0fbaee69d831",
+    "50000000-384000-trace.csv": "24b3e21db1fe182fd626fabd1c662df2a7fd0db003b1d5aa6c25ebf1d97bf4fe",
+    "50000000-384000-simulation.log": "f5130fad3bbc45ba84de425d95e6ba37977cc7bb60647a2c606d5e49599d46e0",
+    "50000000-384000-compile.log": "34b16269792af1180390d7dea5689834c8e2dfcd1289fe9b6ec83fc23bc98faa",
+    "28125000-192000-trace.csv": "c913cdac5e9836bee9c731485ab9df74b8e7758f1d388305d60dae2072ae6b9c",
+    "28125000-192000-simulation.log": "963e4b2563b25ac893f257b5a3473a4a6b61c3aaa525dd3d9bc2eccd0c6ea080",
+    "28125000-192000-compile.log": "055b5439b0b574c3a4dc54020675924cdb330b9e777cc2290733f899f3190193",
+    "28125000-384000-trace.csv": "b63b633b6876be6b6472b305d21e50a51d6683a5c16e2ffc5ae101e1111473d8",
+    "28125000-384000-simulation.log": "542c0612d4c5e31eec9909d13865156cdaaf4166eed97ece43369304e9508571",
+    "28125000-384000-compile.log": "e22ce45136adcb35f560ef0911a6f5b151bd5edceee0ddbef5ffd31ce644d8bd",
+    "negative-live-volume.log": "339bb894c720c0d8326b3b00f81f41d6562e2073324cd661e7d4127a08d794fa",
+    "negative-clear-c1.log": "edde8b5c7149ccd72abe9f36c2be494782186065b3b6d5b6cf5db5a4783ab398",
+    "negative-ignore-volume-analysis.log": "794f778fd92ba184a23db19f5ab9d2ac8715e9a0811763d63b74293396af7dc2",
+    "negative-ignore-volume.log": "eb7313c40d07c06e705a6724735c066fd944982ee27956647dc7e79d405a9061",
+    "suite.json": "0b080c84917a0efd974fa0bdbeb3f047d6875b2c083d617f5ee3802a4798d776",
+    "inputs.json": "81ac46444f3e051cdf141c8900c3bdd805b4a7b0c08e7bbfc73fc86b10dc719c",
+    "hdl-dsp-50000000.log": "8fde062ee9873864e72cc5f00a2757ed29b0ee7456f30d2cad3e975c3e641cbd",
+    "hdl-dsp-28125000.log": "59e7bbaa1594f20b3d98c6a169b79596c78abbf1729dc1b42266e56f21547790",
+    "hdl-dsp-12000000.log": "1f7b7d9ecddae57f874b1fac0c5ddc4514c808757be454b46efd2b5e016549a3",
+    "hdl-bus.log": "a58776b5093f6287d49d3a8c9499d080b2768542f654e99c4d5ee6f6867f0e4b",
+    "hdl-negative-length.log": "cec9812997af2861f1e383a214fe1228737294e9286ad6322441127914283bc6",
+    "hdl-negative-irq.log": "7dfa886a8d71332bf7a39d6b7b307d6db784f3c8bc76cdffd9fa33ebf2882b0a",
+    "hdl.json": "b38f3b8b9a7bb47982732f23dd548dc61ba86d7deff44eb7853d1f45d74e1fc6",
+    "cv-192000-source_manifest.json": "bd773d994477631bb75dc8c70104b717a7c6ff660be02a9fe2371ed300ef35b7",
+    "cv-192000-quartus.log": "da2c00b0121ac32691902abac78646b6f35d94cefe94e48b9d43db817f355140",
+    "cv-192000-sb_dac_volume_area.map.rpt": "f3052db1c5e874b582725ed0fe724cbcce5791ae58672a78e8f0504c9efc8492",
+    "cv-192000-sb_dac_volume_area.map.summary": "9ceb176a149a71e34de8eb916135bfce3895357a32e17e14f181459d830dd5fc",
+    "cv-384000-source_manifest.json": "3cb911f81e46f1515605c0f1fd9dc4cad78b1544edfb28052ca67eb16d3d4f4d",
+    "cv-384000-quartus.log": "4686c2b81a355a23393b54ea871a9bd0e151d9941a858a9e9cc653c3f30570f2",
+    "cv-384000-sb_dac_volume_area.map.rpt": "25473e07f4e20e14699cf6007af33c7f53fc3ced9703a4fccbd2e1664e8feb40",
+    "cv-384000-sb_dac_volume_area.map.summary": "65595fa558561e30de232ae0ce0b5f726c4143f4b1640f568009c75a3513b5b6",
+    "civ-192000-source_manifest.json": "bd773d994477631bb75dc8c70104b717a7c6ff660be02a9fe2371ed300ef35b7",
+    "civ-192000-quartus.log": "14124929df024bbac8c88229b3c7fb10a1fe416ddfc41b3e86b73b379c22ea1c",
+    "civ-192000-sb_dac_volume_area.map.rpt": "2fa826f8f5d0713a934104a0b6a9731508df23bc7f456bd51468a1370032324a",
+    "civ-192000-sb_dac_volume_area.map.summary": "66a3dc5cf397ecdd3b3bc92de07f8adbae59fcdfb681980ebdd8b7e645096568",
+    "civ-384000-source_manifest.json": "3cb911f81e46f1515605c0f1fd9dc4cad78b1544edfb28052ca67eb16d3d4f4d",
+    "civ-384000-quartus.log": "abaf48c151819728d2b555333682f609ca607032391caef2d817c6d5dec9b73a",
+    "civ-384000-sb_dac_volume_area.map.rpt": "8416b58d4ad2bbd40d3d84cdef5d7f135b0b94b6241b5a80d5a2bca3ce005110",
+    "civ-384000-sb_dac_volume_area.map.summary": "7cb69cb375ba86ace9759189175a039f941007b2f933ea9ac885728b0d1b899a",
+    "area-inputs.json": "b3b40806ea3c729e8651a41d8bd843075cea90a45cfd8fb010965060c4bceaa5"
+  },
+  "previous_sources_unchanged": true,
+  "parameters": {
+    "consulted": "2026-10-19",
+    "scope": "Nominal parameters and incremental input network only",
+    "sources": [
+      {
+        "author": "STMicroelectronics",
+        "url": "https://www.st.com/resource/en/datasheet/tea2025.pdf",
+        "document": "TEA2025, DocID1523 Rev 4, October 2012",
+        "location": "Table 4, page 3",
+        "fact": "Typical input impedance 30 kohm, stereo 9V at 25C",
+        "access": "official PDF text via web"
+      },
+      {
+        "author": "SGS-Thomson Microelectronics",
+        "url": "https://www.rcscomponents.kiev.ua/datasheets/1523sf.pdf",
+        "document": "TEA2025B/TEA2025D, June 1994",
+        "location": "Page 3 of 9, electrical characteristics, Ri",
+        "fact": "Same typical input impedance; visually checked local rendering",
+        "local_sha256": "b12c990f54a3008a472a3fb6d2c963f13942df68b5ca63d2bb1a9191c3acbfcc",
+        "bytes": 716530,
+        "distribution": "local research only, not packaged"
+      },
+      {
+        "author": "ALPS Electric",
+        "url": "https://docs.rs-online.com/35f5/A700000006802130.pdf",
+        "document": "RK08H series catalogue, pages 373-378",
+        "location": "Product table and dual-unit drawing, pages 373-376",
+        "interpretation": "RK08H12100F3 nominal 10 kohm, 15C taper",
+        "limitation": "Flattened extracted table; visual row verification and angular calibration outstanding. Four resistance fractions only."
+      }
+    ],
+    "source_documents_distributed": false,
+    "hardware_measurement": false
+  },
+  "chart_sha256": "05a0bb389a6f3dcb8167badbdfd7bf5cea2d5dc429e7c3890e7f8e8e57268477",
+  "chart_recipe_sha256": "d4957dfa40cdd23f99537d8b805182fdf8ac5492eeb86d65a20d9b210ac391a8",
+  "documentation_hashes": {
+    "docs/dac-volume.md": "e35f8c5a3b6095cfdd6480982a6a22b02902b6e6fd442e212178808275684806",
+    "docs/dac-volume-sources.json": "c281428b75afba1b0ffd709c29c846918140467a832208ace637d03606e7ed8b"
+  },
+  "packager_sha256": "5e1624ae967a6a2477e910300ea3d0d9c386cf000b6992c3fab3beb4b7ae3547"
+}

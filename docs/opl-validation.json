@@ -1,0 +1,1061 @@
+{
+  "result": "pass",
+  "source_hashes": {
+    "reference/jtcores/modules/jt8051/hdl/jt8051.v": "9df4fc226a51d356f1319de24b0eda6c5cde99fce7a7ca96169a08db1e80f429",
+    "reference/jtcores/modules/jt8051/hdl/jt8051_alu.v": "05902227f8a70957272872e8fc1ebea94abdb5fbd3f523bcb9d75279f290f24e",
+    "reference/jtcores/modules/jt8051/hdl/jt8051_ctrl.v": "2f79a61355728072e670140a59d28e619276e45a0f4648eb843b8b0e6b52a3af",
+    "reference/jtcores/modules/jt8051/hdl/jt8051_periph.v": "e11b5b5591a43bd0ddeb1000614300c337a2250731df86bed620b5556d6850cf",
+    "reference/jtcores/modules/jt8051/hdl/jt8051_regs.v": "6197e2defe920db1104ca653b10c2bae1610ff853050f8154ac4ba7f13e23d21",
+    "reference/jtcores/modules/jt8051/hdl/jt8051_serial.v": "e15b523910eea759cc15d271989e9af6cfdb2842c6b2110902255309119d1869",
+    "rtl/card/sb_card.sv": "1b797ce72fc1de546835ea3988c066a6ec0e9c0f50417ab89dc278eb9f535c30",
+    "rtl/card/sb_card_audio.sv": "e54cd6fb5f5ae1136a7518965f3d36fad148125a0e7655bdc6db66b800164ded",
+    "rtl/card/sb_card_bridge.sv": "4102f508ba8e927b684078c278081efa4d0a295744d09263a39127c739688237",
+    "rtl/card/sb_card_isa.sv": "bbd9cc184c814b59dec2cfe485b054e0be73f74a0652703515d177f4746c5dfc",
+    "rtl/card/sb_card_mcu.sv": "8943f2534823f065ff5244c7b53c2861bf484f8664b1488324c0e3b35842308f",
+    "rtl/card/sb_cms_pair.sv": "ee6f3b41eeb6c133284eb2e0276bc6e4778916ed471c9d0eb271aaed63397523",
+    "rtl/card/sb_gameport.sv": "98c850834130a1a1352e4e43d8125630ba7bab9839a1a6cc4115e2033298289a",
+    "rtl/card/sb_isa_adapter.sv": "d414aada1c805b41f167f7c3495091e0f2f53fbb0bfcf27799c61fc86b782f60",
+    "reference/saa1099/saa1099.sv": "84a9025e1f9409c7ab9794d577b30244b69700e6861ec1ace49dbef846e1a95d",
+    "rtl/mcu/sb_mcu_iram.sv": "c0dc7873b3224cc425c910e48d9367f0591fe57898ac0a41cfc828c61d13e8b5",
+    "rtl/sb_dsp.sv": "274b26a8651ebe1ce605ff5c571618b5ab1cc94e5f5f1550ac54c086f1c1cd07",
+    "rtl/opl/sb_card_opl_isa.sv": "1df2f3bf9c6ed9365625a2a8571737b8eb8d917156f245fe6ab2409751d090e2",
+    "rtl/opl/sb_card_opl_system.sv": "4164a77194da914c70eceb03a7d6b7f641145b5727f7a11f8e87e65d4412e7dc",
+    "rtl/opl/sb_isa_wait_adapter.sv": "a701d22f9657c997aa4b98799efe988f6f028f7a52ce270fe78643b3939f266f",
+    "rtl/opl/sb_opl_request_bridge.sv": "52bcb5b4285f84fd084bc5f20dad5e2aae18eb44380a90703a722c4f4ec43ad1",
+    "tests/sb_opl_bus_tb.sv": "3887202875a331f6ec163db41aa0876c8afb0174434e1c4c2589702ef42a58c5",
+    "tests/sb_opl_peripherals_tb.sv": "e3d999c90af6bb41ac20b697f5fa60a827f76589a65ec0a5c21c0c82fa5dfe2b",
+    "tests/sb_opl_audio_tb.sv": "3b020d24440bbfa77f4ab7b3dda74160473cf1a9393094c52c5e35568647b6ac",
+    "tools/qualify_opl.py": "c2d61c7733fa42ac011750a5130f40fdffceed8e3d8cf0d05a79d69f399d0ded",
+    "tools/opl_context.py": "2f1bc4f9901807d356aa498761dbd10f8429ca3f70a7c59a748c38f40273ba1c",
+    "tools/build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0",
+    "tools/firmware_identity.py": "a4578262f605dbbcdd3c0ffdc56835111134a7ca6e72271555c73ea6bb4a5fa6"
+  },
+  "context": {
+    "context_commit": "79f77377df80c7f696925c84900b86d018a3c4f9",
+    "upstream": "https://github.com/gtaylormb/opl2_fpga",
+    "upstream_commit": "e1abf4b83052be781d74b2e3e4c76bc641d7328e",
+    "pinned_evidence_sha256": "1851c86a3aa5ace3f8dd45ee672e43b28addb701f16e4e88f89a98cdb3a8f041",
+    "existing_stage": "<pcs86>/build/adlib-cyclone-iv-area-r1",
+    "sources": {
+      "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/opl2_pkg.sv": "394c2497056203d912e6992047da5ebed40ee9bacee84959dbd772f640ca80a6",
+      "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/edge_detector.sv": "7988faeaf1af06b79f70f3f35dcda425dd60ae6a8f71e49b054ce177c7c83532",
+      "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/mem_simple_dual_port.sv": "fe41be67c5bdf1d8c138e010d3355d337db302fddf42a6e4317251d85791cf28",
+      "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/mem_simple_dual_port_async_read.sv": "d5a6346e04979f8560cca680ee5648b358a1dd7ca6736a56c19801d1486713d4",
+      "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/mem_single_bank.sv": "e8a70ba17fd0e708ea3b35ae739c64ff970064b79310b921bbadeb8917c9dea7",
+      "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/mem_single_bank_reset.sv": "eda3334f0a8ddcdb2ae6789b29031a2a7abd3074174c78d4e53cd7212664e7c2",
+      "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/pipeline_sr.sv": "2b7d2b87b14644f45b354e2b8137054f85e86aabe1cf535b5036e74465e3af41",
+      "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/calc_envelope_shift.sv": "bdfd06a559181d09d5d44998c014013c24c614eac1417b5cc829fe5a30af3bbd",
+      "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/calc_phase_inc.sv": "8e618a8b80223bb1088837b89312c77caa44090d13a756e7e4912cb3edca75aa",
+      "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/calc_rhythm_phase.sv": "153fba1587ce1bea56d6b5c75cea7f56c71af056c5c979c89b2a3f9f0b13fe1d",
+      "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/envelope_generator.sv": "2e4cd7ac032e5938ee7e71a2022fe59e17592ddd6589a98716a0a23bf5cfcb1f",
+      "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/ksl_add_rom.sv": "e8688919d7c00563ec53302eef84cefa8f13685490c3b81e227f76b1b8f38af6",
+      "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/operator.sv": "1a7fed2671735f2f31c87430aeed31907ba94a022b8c6db3be1c0a5efab9aa95",
+      "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/opl2_exp_lut.sv": "368d149c853e494931141e957d3786ea54a5b46d8291e8783234ae13ccb44291",
+      "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/opl2_log_sine_lut.sv": "5a0304073db431076ddc53864f2038600221a5b1e7110797c503ce6a56a93250",
+      "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/phase_generator.sv": "879b94745195a300be95684815441497ccf9129b5d409197426925d1ba9f0b11",
+      "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/tremolo.sv": "24bad69dabfbcd5178dccda85fe65f6e90de4d0d8c0726a268848bb3841a8caf",
+      "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/vibrato.sv": "493137754f17527af0e9115aae8bfd4043f1d61235a323606f1d4fe80eb10b46",
+      "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/channels.sv": "b87319c5f60b7f368ed332d6a9fcc34bb5fa906810ff8c79f8f8acc0b741fe5d",
+      "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/control_operators.sv": "41bf61e9326e3f10ebad0f1cee1ecfd9d5f52895610c4935215c7312d65acd5d",
+      "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/dac_prep.sv": "12d1b6254404d76b15b0499c1dd5860fd9bc74c6512cdd1e20f2d23784d1907e",
+      "<pcs86>/rtl/audio/pcs86_adlib_timers.sv": "a5623a34c2016f555a08cb098b2d703bf083b92d96c18e42ed785cf07e88c566",
+      "<pcs86>/rtl/audio/cpu_pcs86_adlib_byte.sv": "7889c315a7996897a7f2a6e322fe8da0615b3671e99dc5b8be060bcae00142d7"
+    },
+    "upstream_entries": [
+      {
+        "path": "third_party/opl2_fpga/fpga/modules/top_level/pkg/opl2_pkg.sv",
+        "sha256": "6d733947c3bbc617d1c00a24fcbfbec3ef39a650953d6dfea4d481a4f8cf05d2",
+        "staged": "opl2/opl2_pkg.sv",
+        "staged_sha256": "394c2497056203d912e6992047da5ebed40ee9bacee84959dbd772f640ca80a6",
+        "changes": [
+          [
+            "localparam CLK_FREQ = 12.727e6;",
+            "localparam CLK_FREQ = 28125000;"
+          ],
+          [
+            "localparam DAC_OUTPUT_WIDTH = 24;",
+            "localparam DAC_OUTPUT_WIDTH = 16;"
+          ],
+          [
+            "int'($ceil(CLK_FREQ/DESIRED_SAMPLE_FREQ))",
+            "566"
+          ]
+        ]
+      },
+      {
+        "path": "third_party/opl2_fpga/fpga/modules/misc/src/edge_detector.sv",
+        "sha256": "de1f7b32210f1a17b9b3ae3cb4dc5c3f3f8e92c9f388ca034238787cac709486",
+        "staged": "opl2/edge_detector.sv",
+        "staged_sha256": "7988faeaf1af06b79f70f3f35dcda425dd60ae6a8f71e49b054ce177c7c83532",
+        "changes": []
+      },
+      {
+        "path": "third_party/opl2_fpga/fpga/modules/misc/src/mem_simple_dual_port.sv",
+        "sha256": "4cbb7e5f89835790dbb8fc76d33ec3f0b2389d9f91455501247f055de0810ae6",
+        "staged": "opl2/mem_simple_dual_port.sv",
+        "staged_sha256": "fe41be67c5bdf1d8c138e010d3355d337db302fddf42a6e4317251d85791cf28",
+        "changes": []
+      },
+      {
+        "path": "third_party/opl2_fpga/fpga/modules/misc/src/mem_simple_dual_port_async_read.sv",
+        "sha256": "1f1b2fbb15ebb2204d8ccb4a37c22c4fd10b10bb0b0385be66afe87bbe3806c8",
+        "staged": "opl2/mem_simple_dual_port_async_read.sv",
+        "staged_sha256": "d5a6346e04979f8560cca680ee5648b358a1dd7ca6736a56c19801d1486713d4",
+        "changes": []
+      },
+      {
+        "path": "third_party/opl2_fpga/fpga/modules/misc/src/mem_single_bank.sv",
+        "sha256": "6d1a795ca28d28b59b30937366b917809c251e7e985634cbe1d86cf924ca5ce5",
+        "staged": "opl2/mem_single_bank.sv",
+        "staged_sha256": "e8a70ba17fd0e708ea3b35ae739c64ff970064b79310b921bbadeb8917c9dea7",
+        "changes": [
+          [
+            "implicit generate",
+            "explicit generate/endgenerate for Quartus21.1"
+          ]
+        ]
+      },
+      {
+        "path": "third_party/opl2_fpga/fpga/modules/misc/src/mem_single_bank_reset.sv",
+        "sha256": "844e346965ebe000478face721e68abeee0d3dafc198bc009fcc35880b5f435b",
+        "staged": "opl2/mem_single_bank_reset.sv",
+        "staged_sha256": "eda3334f0a8ddcdb2ae6789b29031a2a7abd3074174c78d4e53cd7212664e7c2",
+        "changes": []
+      },
+      {
+        "path": "third_party/opl2_fpga/fpga/modules/misc/src/pipeline_sr.sv",
+        "sha256": "3f33b90cc967458f3d9e95f2736a856d0e4a2dcfce88a1e55961537cf622043b",
+        "staged": "opl2/pipeline_sr.sv",
+        "staged_sha256": "2b7d2b87b14644f45b354e2b8137054f85e86aabe1cf535b5036e74465e3af41",
+        "changes": []
+      },
+      {
+        "path": "third_party/opl2_fpga/fpga/modules/operator/src/calc_envelope_shift.sv",
+        "sha256": "d8a69bbf7b914f7ccb8fcfccbd2e146d98fd2deabc9d955df29edea90351c020",
+        "staged": "opl2/calc_envelope_shift.sv",
+        "staged_sha256": "bdfd06a559181d09d5d44998c014013c24c614eac1417b5cc829fe5a30af3bbd",
+        "changes": []
+      },
+      {
+        "path": "third_party/opl2_fpga/fpga/modules/operator/src/calc_phase_inc.sv",
+        "sha256": "1b0caaae648bace7f391546465c36b337cb70739c934a6db35843badb1ee6211",
+        "staged": "opl2/calc_phase_inc.sv",
+        "staged_sha256": "8e618a8b80223bb1088837b89312c77caa44090d13a756e7e4912cb3edca75aa",
+        "changes": []
+      },
+      {
+        "path": "third_party/opl2_fpga/fpga/modules/operator/src/calc_rhythm_phase.sv",
+        "sha256": "d268f4a6f9601680b472ac059559d4bbb1456e28d7f59c6c012411e1917e690a",
+        "staged": "opl2/calc_rhythm_phase.sv",
+        "staged_sha256": "153fba1587ce1bea56d6b5c75cea7f56c71af056c5c979c89b2a3f9f0b13fe1d",
+        "changes": []
+      },
+      {
+        "path": "third_party/opl2_fpga/fpga/modules/operator/src/envelope_generator.sv",
+        "sha256": "74bcc65b3daaac49e8cd9cf28f6ea99b270f26969549814c989c2b74b17086ad",
+        "staged": "opl2/envelope_generator.sv",
+        "staged_sha256": "2e4cd7ac032e5938ee7e71a2022fe59e17592ddd6589a98716a0a23bf5cfcb1f",
+        "changes": [
+          [
+            "state_mem",
+            "clear internal state memory on soft reset/disable"
+          ],
+          [
+            "env_int_mem",
+            "clear internal state memory on soft reset/disable"
+          ],
+          [
+            "requested_rate_p0",
+            "defined default for invalid state; remove inferred latch"
+          ]
+        ]
+      },
+      {
+        "path": "third_party/opl2_fpga/fpga/modules/operator/src/ksl_add_rom.sv",
+        "sha256": "83819b03473a0303dd27f438c229481ae9ebf3b748b1da91ac4c2496a4785ecd",
+        "staged": "opl2/ksl_add_rom.sv",
+        "staged_sha256": "e8688919d7c00563ec53302eef84cefa8f13685490c3b81e227f76b1b8f38af6",
+        "changes": []
+      },
+      {
+        "path": "third_party/opl2_fpga/fpga/modules/operator/src/operator.sv",
+        "sha256": "106f323022854bdf53d53f5b0ee72cd52ac5460b2905b58506be54ca9d57b701",
+        "staged": "opl2/operator.sv",
+        "staged_sha256": "1a7fed2671735f2f31c87430aeed31907ba94a022b8c6db3be1c0a5efab9aa95",
+        "changes": [
+          [
+            "feedback_mem",
+            "clear internal state memory on soft reset/disable"
+          ]
+        ]
+      },
+      {
+        "path": "third_party/opl2_fpga/fpga/modules/operator/src/opl2_exp_lut.sv",
+        "sha256": "6b1c60db711098ea220d8d7cea5b9201eb18c6289d8036a32176ba3de5bad219",
+        "staged": "opl2/opl2_exp_lut.sv",
+        "staged_sha256": "368d149c853e494931141e957d3786ea54a5b46d8291e8783234ae13ccb44291",
+        "changes": []
+      },
+      {
+        "path": "third_party/opl2_fpga/fpga/modules/operator/src/opl2_log_sine_lut.sv",
+        "sha256": "63e0761c686e36bf8d7d423537765ae55f62c4735840dcace116a5c0e3aace7b",
+        "staged": "opl2/opl2_log_sine_lut.sv",
+        "staged_sha256": "5a0304073db431076ddc53864f2038600221a5b1e7110797c503ce6a56a93250",
+        "changes": []
+      },
+      {
+        "path": "third_party/opl2_fpga/fpga/modules/operator/src/phase_generator.sv",
+        "sha256": "fd879476c016e76a1fa8a9041e31293aa25c1c5f06e79177707fce9e22f268de",
+        "staged": "opl2/phase_generator.sv",
+        "staged_sha256": "879b94745195a300be95684815441497ccf9129b5d409197426925d1ba9f0b11",
+        "changes": [
+          [
+            "phase memory reset",
+            "reset routed from parent operator"
+          ],
+          [
+            "phase_acc_mem",
+            "clear internal state memory on soft reset/disable"
+          ]
+        ]
+      },
+      {
+        "path": "third_party/opl2_fpga/fpga/modules/operator/src/tremolo.sv",
+        "sha256": "c8e6419278a98aa6fecaba1c5e6c964b3f8f3f155894f7aa5c493eb074bef9b2",
+        "staged": "opl2/tremolo.sv",
+        "staged_sha256": "24bad69dabfbcd5178dccda85fe65f6e90de4d0d8c0726a268848bb3841a8caf",
+        "changes": []
+      },
+      {
+        "path": "third_party/opl2_fpga/fpga/modules/operator/src/vibrato.sv",
+        "sha256": "b4176f6dc5da86d721ab5933c65d2687eee01c64d4edc107c6485ebd05f827d9",
+        "staged": "opl2/vibrato.sv",
+        "staged_sha256": "493137754f17527af0e9115aae8bfd4043f1d61235a323606f1d4fe80eb10b46",
+        "changes": []
+      },
+      {
+        "path": "third_party/opl2_fpga/fpga/modules/channels/src/channels.sv",
+        "sha256": "1261154a0e4c3611a7b92fdb13f8d8632a86165530f05addbf2bd172a8378b92",
+        "staged": "opl2/channels.sv",
+        "staged_sha256": "b87319c5f60b7f368ed332d6a9fcc34bb5fa906810ff8c79f8f8acc0b741fe5d",
+        "changes": [
+          [
+            "operator_out_mem",
+            "clear internal state memory on soft reset/disable"
+          ]
+        ]
+      },
+      {
+        "path": "third_party/opl2_fpga/fpga/modules/channels/src/control_operators.sv",
+        "sha256": "8eb882578e80d7bc343b79c6304d8db93ed6087a5cde6be8458a9ceec3c891a5",
+        "staged": "opl2/control_operators.sv",
+        "staged_sha256": "41bf61e9326e3f10ebad0f1cee1ecfd9d5f52895610c4935215c7312d65acd5d",
+        "changes": [
+          [
+            "register01[5]",
+            "waveform-select gate per YM3812 register description"
+          ]
+        ]
+      },
+      {
+        "path": "third_party/opl2_fpga/fpga/modules/channels/src/dac_prep.sv",
+        "sha256": "897f000f1328445688a30586c0aab9ff3128a8afe9ccad67acc6a6e9bebacf8f",
+        "staged": "opl2/dac_prep.sv",
+        "staged_sha256": "12d1b6254404d76b15b0499c1dd5860fd9bc74c6512cdd1e20f2d23784d1907e",
+        "changes": []
+      }
+    ],
+    "licenses": [
+      "LGPL-3.0-or-later synthesis source",
+      "GPL-3.0-or-later existing bus and timers"
+    ],
+    "mode": "existing files read-only; no staging, copying, patching or external build writes"
+  },
+  "bus_only": false,
+  "bus_summary": "PASS OPL BUS checks=1097 accepted=35",
+  "runs": [
+    {
+      "profile": "creative",
+      "clock_hz": 50000000,
+      "result": "pass",
+      "firmware_file_sha256": "993ff1e228433339b7f239cd8d147dfa9a258f73e4167bd6b9d3cf70a4693635",
+      "trace_sha256": "8cf14567ae2d70c95148a2ab47c00d66a5c9ab4372c20a4afc660a82d557feff",
+      "analysis": {
+        "samples": 4096,
+        "minimum": -8206,
+        "maximum": 8202,
+        "spectral_peak_hz": 440,
+        "sample_rate_hz": 49715.90277777778,
+        "cycle_intervals": [
+          1005,
+          1006
+        ]
+      },
+      "summary": "PASS OPL AUDIO minor=2 clock=50000000 samples=4096 nonzero=4096 max_wait=258 checks=990762"
+    },
+    {
+      "profile": "anchor",
+      "clock_hz": 50000000,
+      "result": "pass",
+      "firmware_file_sha256": "2174ce7def44c6db44f81855e4332d05fb635b6ec55c1bad2ac688ce532ef29d",
+      "trace_sha256": "a7f27dd348620e99bbed4b94465471c691795ba056a8f8cf0404c32747202c8c",
+      "analysis": {
+        "samples": 4096,
+        "minimum": -8206,
+        "maximum": 8202,
+        "spectral_peak_hz": 440,
+        "sample_rate_hz": 49715.90277777778,
+        "cycle_intervals": [
+          1005,
+          1006
+        ]
+      },
+      "summary": "PASS OPL AUDIO minor=1 clock=50000000 samples=4096 nonzero=4096 max_wait=258 checks=1013787"
+    },
+    {
+      "profile": "creative",
+      "clock_hz": 28125000,
+      "result": "pass",
+      "firmware_file_sha256": "993ff1e228433339b7f239cd8d147dfa9a258f73e4167bd6b9d3cf70a4693635",
+      "trace_sha256": "5012a45723f5e7521873a5386ba83ca52fa9d4665caffc4d6d3c8e12b84e8a7f",
+      "analysis": {
+        "samples": 4096,
+        "minimum": -8206,
+        "maximum": 8202,
+        "spectral_peak_hz": 440,
+        "sample_rate_hz": 49715.90277777778,
+        "cycle_intervals": [
+          565,
+          566
+        ]
+      },
+      "summary": "PASS OPL AUDIO minor=2 clock=28125000 samples=4096 nonzero=4096 max_wait=258 checks=561024"
+    },
+    {
+      "profile": "anchor",
+      "clock_hz": 28125000,
+      "result": "pass",
+      "firmware_file_sha256": "2174ce7def44c6db44f81855e4332d05fb635b6ec55c1bad2ac688ce532ef29d",
+      "trace_sha256": "2cdf03885d9200b5e84efc39fc85ee9a6d78713849584a2ef50ce371b4dd4a31",
+      "analysis": {
+        "samples": 4096,
+        "minimum": -8206,
+        "maximum": 8202,
+        "spectral_peak_hz": 440,
+        "sample_rate_hz": 49715.90277777778,
+        "cycle_intervals": [
+          565,
+          566
+        ]
+      },
+      "summary": "PASS OPL AUDIO minor=1 clock=28125000 samples=4096 nonzero=4096 max_wait=258 checks=573975"
+    }
+  ],
+  "peripherals": [
+    {
+      "profile": "creative",
+      "clock_hz": 50000000,
+      "result": "pass",
+      "trace_sha256": "3c8dde872af0f7334c28f4e4400eb651f8e80a4a92f2e4c51df0fc27f57b24ef",
+      "firmware_file_sha256": "993ff1e228433339b7f239cd8d147dfa9a258f73e4167bd6b9d3cf70a4693635",
+      "summary": "PASS OPL PERIPHERALS minor=2 clock=50000000 checks=860355 capture_dma=273 midi_tx=5 midi_rx=17"
+    },
+    {
+      "profile": "anchor",
+      "clock_hz": 50000000,
+      "result": "pass",
+      "trace_sha256": "6ba5f0a02e56b831bbf205084aee749223a38baee51479ce69eb0167c3f2e713",
+      "firmware_file_sha256": "2174ce7def44c6db44f81855e4332d05fb635b6ec55c1bad2ac688ce532ef29d",
+      "summary": "PASS OPL PERIPHERALS minor=1 clock=50000000 checks=783330 capture_dma=273 midi_tx=5 midi_rx=17"
+    }
+  ],
+  "negative_controls": [
+    {
+      "name": "alias",
+      "result": "rejected",
+      "assertion": "remapped request metadata held",
+      "mutant_sha256": "10fbe7399c7475e1a5b67303a8a58410aa0cf733a7b0e825aa600ba059ee3c56"
+    },
+    {
+      "name": "ready",
+      "result": "rejected",
+      "assertion": "OPL cycle waits before first response",
+      "mutant_sha256": "84310f9f337895d51b5164e020249c3f2cf456ab1044456e404bdf0eb44b1fde"
+    },
+    {
+      "name": "silence",
+      "result": "rejected",
+      "assertion": "existing OPL2 synthesizer produces actual PCM",
+      "mutant_sha256": "2273a2d0f8922a3aeaf0ec4ac2c9b72ec8a41739f8da1467c8a9aa03f14df376"
+    }
+  ],
+  "board_test": false,
+  "external_sources_copied": false,
+  "area": {
+    "cv": {
+      "logic": 4404,
+      "unit": "estimated ALM",
+      "registers": 3066,
+      "manifest": {
+        "sources": {
+          "reference/jtcores/modules/jt8051/hdl/jt8051.v": "9df4fc226a51d356f1319de24b0eda6c5cde99fce7a7ca96169a08db1e80f429",
+          "reference/jtcores/modules/jt8051/hdl/jt8051_alu.v": "05902227f8a70957272872e8fc1ebea94abdb5fbd3f523bcb9d75279f290f24e",
+          "reference/jtcores/modules/jt8051/hdl/jt8051_ctrl.v": "2f79a61355728072e670140a59d28e619276e45a0f4648eb843b8b0e6b52a3af",
+          "reference/jtcores/modules/jt8051/hdl/jt8051_periph.v": "e11b5b5591a43bd0ddeb1000614300c337a2250731df86bed620b5556d6850cf",
+          "reference/jtcores/modules/jt8051/hdl/jt8051_regs.v": "6197e2defe920db1104ca653b10c2bae1610ff853050f8154ac4ba7f13e23d21",
+          "reference/jtcores/modules/jt8051/hdl/jt8051_serial.v": "e15b523910eea759cc15d271989e9af6cfdb2842c6b2110902255309119d1869",
+          "rtl/card/sb_card.sv": "1b797ce72fc1de546835ea3988c066a6ec0e9c0f50417ab89dc278eb9f535c30",
+          "rtl/card/sb_card_audio.sv": "e54cd6fb5f5ae1136a7518965f3d36fad148125a0e7655bdc6db66b800164ded",
+          "rtl/card/sb_card_bridge.sv": "4102f508ba8e927b684078c278081efa4d0a295744d09263a39127c739688237",
+          "rtl/card/sb_card_isa.sv": "bbd9cc184c814b59dec2cfe485b054e0be73f74a0652703515d177f4746c5dfc",
+          "rtl/card/sb_card_mcu.sv": "8943f2534823f065ff5244c7b53c2861bf484f8664b1488324c0e3b35842308f",
+          "rtl/card/sb_cms_pair.sv": "ee6f3b41eeb6c133284eb2e0276bc6e4778916ed471c9d0eb271aaed63397523",
+          "rtl/card/sb_gameport.sv": "98c850834130a1a1352e4e43d8125630ba7bab9839a1a6cc4115e2033298289a",
+          "rtl/card/sb_isa_adapter.sv": "d414aada1c805b41f167f7c3495091e0f2f53fbb0bfcf27799c61fc86b782f60",
+          "rtl/opl/sb_card_opl_isa.sv": "1df2f3bf9c6ed9365625a2a8571737b8eb8d917156f245fe6ab2409751d090e2",
+          "rtl/opl/sb_card_opl_system.sv": "4164a77194da914c70eceb03a7d6b7f641145b5727f7a11f8e87e65d4412e7dc",
+          "rtl/opl/sb_isa_wait_adapter.sv": "a701d22f9657c997aa4b98799efe988f6f028f7a52ce270fe78643b3939f266f",
+          "rtl/opl/sb_opl_request_bridge.sv": "52bcb5b4285f84fd084bc5f20dad5e2aae18eb44380a90703a722c4f4ec43ad1",
+          "reference/saa1099/saa1099.sv": "84a9025e1f9409c7ab9794d577b30244b69700e6861ec1ace49dbef846e1a95d",
+          "rtl/mcu/sb_mcu_iram.sv": "c0dc7873b3224cc425c910e48d9367f0591fe57898ac0a41cfc828c61d13e8b5",
+          "rtl/sb_dsp.sv": "274b26a8651ebe1ce605ff5c571618b5ab1cc94e5f5f1550ac54c086f1c1cd07",
+          "synth/opl_area.tcl": "23bd48e353cebb9073337f1240024ed05a12ca325a4edb3d4edddcb43edbcb69",
+          "tools/synthesize_opl.py": "fe1ef6936c93eeb3f3f9631f91291b5ed883971d96274bbde12f30420ad99979",
+          "tools/opl_context.py": "2f1bc4f9901807d356aa498761dbd10f8429ca3f70a7c59a748c38f40273ba1c"
+        },
+        "context": {
+          "context_commit": "79f77377df80c7f696925c84900b86d018a3c4f9",
+          "upstream": "https://github.com/gtaylormb/opl2_fpga",
+          "upstream_commit": "e1abf4b83052be781d74b2e3e4c76bc641d7328e",
+          "pinned_evidence_sha256": "1851c86a3aa5ace3f8dd45ee672e43b28addb701f16e4e88f89a98cdb3a8f041",
+          "existing_stage": "<pcs86>/build/adlib-cyclone-iv-area-r1",
+          "sources": {
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/opl2_pkg.sv": "394c2497056203d912e6992047da5ebed40ee9bacee84959dbd772f640ca80a6",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/edge_detector.sv": "7988faeaf1af06b79f70f3f35dcda425dd60ae6a8f71e49b054ce177c7c83532",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/mem_simple_dual_port.sv": "fe41be67c5bdf1d8c138e010d3355d337db302fddf42a6e4317251d85791cf28",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/mem_simple_dual_port_async_read.sv": "d5a6346e04979f8560cca680ee5648b358a1dd7ca6736a56c19801d1486713d4",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/mem_single_bank.sv": "e8a70ba17fd0e708ea3b35ae739c64ff970064b79310b921bbadeb8917c9dea7",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/mem_single_bank_reset.sv": "eda3334f0a8ddcdb2ae6789b29031a2a7abd3074174c78d4e53cd7212664e7c2",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/pipeline_sr.sv": "2b7d2b87b14644f45b354e2b8137054f85e86aabe1cf535b5036e74465e3af41",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/calc_envelope_shift.sv": "bdfd06a559181d09d5d44998c014013c24c614eac1417b5cc829fe5a30af3bbd",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/calc_phase_inc.sv": "8e618a8b80223bb1088837b89312c77caa44090d13a756e7e4912cb3edca75aa",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/calc_rhythm_phase.sv": "153fba1587ce1bea56d6b5c75cea7f56c71af056c5c979c89b2a3f9f0b13fe1d",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/envelope_generator.sv": "2e4cd7ac032e5938ee7e71a2022fe59e17592ddd6589a98716a0a23bf5cfcb1f",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/ksl_add_rom.sv": "e8688919d7c00563ec53302eef84cefa8f13685490c3b81e227f76b1b8f38af6",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/operator.sv": "1a7fed2671735f2f31c87430aeed31907ba94a022b8c6db3be1c0a5efab9aa95",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/opl2_exp_lut.sv": "368d149c853e494931141e957d3786ea54a5b46d8291e8783234ae13ccb44291",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/opl2_log_sine_lut.sv": "5a0304073db431076ddc53864f2038600221a5b1e7110797c503ce6a56a93250",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/phase_generator.sv": "879b94745195a300be95684815441497ccf9129b5d409197426925d1ba9f0b11",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/tremolo.sv": "24bad69dabfbcd5178dccda85fe65f6e90de4d0d8c0726a268848bb3841a8caf",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/vibrato.sv": "493137754f17527af0e9115aae8bfd4043f1d61235a323606f1d4fe80eb10b46",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/channels.sv": "b87319c5f60b7f368ed332d6a9fcc34bb5fa906810ff8c79f8f8acc0b741fe5d",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/control_operators.sv": "41bf61e9326e3f10ebad0f1cee1ecfd9d5f52895610c4935215c7312d65acd5d",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/dac_prep.sv": "12d1b6254404d76b15b0499c1dd5860fd9bc74c6512cdd1e20f2d23784d1907e",
+            "<pcs86>/rtl/audio/pcs86_adlib_timers.sv": "a5623a34c2016f555a08cb098b2d703bf083b92d96c18e42ed785cf07e88c566",
+            "<pcs86>/rtl/audio/cpu_pcs86_adlib_byte.sv": "7889c315a7996897a7f2a6e322fe8da0615b3671e99dc5b8be060bcae00142d7"
+          },
+          "upstream_entries": [
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/top_level/pkg/opl2_pkg.sv",
+              "sha256": "6d733947c3bbc617d1c00a24fcbfbec3ef39a650953d6dfea4d481a4f8cf05d2",
+              "staged": "opl2/opl2_pkg.sv",
+              "staged_sha256": "394c2497056203d912e6992047da5ebed40ee9bacee84959dbd772f640ca80a6",
+              "changes": [
+                [
+                  "localparam CLK_FREQ = 12.727e6;",
+                  "localparam CLK_FREQ = 28125000;"
+                ],
+                [
+                  "localparam DAC_OUTPUT_WIDTH = 24;",
+                  "localparam DAC_OUTPUT_WIDTH = 16;"
+                ],
+                [
+                  "int'($ceil(CLK_FREQ/DESIRED_SAMPLE_FREQ))",
+                  "566"
+                ]
+              ]
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/misc/src/edge_detector.sv",
+              "sha256": "de1f7b32210f1a17b9b3ae3cb4dc5c3f3f8e92c9f388ca034238787cac709486",
+              "staged": "opl2/edge_detector.sv",
+              "staged_sha256": "7988faeaf1af06b79f70f3f35dcda425dd60ae6a8f71e49b054ce177c7c83532",
+              "changes": []
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/misc/src/mem_simple_dual_port.sv",
+              "sha256": "4cbb7e5f89835790dbb8fc76d33ec3f0b2389d9f91455501247f055de0810ae6",
+              "staged": "opl2/mem_simple_dual_port.sv",
+              "staged_sha256": "fe41be67c5bdf1d8c138e010d3355d337db302fddf42a6e4317251d85791cf28",
+              "changes": []
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/misc/src/mem_simple_dual_port_async_read.sv",
+              "sha256": "1f1b2fbb15ebb2204d8ccb4a37c22c4fd10b10bb0b0385be66afe87bbe3806c8",
+              "staged": "opl2/mem_simple_dual_port_async_read.sv",
+              "staged_sha256": "d5a6346e04979f8560cca680ee5648b358a1dd7ca6736a56c19801d1486713d4",
+              "changes": []
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/misc/src/mem_single_bank.sv",
+              "sha256": "6d1a795ca28d28b59b30937366b917809c251e7e985634cbe1d86cf924ca5ce5",
+              "staged": "opl2/mem_single_bank.sv",
+              "staged_sha256": "e8a70ba17fd0e708ea3b35ae739c64ff970064b79310b921bbadeb8917c9dea7",
+              "changes": [
+                [
+                  "implicit generate",
+                  "explicit generate/endgenerate for Quartus21.1"
+                ]
+              ]
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/misc/src/mem_single_bank_reset.sv",
+              "sha256": "844e346965ebe000478face721e68abeee0d3dafc198bc009fcc35880b5f435b",
+              "staged": "opl2/mem_single_bank_reset.sv",
+              "staged_sha256": "eda3334f0a8ddcdb2ae6789b29031a2a7abd3074174c78d4e53cd7212664e7c2",
+              "changes": []
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/misc/src/pipeline_sr.sv",
+              "sha256": "3f33b90cc967458f3d9e95f2736a856d0e4a2dcfce88a1e55961537cf622043b",
+              "staged": "opl2/pipeline_sr.sv",
+              "staged_sha256": "2b7d2b87b14644f45b354e2b8137054f85e86aabe1cf535b5036e74465e3af41",
+              "changes": []
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/operator/src/calc_envelope_shift.sv",
+              "sha256": "d8a69bbf7b914f7ccb8fcfccbd2e146d98fd2deabc9d955df29edea90351c020",
+              "staged": "opl2/calc_envelope_shift.sv",
+              "staged_sha256": "bdfd06a559181d09d5d44998c014013c24c614eac1417b5cc829fe5a30af3bbd",
+              "changes": []
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/operator/src/calc_phase_inc.sv",
+              "sha256": "1b0caaae648bace7f391546465c36b337cb70739c934a6db35843badb1ee6211",
+              "staged": "opl2/calc_phase_inc.sv",
+              "staged_sha256": "8e618a8b80223bb1088837b89312c77caa44090d13a756e7e4912cb3edca75aa",
+              "changes": []
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/operator/src/calc_rhythm_phase.sv",
+              "sha256": "d268f4a6f9601680b472ac059559d4bbb1456e28d7f59c6c012411e1917e690a",
+              "staged": "opl2/calc_rhythm_phase.sv",
+              "staged_sha256": "153fba1587ce1bea56d6b5c75cea7f56c71af056c5c979c89b2a3f9f0b13fe1d",
+              "changes": []
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/operator/src/envelope_generator.sv",
+              "sha256": "74bcc65b3daaac49e8cd9cf28f6ea99b270f26969549814c989c2b74b17086ad",
+              "staged": "opl2/envelope_generator.sv",
+              "staged_sha256": "2e4cd7ac032e5938ee7e71a2022fe59e17592ddd6589a98716a0a23bf5cfcb1f",
+              "changes": [
+                [
+                  "state_mem",
+                  "clear internal state memory on soft reset/disable"
+                ],
+                [
+                  "env_int_mem",
+                  "clear internal state memory on soft reset/disable"
+                ],
+                [
+                  "requested_rate_p0",
+                  "defined default for invalid state; remove inferred latch"
+                ]
+              ]
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/operator/src/ksl_add_rom.sv",
+              "sha256": "83819b03473a0303dd27f438c229481ae9ebf3b748b1da91ac4c2496a4785ecd",
+              "staged": "opl2/ksl_add_rom.sv",
+              "staged_sha256": "e8688919d7c00563ec53302eef84cefa8f13685490c3b81e227f76b1b8f38af6",
+              "changes": []
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/operator/src/operator.sv",
+              "sha256": "106f323022854bdf53d53f5b0ee72cd52ac5460b2905b58506be54ca9d57b701",
+              "staged": "opl2/operator.sv",
+              "staged_sha256": "1a7fed2671735f2f31c87430aeed31907ba94a022b8c6db3be1c0a5efab9aa95",
+              "changes": [
+                [
+                  "feedback_mem",
+                  "clear internal state memory on soft reset/disable"
+                ]
+              ]
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/operator/src/opl2_exp_lut.sv",
+              "sha256": "6b1c60db711098ea220d8d7cea5b9201eb18c6289d8036a32176ba3de5bad219",
+              "staged": "opl2/opl2_exp_lut.sv",
+              "staged_sha256": "368d149c853e494931141e957d3786ea54a5b46d8291e8783234ae13ccb44291",
+              "changes": []
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/operator/src/opl2_log_sine_lut.sv",
+              "sha256": "63e0761c686e36bf8d7d423537765ae55f62c4735840dcace116a5c0e3aace7b",
+              "staged": "opl2/opl2_log_sine_lut.sv",
+              "staged_sha256": "5a0304073db431076ddc53864f2038600221a5b1e7110797c503ce6a56a93250",
+              "changes": []
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/operator/src/phase_generator.sv",
+              "sha256": "fd879476c016e76a1fa8a9041e31293aa25c1c5f06e79177707fce9e22f268de",
+              "staged": "opl2/phase_generator.sv",
+              "staged_sha256": "879b94745195a300be95684815441497ccf9129b5d409197426925d1ba9f0b11",
+              "changes": [
+                [
+                  "phase memory reset",
+                  "reset routed from parent operator"
+                ],
+                [
+                  "phase_acc_mem",
+                  "clear internal state memory on soft reset/disable"
+                ]
+              ]
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/operator/src/tremolo.sv",
+              "sha256": "c8e6419278a98aa6fecaba1c5e6c964b3f8f3f155894f7aa5c493eb074bef9b2",
+              "staged": "opl2/tremolo.sv",
+              "staged_sha256": "24bad69dabfbcd5178dccda85fe65f6e90de4d0d8c0726a268848bb3841a8caf",
+              "changes": []
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/operator/src/vibrato.sv",
+              "sha256": "b4176f6dc5da86d721ab5933c65d2687eee01c64d4edc107c6485ebd05f827d9",
+              "staged": "opl2/vibrato.sv",
+              "staged_sha256": "493137754f17527af0e9115aae8bfd4043f1d61235a323606f1d4fe80eb10b46",
+              "changes": []
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/channels/src/channels.sv",
+              "sha256": "1261154a0e4c3611a7b92fdb13f8d8632a86165530f05addbf2bd172a8378b92",
+              "staged": "opl2/channels.sv",
+              "staged_sha256": "b87319c5f60b7f368ed332d6a9fcc34bb5fa906810ff8c79f8f8acc0b741fe5d",
+              "changes": [
+                [
+                  "operator_out_mem",
+                  "clear internal state memory on soft reset/disable"
+                ]
+              ]
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/channels/src/control_operators.sv",
+              "sha256": "8eb882578e80d7bc343b79c6304d8db93ed6087a5cde6be8458a9ceec3c891a5",
+              "staged": "opl2/control_operators.sv",
+              "staged_sha256": "41bf61e9326e3f10ebad0f1cee1ecfd9d5f52895610c4935215c7312d65acd5d",
+              "changes": [
+                [
+                  "register01[5]",
+                  "waveform-select gate per YM3812 register description"
+                ]
+              ]
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/channels/src/dac_prep.sv",
+              "sha256": "897f000f1328445688a30586c0aab9ff3128a8afe9ccad67acc6a6e9bebacf8f",
+              "staged": "opl2/dac_prep.sv",
+              "staged_sha256": "12d1b6254404d76b15b0499c1dd5860fd9bc74c6512cdd1e20f2d23784d1907e",
+              "changes": []
+            }
+          ],
+          "licenses": [
+            "LGPL-3.0-or-later synthesis source",
+            "GPL-3.0-or-later existing bus and timers"
+          ],
+          "mode": "existing files read-only; no staging, copying, patching or external build writes"
+        },
+        "generated": {
+          "jt8051.vh": "cd4d7bc8b5024eec1fb121168143ea1e93aad72bc41d25215e1da8d997d30e08",
+          "jt8051_param.vh": "f70d3e42c85f54cb4623d0001459df6cea8178203dcf78f400759fa7c0d7ec56",
+          "jt8051.uc": "0dfcd34958469026ea0ab7bf19cb96000be32605b0cdaa187a93dd57422ea4df"
+        },
+        "top": "sb_card_opl_system",
+        "external_program_rom": true,
+        "firmware_used": false,
+        "opl_and_cms_included": true,
+        "state_banks_in_logic": [],
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "external_sources_copied": false
+      }
+    },
+    "civ": {
+      "logic": 14144,
+      "unit": "LE",
+      "registers": 4966,
+      "manifest": {
+        "sources": {
+          "reference/jtcores/modules/jt8051/hdl/jt8051.v": "9df4fc226a51d356f1319de24b0eda6c5cde99fce7a7ca96169a08db1e80f429",
+          "reference/jtcores/modules/jt8051/hdl/jt8051_alu.v": "05902227f8a70957272872e8fc1ebea94abdb5fbd3f523bcb9d75279f290f24e",
+          "reference/jtcores/modules/jt8051/hdl/jt8051_ctrl.v": "2f79a61355728072e670140a59d28e619276e45a0f4648eb843b8b0e6b52a3af",
+          "reference/jtcores/modules/jt8051/hdl/jt8051_periph.v": "e11b5b5591a43bd0ddeb1000614300c337a2250731df86bed620b5556d6850cf",
+          "reference/jtcores/modules/jt8051/hdl/jt8051_regs.v": "6197e2defe920db1104ca653b10c2bae1610ff853050f8154ac4ba7f13e23d21",
+          "reference/jtcores/modules/jt8051/hdl/jt8051_serial.v": "e15b523910eea759cc15d271989e9af6cfdb2842c6b2110902255309119d1869",
+          "rtl/card/sb_card.sv": "1b797ce72fc1de546835ea3988c066a6ec0e9c0f50417ab89dc278eb9f535c30",
+          "rtl/card/sb_card_audio.sv": "e54cd6fb5f5ae1136a7518965f3d36fad148125a0e7655bdc6db66b800164ded",
+          "rtl/card/sb_card_bridge.sv": "4102f508ba8e927b684078c278081efa4d0a295744d09263a39127c739688237",
+          "rtl/card/sb_card_isa.sv": "bbd9cc184c814b59dec2cfe485b054e0be73f74a0652703515d177f4746c5dfc",
+          "rtl/card/sb_card_mcu.sv": "8943f2534823f065ff5244c7b53c2861bf484f8664b1488324c0e3b35842308f",
+          "rtl/card/sb_cms_pair.sv": "ee6f3b41eeb6c133284eb2e0276bc6e4778916ed471c9d0eb271aaed63397523",
+          "rtl/card/sb_gameport.sv": "98c850834130a1a1352e4e43d8125630ba7bab9839a1a6cc4115e2033298289a",
+          "rtl/card/sb_isa_adapter.sv": "d414aada1c805b41f167f7c3495091e0f2f53fbb0bfcf27799c61fc86b782f60",
+          "rtl/opl/sb_card_opl_isa.sv": "1df2f3bf9c6ed9365625a2a8571737b8eb8d917156f245fe6ab2409751d090e2",
+          "rtl/opl/sb_card_opl_system.sv": "4164a77194da914c70eceb03a7d6b7f641145b5727f7a11f8e87e65d4412e7dc",
+          "rtl/opl/sb_isa_wait_adapter.sv": "a701d22f9657c997aa4b98799efe988f6f028f7a52ce270fe78643b3939f266f",
+          "rtl/opl/sb_opl_request_bridge.sv": "52bcb5b4285f84fd084bc5f20dad5e2aae18eb44380a90703a722c4f4ec43ad1",
+          "reference/saa1099/saa1099.sv": "84a9025e1f9409c7ab9794d577b30244b69700e6861ec1ace49dbef846e1a95d",
+          "rtl/mcu/sb_mcu_iram.sv": "c0dc7873b3224cc425c910e48d9367f0591fe57898ac0a41cfc828c61d13e8b5",
+          "rtl/sb_dsp.sv": "274b26a8651ebe1ce605ff5c571618b5ab1cc94e5f5f1550ac54c086f1c1cd07",
+          "synth/opl_area.tcl": "23bd48e353cebb9073337f1240024ed05a12ca325a4edb3d4edddcb43edbcb69",
+          "tools/synthesize_opl.py": "fe1ef6936c93eeb3f3f9631f91291b5ed883971d96274bbde12f30420ad99979",
+          "tools/opl_context.py": "2f1bc4f9901807d356aa498761dbd10f8429ca3f70a7c59a748c38f40273ba1c"
+        },
+        "context": {
+          "context_commit": "79f77377df80c7f696925c84900b86d018a3c4f9",
+          "upstream": "https://github.com/gtaylormb/opl2_fpga",
+          "upstream_commit": "e1abf4b83052be781d74b2e3e4c76bc641d7328e",
+          "pinned_evidence_sha256": "1851c86a3aa5ace3f8dd45ee672e43b28addb701f16e4e88f89a98cdb3a8f041",
+          "existing_stage": "<pcs86>/build/adlib-cyclone-iv-area-r1",
+          "sources": {
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/opl2_pkg.sv": "394c2497056203d912e6992047da5ebed40ee9bacee84959dbd772f640ca80a6",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/edge_detector.sv": "7988faeaf1af06b79f70f3f35dcda425dd60ae6a8f71e49b054ce177c7c83532",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/mem_simple_dual_port.sv": "fe41be67c5bdf1d8c138e010d3355d337db302fddf42a6e4317251d85791cf28",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/mem_simple_dual_port_async_read.sv": "d5a6346e04979f8560cca680ee5648b358a1dd7ca6736a56c19801d1486713d4",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/mem_single_bank.sv": "e8a70ba17fd0e708ea3b35ae739c64ff970064b79310b921bbadeb8917c9dea7",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/mem_single_bank_reset.sv": "eda3334f0a8ddcdb2ae6789b29031a2a7abd3074174c78d4e53cd7212664e7c2",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/pipeline_sr.sv": "2b7d2b87b14644f45b354e2b8137054f85e86aabe1cf535b5036e74465e3af41",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/calc_envelope_shift.sv": "bdfd06a559181d09d5d44998c014013c24c614eac1417b5cc829fe5a30af3bbd",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/calc_phase_inc.sv": "8e618a8b80223bb1088837b89312c77caa44090d13a756e7e4912cb3edca75aa",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/calc_rhythm_phase.sv": "153fba1587ce1bea56d6b5c75cea7f56c71af056c5c979c89b2a3f9f0b13fe1d",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/envelope_generator.sv": "2e4cd7ac032e5938ee7e71a2022fe59e17592ddd6589a98716a0a23bf5cfcb1f",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/ksl_add_rom.sv": "e8688919d7c00563ec53302eef84cefa8f13685490c3b81e227f76b1b8f38af6",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/operator.sv": "1a7fed2671735f2f31c87430aeed31907ba94a022b8c6db3be1c0a5efab9aa95",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/opl2_exp_lut.sv": "368d149c853e494931141e957d3786ea54a5b46d8291e8783234ae13ccb44291",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/opl2_log_sine_lut.sv": "5a0304073db431076ddc53864f2038600221a5b1e7110797c503ce6a56a93250",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/phase_generator.sv": "879b94745195a300be95684815441497ccf9129b5d409197426925d1ba9f0b11",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/tremolo.sv": "24bad69dabfbcd5178dccda85fe65f6e90de4d0d8c0726a268848bb3841a8caf",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/vibrato.sv": "493137754f17527af0e9115aae8bfd4043f1d61235a323606f1d4fe80eb10b46",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/channels.sv": "b87319c5f60b7f368ed332d6a9fcc34bb5fa906810ff8c79f8f8acc0b741fe5d",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/control_operators.sv": "41bf61e9326e3f10ebad0f1cee1ecfd9d5f52895610c4935215c7312d65acd5d",
+            "<pcs86>/build/adlib-cyclone-iv-area-r1/opl2/dac_prep.sv": "12d1b6254404d76b15b0499c1dd5860fd9bc74c6512cdd1e20f2d23784d1907e",
+            "<pcs86>/rtl/audio/pcs86_adlib_timers.sv": "a5623a34c2016f555a08cb098b2d703bf083b92d96c18e42ed785cf07e88c566",
+            "<pcs86>/rtl/audio/cpu_pcs86_adlib_byte.sv": "7889c315a7996897a7f2a6e322fe8da0615b3671e99dc5b8be060bcae00142d7"
+          },
+          "upstream_entries": [
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/top_level/pkg/opl2_pkg.sv",
+              "sha256": "6d733947c3bbc617d1c00a24fcbfbec3ef39a650953d6dfea4d481a4f8cf05d2",
+              "staged": "opl2/opl2_pkg.sv",
+              "staged_sha256": "394c2497056203d912e6992047da5ebed40ee9bacee84959dbd772f640ca80a6",
+              "changes": [
+                [
+                  "localparam CLK_FREQ = 12.727e6;",
+                  "localparam CLK_FREQ = 28125000;"
+                ],
+                [
+                  "localparam DAC_OUTPUT_WIDTH = 24;",
+                  "localparam DAC_OUTPUT_WIDTH = 16;"
+                ],
+                [
+                  "int'($ceil(CLK_FREQ/DESIRED_SAMPLE_FREQ))",
+                  "566"
+                ]
+              ]
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/misc/src/edge_detector.sv",
+              "sha256": "de1f7b32210f1a17b9b3ae3cb4dc5c3f3f8e92c9f388ca034238787cac709486",
+              "staged": "opl2/edge_detector.sv",
+              "staged_sha256": "7988faeaf1af06b79f70f3f35dcda425dd60ae6a8f71e49b054ce177c7c83532",
+              "changes": []
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/misc/src/mem_simple_dual_port.sv",
+              "sha256": "4cbb7e5f89835790dbb8fc76d33ec3f0b2389d9f91455501247f055de0810ae6",
+              "staged": "opl2/mem_simple_dual_port.sv",
+              "staged_sha256": "fe41be67c5bdf1d8c138e010d3355d337db302fddf42a6e4317251d85791cf28",
+              "changes": []
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/misc/src/mem_simple_dual_port_async_read.sv",
+              "sha256": "1f1b2fbb15ebb2204d8ccb4a37c22c4fd10b10bb0b0385be66afe87bbe3806c8",
+              "staged": "opl2/mem_simple_dual_port_async_read.sv",
+              "staged_sha256": "d5a6346e04979f8560cca680ee5648b358a1dd7ca6736a56c19801d1486713d4",
+              "changes": []
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/misc/src/mem_single_bank.sv",
+              "sha256": "6d1a795ca28d28b59b30937366b917809c251e7e985634cbe1d86cf924ca5ce5",
+              "staged": "opl2/mem_single_bank.sv",
+              "staged_sha256": "e8a70ba17fd0e708ea3b35ae739c64ff970064b79310b921bbadeb8917c9dea7",
+              "changes": [
+                [
+                  "implicit generate",
+                  "explicit generate/endgenerate for Quartus21.1"
+                ]
+              ]
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/misc/src/mem_single_bank_reset.sv",
+              "sha256": "844e346965ebe000478face721e68abeee0d3dafc198bc009fcc35880b5f435b",
+              "staged": "opl2/mem_single_bank_reset.sv",
+              "staged_sha256": "eda3334f0a8ddcdb2ae6789b29031a2a7abd3074174c78d4e53cd7212664e7c2",
+              "changes": []
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/misc/src/pipeline_sr.sv",
+              "sha256": "3f33b90cc967458f3d9e95f2736a856d0e4a2dcfce88a1e55961537cf622043b",
+              "staged": "opl2/pipeline_sr.sv",
+              "staged_sha256": "2b7d2b87b14644f45b354e2b8137054f85e86aabe1cf535b5036e74465e3af41",
+              "changes": []
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/operator/src/calc_envelope_shift.sv",
+              "sha256": "d8a69bbf7b914f7ccb8fcfccbd2e146d98fd2deabc9d955df29edea90351c020",
+              "staged": "opl2/calc_envelope_shift.sv",
+              "staged_sha256": "bdfd06a559181d09d5d44998c014013c24c614eac1417b5cc829fe5a30af3bbd",
+              "changes": []
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/operator/src/calc_phase_inc.sv",
+              "sha256": "1b0caaae648bace7f391546465c36b337cb70739c934a6db35843badb1ee6211",
+              "staged": "opl2/calc_phase_inc.sv",
+              "staged_sha256": "8e618a8b80223bb1088837b89312c77caa44090d13a756e7e4912cb3edca75aa",
+              "changes": []
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/operator/src/calc_rhythm_phase.sv",
+              "sha256": "d268f4a6f9601680b472ac059559d4bbb1456e28d7f59c6c012411e1917e690a",
+              "staged": "opl2/calc_rhythm_phase.sv",
+              "staged_sha256": "153fba1587ce1bea56d6b5c75cea7f56c71af056c5c979c89b2a3f9f0b13fe1d",
+              "changes": []
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/operator/src/envelope_generator.sv",
+              "sha256": "74bcc65b3daaac49e8cd9cf28f6ea99b270f26969549814c989c2b74b17086ad",
+              "staged": "opl2/envelope_generator.sv",
+              "staged_sha256": "2e4cd7ac032e5938ee7e71a2022fe59e17592ddd6589a98716a0a23bf5cfcb1f",
+              "changes": [
+                [
+                  "state_mem",
+                  "clear internal state memory on soft reset/disable"
+                ],
+                [
+                  "env_int_mem",
+                  "clear internal state memory on soft reset/disable"
+                ],
+                [
+                  "requested_rate_p0",
+                  "defined default for invalid state; remove inferred latch"
+                ]
+              ]
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/operator/src/ksl_add_rom.sv",
+              "sha256": "83819b03473a0303dd27f438c229481ae9ebf3b748b1da91ac4c2496a4785ecd",
+              "staged": "opl2/ksl_add_rom.sv",
+              "staged_sha256": "e8688919d7c00563ec53302eef84cefa8f13685490c3b81e227f76b1b8f38af6",
+              "changes": []
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/operator/src/operator.sv",
+              "sha256": "106f323022854bdf53d53f5b0ee72cd52ac5460b2905b58506be54ca9d57b701",
+              "staged": "opl2/operator.sv",
+              "staged_sha256": "1a7fed2671735f2f31c87430aeed31907ba94a022b8c6db3be1c0a5efab9aa95",
+              "changes": [
+                [
+                  "feedback_mem",
+                  "clear internal state memory on soft reset/disable"
+                ]
+              ]
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/operator/src/opl2_exp_lut.sv",
+              "sha256": "6b1c60db711098ea220d8d7cea5b9201eb18c6289d8036a32176ba3de5bad219",
+              "staged": "opl2/opl2_exp_lut.sv",
+              "staged_sha256": "368d149c853e494931141e957d3786ea54a5b46d8291e8783234ae13ccb44291",
+              "changes": []
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/operator/src/opl2_log_sine_lut.sv",
+              "sha256": "63e0761c686e36bf8d7d423537765ae55f62c4735840dcace116a5c0e3aace7b",
+              "staged": "opl2/opl2_log_sine_lut.sv",
+              "staged_sha256": "5a0304073db431076ddc53864f2038600221a5b1e7110797c503ce6a56a93250",
+              "changes": []
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/operator/src/phase_generator.sv",
+              "sha256": "fd879476c016e76a1fa8a9041e31293aa25c1c5f06e79177707fce9e22f268de",
+              "staged": "opl2/phase_generator.sv",
+              "staged_sha256": "879b94745195a300be95684815441497ccf9129b5d409197426925d1ba9f0b11",
+              "changes": [
+                [
+                  "phase memory reset",
+                  "reset routed from parent operator"
+                ],
+                [
+                  "phase_acc_mem",
+                  "clear internal state memory on soft reset/disable"
+                ]
+              ]
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/operator/src/tremolo.sv",
+              "sha256": "c8e6419278a98aa6fecaba1c5e6c964b3f8f3f155894f7aa5c493eb074bef9b2",
+              "staged": "opl2/tremolo.sv",
+              "staged_sha256": "24bad69dabfbcd5178dccda85fe65f6e90de4d0d8c0726a268848bb3841a8caf",
+              "changes": []
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/operator/src/vibrato.sv",
+              "sha256": "b4176f6dc5da86d721ab5933c65d2687eee01c64d4edc107c6485ebd05f827d9",
+              "staged": "opl2/vibrato.sv",
+              "staged_sha256": "493137754f17527af0e9115aae8bfd4043f1d61235a323606f1d4fe80eb10b46",
+              "changes": []
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/channels/src/channels.sv",
+              "sha256": "1261154a0e4c3611a7b92fdb13f8d8632a86165530f05addbf2bd172a8378b92",
+              "staged": "opl2/channels.sv",
+              "staged_sha256": "b87319c5f60b7f368ed332d6a9fcc34bb5fa906810ff8c79f8f8acc0b741fe5d",
+              "changes": [
+                [
+                  "operator_out_mem",
+                  "clear internal state memory on soft reset/disable"
+                ]
+              ]
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/channels/src/control_operators.sv",
+              "sha256": "8eb882578e80d7bc343b79c6304d8db93ed6087a5cde6be8458a9ceec3c891a5",
+              "staged": "opl2/control_operators.sv",
+              "staged_sha256": "41bf61e9326e3f10ebad0f1cee1ecfd9d5f52895610c4935215c7312d65acd5d",
+              "changes": [
+                [
+                  "register01[5]",
+                  "waveform-select gate per YM3812 register description"
+                ]
+              ]
+            },
+            {
+              "path": "third_party/opl2_fpga/fpga/modules/channels/src/dac_prep.sv",
+              "sha256": "897f000f1328445688a30586c0aab9ff3128a8afe9ccad67acc6a6e9bebacf8f",
+              "staged": "opl2/dac_prep.sv",
+              "staged_sha256": "12d1b6254404d76b15b0499c1dd5860fd9bc74c6512cdd1e20f2d23784d1907e",
+              "changes": []
+            }
+          ],
+          "licenses": [
+            "LGPL-3.0-or-later synthesis source",
+            "GPL-3.0-or-later existing bus and timers"
+          ],
+          "mode": "existing files read-only; no staging, copying, patching or external build writes"
+        },
+        "generated": {
+          "jt8051.vh": "cd4d7bc8b5024eec1fb121168143ea1e93aad72bc41d25215e1da8d997d30e08",
+          "jt8051_param.vh": "f70d3e42c85f54cb4623d0001459df6cea8178203dcf78f400759fa7c0d7ec56",
+          "jt8051.uc": "0dfcd34958469026ea0ab7bf19cb96000be32605b0cdaa187a93dd57422ea4df"
+        },
+        "top": "sb_card_opl_system",
+        "external_program_rom": true,
+        "firmware_used": false,
+        "opl_and_cms_included": true,
+        "state_banks_in_logic": [
+          "operator_out_mem",
+          "phase_acc_mem",
+          "feedback_mem"
+        ],
+        "fitter_run": false,
+        "timing_closed": false,
+        "board_test": false,
+        "external_sources_copied": false
+      }
+    }
+  },
+  "hdl_regression": {
+    "result": "pass",
+    "tests": [
+      {
+        "name": "dsp-50000000",
+        "clock_hz": 50000000,
+        "result": "pass",
+        "summary": "PASS DSP clock=50000000 checks=196734 samples=65549"
+      },
+      {
+        "name": "dsp-28125000",
+        "clock_hz": 28125000,
+        "result": "pass",
+        "summary": "PASS DSP clock=28125000 checks=196734 samples=65549"
+      },
+      {
+        "name": "dsp-12000000",
+        "clock_hz": 12000000,
+        "result": "pass",
+        "summary": "PASS DSP clock=12000000 checks=196734 samples=65549"
+      },
+      {
+        "name": "bus",
+        "clock_hz": null,
+        "result": "pass",
+        "summary": "PASS BYTE BUS: reset, response, stalls, absent card, OPL passthrough, aliases"
+      },
+      {
+        "name": "negative-length",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "summary": "REJECTED negative-length: middle DMA byte"
+      },
+      {
+        "name": "negative-irq",
+        "clock_hz": 50000000,
+        "result": "rejected",
+        "summary": "REJECTED negative-irq: reading data does not acknowledge IRQ"
+      }
+    ],
+    "physical_board": false,
+    "provenance": "No third-party HDL, firmware, DOS executables or audio assets",
+    "sources": {
+      "rtl\\sb_dsp.sv": "274b26a8651ebe1ce605ff5c571618b5ab1cc94e5f5f1550ac54c086f1c1cd07",
+      "rtl\\sb_byte_bus.sv": "5bf3798ffb9f0378cdfbb2ce878f8aefd1fbe6a912caf443d123b9fbd25be4b1",
+      "tests\\sb_dsp_tb.sv": "cbea9a63395981e127911bc7c1fd014c825f5b181ea86f35487dabcadd6a2bd8",
+      "tests\\sb_byte_bus_tb.sv": "e31d100b6a354ae38c5e89243d85052cf954d119d85919312dd30988693e0bbc",
+      "tools\\simulate.py": "9d74b9e710497e9884d3cb3dc4cef20876cacdf1fff9ff9a0cf1b61c58eb9cee",
+      "tools\\build_cleanup.py": "1761ddd3c960acf16655d742817836b3a1e90e0b9de9c0e1dfcfabbce38c66b0"
+    }
+  },
+  "evidence_hashes": {
+    "bus.log": "a668ce80e844776bb8f27bd90b6d23330db023092f2af5fbd4be245046d3b035",
+    "creative-50000000-trace.csv": "8cf14567ae2d70c95148a2ab47c00d66a5c9ab4372c20a4afc660a82d557feff",
+    "creative-50000000-simulation.log": "477d90d8eb751fd1c46722bf0809af469366e799da37f7bbd1129ee638faebe5",
+    "anchor-50000000-trace.csv": "a7f27dd348620e99bbed4b94465471c691795ba056a8f8cf0404c32747202c8c",
+    "anchor-50000000-simulation.log": "a613355ba4d720294f2e524e43e15753c642e3d4b56f3f05522983b679a8631b",
+    "creative-28125000-trace.csv": "5012a45723f5e7521873a5386ba83ca52fa9d4665caffc4d6d3c8e12b84e8a7f",
+    "creative-28125000-simulation.log": "bbbdbe0dc12d6c9a42fec8be134c70362bde738bd0e0e047581664294664ae75",
+    "anchor-28125000-trace.csv": "2cdf03885d9200b5e84efc39fc85ee9a6d78713849584a2ef50ce371b4dd4a31",
+    "anchor-28125000-simulation.log": "71b80a29452f1b0782c6fca571a8a7d807a86f46e5f5a6f8b607f9847a04a6d7",
+    "peripherals-creative-trace.csv": "3c8dde872af0f7334c28f4e4400eb651f8e80a4a92f2e4c51df0fc27f57b24ef",
+    "peripherals-creative-simulation.log": "36adec8b4c8d532f2d652254f70d2021c4095446bac0600eff0f2320c1e7a556",
+    "peripherals-anchor-trace.csv": "6ba5f0a02e56b831bbf205084aee749223a38baee51479ce69eb0167c3f2e713",
+    "peripherals-anchor-simulation.log": "419bdec536a2e4aae7f4b34889bec620f635049c24cb7a649723ab792fd9af32",
+    "negative-alias.log": "e8fa5d7fbc61940672542ebed4279bf30c289c35f52389931624bfd3c5c37f8f",
+    "negative-ready.log": "9b4930cf07c4eb8d645c8e5a3f1699e71cfdd19b8318bf9b2ad25a7fd48567e2",
+    "negative-silence.log": "1bb446392a45fdd0a8b23579b63ff64e91fb7ae5a095d3f34cadcda768140dd4",
+    "hdl-dsp-50000000.log": "608663d3db67053efe0c68800d1835a964f3f61cc007a9258b52a3351367dff9",
+    "hdl-dsp-28125000.log": "bb2b0524ac2240ffb4948de2320bdb5edc8f7089c018eaeae2d29a88c0952e79",
+    "hdl-dsp-12000000.log": "d82fe18b63772ec924e5175decb8c3f6646563888fa42910b448b1b8f6d7885f",
+    "hdl-bus.log": "a58776b5093f6287d49d3a8c9499d080b2768542f654e99c4d5ee6f6867f0e4b",
+    "hdl-negative-length.log": "cec9812997af2861f1e383a214fe1228737294e9286ad6322441127914283bc6",
+    "hdl-negative-irq.log": "7dfa886a8d71332bf7a39d6b7b307d6db784f3c8bc76cdffd9fa33ebf2882b0a",
+    "cv-sources.json": "72fa0a0898aa485e1b0f8ce2b97d5540833cac113db14b8e9e6efe97b2033833",
+    "cv-quartus.log": "2b985ee8935654f7075ed28110a517530c36b7092fed8a2832448664b7c293ae",
+    "cv-sb_opl_area.map.summary": "cb49a2151c6b107df20d99f1065b46a1ec2325c1dbd6059667ba2fafa1e604d4",
+    "cv-sb_opl_area.map.rpt": "04aeddc0e7210f938c88bff034fc7963c5b0a5a1dd2d066f4d24b9c044b4b146",
+    "civ-sources.json": "6446d04cb812ef2579e96bf9b627374fa99d7f016e377073b9ec29ef8fb8b7f0",
+    "civ-quartus.log": "226f9819cc48684242a20276a4df7862f9b0c73df8d6c4a616392b56acc2f3ec",
+    "civ-sb_opl_area.map.summary": "d4482bc703969eeb0ce25cc6828f59d9c7518df149c80a4fd41a5c80b5e5fb39",
+    "civ-sb_opl_area.map.rpt": "ced13f3962d456387ba89b3795ff51304f653c947745734012838a037767a3f4"
+  },
+  "original_reference_intact": true,
+  "previous_compositions_unchanged": true
+}

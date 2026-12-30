@@ -1,0 +1,51 @@
+{
+  "upstream": "https://github.com/jotego/jtcores",
+  "commit": "f64dbe2fd4a93df954d74248bf65b4abe8d97a57",
+  "core_license": "GPL-3.0-or-later",
+  "core_modified": true,
+  "modification": {
+    "kind": "local patch of generated files; the six HDL files under 'sources' are used byte for byte",
+    "date": "2026-12-10",
+    "applies_to": "the Sound Blaster Pro 2 card (sb_pro2_card): its tests, synthesis and host staging build JT8051 with the files under 'repacked'. The earlier Sound Blaster 2.0 tools keep the files under 'generated'.",
+    "what": "jt8051.vh, the include of jt8051_ctrl.v that holds the microcode table and its subroutine decoder, is replaced by a derived include, and the table jt8051.uc (32768 rows of 48 bits, read asynchronously at uaddr) by jt8051_packed.uc (2048 rows). The packed table holds the 3001 rows the sequencer can reach from reset for any opcode and interrupt input, in their original order, runs with equal contents stored once (1509 rows). The include keeps a packed address next to uaddr and reads the table at the next packed address on the enabled clock edge that loads uaddr, so the microcode word of each microstep is unchanged and arrives in the same clock. From a reset until the first enabled clock the row at the reset address is presented as a constant, so the reset input reaches registers only, as in the original, and neither the address nor the enable of the table. The opcode-to-first-row table is logic; subroutine and interrupt entries are constants. Field layout, subroutine table, control parameters and every microcode row are Jotego's, unchanged.",
+    "why": "a FPGA builds the asynchronous 32768x48 table in logic (palimSoundBlasterPro2-dev issue #34); the packed table is a synchronous block-RAM ROM.",
+    "known_difference": "at power-up, before any reset, the block RAM outputs a zero word (a row that does nothing) where the original reads the row at address 0; a reset loads the same first row in both, and the card's host resets the card before the microcontroller runs. Rows the sequencer cannot reach are not stored.",
+    "tool": "tools/repack_jt8051_ucode.py",
+    "tool_sha256": "0b0a3a296ac0d34465855647c27651e86bf55c265c2c3a02153eb56a56cf091e",
+    "verification": "the tool explores every reachable state of both sequencers together and fails unless they read the same word (7737 states); tools/test_jt8051_ucode.py compares jt8051_ctrl.v built with each table clock by clock in simulation.",
+    "authorship": "JT8051, its microcode and the generated tables: Jose Tejada Gomez (Jotego), GPL-3.0-or-later. Packing tool and the sequencing lines it adds to the include: rtzor (Palimbit), GPL-3.0-or-later.",
+    "original": {
+      "jt8051.vh": "cd4d7bc8b5024eec1fb121168143ea1e93aad72bc41d25215e1da8d997d30e08",
+      "jt8051.uc": "0dfcd34958469026ea0ab7bf19cb96000be32605b0cdaa187a93dd57422ea4df"
+    },
+    "replacement": {
+      "jt8051.vh": "58fe68c7a68b5f9efab863a7b219ea08b03da924e921b2cc7484207e4159fb9d",
+      "jt8051_packed.uc": "1be923434f2390dd506a61d26cb27f74e4c85bcb5a481bd15c729082372113aa"
+    }
+  },
+  "sources": {
+    "modules/jt8051/hdl/jt8051.v": "9df4fc226a51d356f1319de24b0eda6c5cde99fce7a7ca96169a08db1e80f429",
+    "modules/jt8051/hdl/jt8051_alu.v": "05902227f8a70957272872e8fc1ebea94abdb5fbd3f523bcb9d75279f290f24e",
+    "modules/jt8051/hdl/jt8051_ctrl.v": "2f79a61355728072e670140a59d28e619276e45a0f4648eb843b8b0e6b52a3af",
+    "modules/jt8051/hdl/jt8051_periph.v": "e11b5b5591a43bd0ddeb1000614300c337a2250731df86bed620b5556d6850cf",
+    "modules/jt8051/hdl/jt8051_regs.v": "6197e2defe920db1104ca653b10c2bae1610ff853050f8154ac4ba7f13e23d21",
+    "modules/jt8051/hdl/jt8051_serial.v": "e15b523910eea759cc15d271989e9af6cfdb2842c6b2110902255309119d1869",
+    "modules/jt8051/ucode/8051.yaml": "965e44b71771ecfa938169436bde80ef7a20329b4ec1562af37282d2807a79e5",
+    "modules/jtframe/src/jtframe/ucode/ucode.go": "58105d206010a82821045ec37fb26e744678cbf34c56332d804f919f58e4bf02",
+    "modules/jtframe/src/jtframe/go.mod": "44371d3f20a486f2d22f4486ff8ca0b54f9b1cb021a6b50746b4cd31c78bf4ab",
+    "modules/jtframe/src/jtframe/go.sum": "be3c53964c9b21bf9d2e7e6638575804dfaa5f4f72766ba6fa40326d41ab8c14",
+    "modules/jtframe/src/jtframe/ucode/ucode.vh": "b9680d6767c63187b231266810e5befbfe33900149136977688ecb7da8f3d055",
+    "modules/jtframe/src/jtframe/ucode/ucparam.vh": "653041a91bae9e7437e8990919166331f4862867fe959a8be0e813561a72fdfd"
+  },
+  "generated": {
+    "jt8051.vh": "cd4d7bc8b5024eec1fb121168143ea1e93aad72bc41d25215e1da8d997d30e08",
+    "jt8051_param.vh": "f70d3e42c85f54cb4623d0001459df6cea8178203dcf78f400759fa7c0d7ec56",
+    "jt8051.uc": "0dfcd34958469026ea0ab7bf19cb96000be32605b0cdaa187a93dd57422ea4df"
+  },
+  "repacked": {
+    "jt8051.vh": "58fe68c7a68b5f9efab863a7b219ea08b03da924e921b2cc7484207e4159fb9d",
+    "jt8051_packed.uc": "1be923434f2390dd506a61d26cb27f74e4c85bcb5a481bd15c729082372113aa",
+    "jt8051_param.vh": "f70d3e42c85f54cb4623d0001459df6cea8178203dcf78f400759fa7c0d7ec56"
+  },
+  "repacked_note": "made from 'generated' by tools/repack_jt8051_ucode.py; jt8051_param.vh is copied unchanged (its date line is the day prepare_mcu.py ran, so its hash follows the local copy)"
+}

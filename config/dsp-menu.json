@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "sound_blaster_dsp",
+  "label": "DSP de Sound Blaster",
+  "default_value": 0,
+  "choices": [
+    {"value": 0, "label": "Creative 2.02", "implementation": "JT8051", "rom_bank": 0},
+    {"value": 1, "label": "Anchor 2.01", "implementation": "JT8051", "rom_bank": 1},
+    {"value": 2, "label": "HDL experimental", "implementation": "sb_dsp", "rom_bank": null},
+    {"value": 3, "label": "Desactivado", "implementation": null, "rom_bank": null}
+  ],
+  "apply_policy": "machine_cold_reset",
+  "pending_message": "Se aplicará al reiniciar el sistema",
+  "must_cancel_or_drain_outstanding_cpu_and_dma": true,
+  "profile_signal": "requested_profile[1:0]",
+  "applied_signal": "active_profile[1:0]",
+  "pending_signal": "profile_pending",
+  "board_osd_bits_assigned": false,
+  "implemented_in_fpgaMach": false,
+  "firmware_embedded": false
+}

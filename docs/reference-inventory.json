@@ -1,0 +1,464 @@
+{
+  "url": "https://github.com/schlae/snark-barker",
+  "commit": "56ed836bd18a120ae084216a1a2f9f8f1fc77076",
+  "unchanged": true,
+  "hex_structure": {
+    "checksums_valid": true,
+    "populated_bytes": 4095,
+    "lowest_address": 0,
+    "highest_address": 4095,
+    "executed_as_host_program": false,
+    "isolated_mcu_evaluation_recorded_separately": true
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4225,
+      "sha256": "000ec3f94d45880d02ab5052cf789876619308aa0da57f1f76f9a17d0c696ebb",
+      "license_evidence": "Explicit CC-BY-SA-4.0 notice in this file",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "Sb202Spec.md",
+      "bytes": 20811,
+      "sha256": "2d716909b98d7b5d46810f3760c2dd55beedaab7c407c760d3b62fad9492877c",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker-cache.lib",
+      "bytes": 36720,
+      "sha256": "ed959c42a0aa0549bf8655ec40570324158b82eb1dc6e37485a62022eccd5903",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.csv",
+      "bytes": 3025,
+      "sha256": "d45bbbcce606efabc89350973b5333bf5a14d39514e4a632d55fd8dfd8ac0bd8",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.kicad_pcb",
+      "bytes": 740701,
+      "sha256": "cb458c35d7d5ba8fa10f7f85f98d08c5a088fe7dea6a3d13039b16a156e5d15b",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pdf",
+      "bytes": 339556,
+      "sha256": "9cf3a7c6c638bee2b3c3fc3a9970a8536152b5918a9416ba8460a2cc1fcb4953",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/BUS_PC.kicad_mod",
+      "bytes": 10956,
+      "sha256": "75baee4964a34b3ef99eb06fc3789056a59057874a4b6af7a33fff590199cefd",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/BUS_PC_ADLIB.kicad_mod",
+      "bytes": 6294,
+      "sha256": "c67275889bab800a3e44b475d026a5f57bdaead7ec1c61015a8911fc7256fafe",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_ALPS_RK08_DUAL.kicad_mod",
+      "bytes": 873,
+      "sha256": "79f42b5a5e83ba584ec2d100a75f6070bbfefa5293ce78f08b1027673600d18b",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_C_AXIAL_275.kicad_mod",
+      "bytes": 773,
+      "sha256": "a867df7d3860640405a53d22ee49f87d727b8ddad96553dc9df2ef5c6d8e2329",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_C_DISC_200.kicad_mod",
+      "bytes": 775,
+      "sha256": "40a6acce976041df97f335c00fe8aa442d19bcf4d311615ac2a667f23429787d",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_C_RADIAL_100_320.kicad_mod",
+      "bytes": 711,
+      "sha256": "d2ac130b089b71d8cac1f0fa6c7df6f7b11beed288337beda8c0258574580672",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_C_RADIAL_75_150.kicad_mod",
+      "bytes": 721,
+      "sha256": "615b9887c5b677cfb921544b0bd9bd3e1dd91554f7242d5cd05c4e2f4dd8e7b7",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_DB15_152-3415.kicad_mod",
+      "bytes": 2781,
+      "sha256": "3f71b90d69d66a15809f31a3d880d5eb04ea5ef0aa5ac2f074f20c19cd4f17cd",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_DIP14_300.kicad_mod",
+      "bytes": 2187,
+      "sha256": "01d4840735f9813afe1f9645808188a506c14c97e1f76eacac999fce0c7495ee",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_DIP16_300.kicad_mod",
+      "bytes": 2383,
+      "sha256": "4c3a359512e9f9e95adfda438715f50d01b1cb2c5c74e15b1047b6ba982b806d",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_DIP18_300.kicad_mod",
+      "bytes": 2580,
+      "sha256": "1439f9d110db5c8c3035d1293ebbc5786c4b1b1ea0dac707b4ab7c3ef10e8c0e",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_DIP20_300.kicad_mod",
+      "bytes": 2773,
+      "sha256": "fb9263fd91a43bc4a83c3d401b05a2ea8a9c5ab9b01dcfb6532f63fba66758af",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_DIP24_600.kicad_mod",
+      "bytes": 3184,
+      "sha256": "8f223d4437dbd057c13b94337054c1829ed58c7fd52bf24fde1593f23da41642",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_DIP40_600.kicad_mod",
+      "bytes": 4784,
+      "sha256": "981c40ca8d6da6f44b2ca8e78fe72d4a023bfe6bc8a6d07afa04c1623e5a599e",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_DIP8_300.kicad_mod",
+      "bytes": 1601,
+      "sha256": "0305f9622c1f0489cc139023c9c45cef025d14b8cc6aa359ec637f59773a97fa",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_D_AXIAL_400.kicad_mod",
+      "bytes": 983,
+      "sha256": "a686da1786f475f3a27be8455fa5c988ee93db548781f176db8ed5e3dce174aa",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_D_AXIAL_400_ALT.kicad_mod",
+      "bytes": 1014,
+      "sha256": "87ce1c04ba5ffb939ee147f0e95655ae1554f6ea332d12e724648bae54894a0c",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_HDR_1X2.kicad_mod",
+      "bytes": 869,
+      "sha256": "e95f2c07c27f67795647d935cdc62eac897388e11a0011d4faddb31d08547a26",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_HDR_1X3.kicad_mod",
+      "bytes": 1035,
+      "sha256": "2bc4a2746d71b0391a6e34bafbc2d41e3222e6abc14fbaa74b299a1daa9d4aeb",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_HDR_2X6.kicad_mod",
+      "bytes": 1746,
+      "sha256": "47bcde694b5393a29ce65673ae58d99a84d054995523bc1fb77c09c47b98276a",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_L_AXIAL_500.kicad_mod",
+      "bytes": 931,
+      "sha256": "e6b45c78e7e43edabf1bf0b53017b77b872c407f7f835cd79bedd9b224fa75fa",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_MH_125.kicad_mod",
+      "bytes": 370,
+      "sha256": "7a38b85822b2636b4f6a8f02d9e98f72a5fd8757cb9ab4b6e2fac7a891ad1e4d",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_MJ-3536N.kicad_mod",
+      "bytes": 1347,
+      "sha256": "f9f8a11f714406c332e6d1fdfdbf5c80225306e9f982bd4ef49b7512fad22043",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_NPTH_110.kicad_mod",
+      "bytes": 380,
+      "sha256": "c07c5baffe179f58bd1607e2c0314b9d285426a2024747d3e1466b2f004770f0",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_NPTH_125.kicad_mod",
+      "bytes": 380,
+      "sha256": "f886bfc50b5e04641006ec61a7ee48def65c70ea4bfbb61d5a308e67b907ae2e",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_RP_4B.kicad_mod",
+      "bytes": 1424,
+      "sha256": "04a8175a960695a6aae1b3c541f6fe9906e91f9bdbaa0a86bbe5fdb0d37aff29",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_RP_4C.kicad_mod",
+      "bytes": 1141,
+      "sha256": "17098486381bc0c5b1e2e06571083951140079cb32031c71c16d83ca1ab57e35",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_R_AXIAL_400.kicad_mod",
+      "bytes": 927,
+      "sha256": "57e396859ededf19b1faf76a7740e70aba5f7e6e571cb54c8d517c2b90bb1065",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_SJ1-3553.kicad_mod",
+      "bytes": 1263,
+      "sha256": "b67bd1e862bddf9f242db25066f30d56ff91e26dccd4fdcb0c6e4012ac073715",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_TO220.kicad_mod",
+      "bytes": 1193,
+      "sha256": "3114097e1fe7133cc506b9cd632bfb134a2a9a49dc5d25c2a39eb1f6a7efdd16",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_TO92.kicad_mod",
+      "bytes": 1175,
+      "sha256": "62d46a753122137222b432e9c533f91a1201f4b3b283c9fb778e4f0e1dd304f6",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/SB_XTAL_HC49U_RA.kicad_mod",
+      "bytes": 1441,
+      "sha256": "260e569d653404e15625cba3eeb11e0615618d7d6173628ebb25d93139618f57",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pretty/Snark_Barker.kicad_mod",
+      "bytes": 10404,
+      "sha256": "b89216f55a9ccd28bc8b192048cee28b68e150d032ada3c3ddf6a1b47a0a8061",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.pro",
+      "bytes": 1997,
+      "sha256": "0be63273b615580f0bd0828a256cdc2136beb23d479a930279e18a418fbb887f",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "SnarkBarker.sch",
+      "bytes": 181321,
+      "sha256": "87b345abdb15a5c743ec1454f8f7e80957cc0e9c7f4a18706737c7076396c4e9",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "fab/SnarkBarker.zip",
+      "bytes": 158665,
+      "sha256": "fcb24668ebc5e4084d62d5cda8812f55877c60f6eb913389f4bfccad08964beb",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package",
+      "archive_members": [
+        {
+          "path": "SnarkBarker.d356",
+          "bytes": 83821,
+          "sha256": "6ba51b98d0c66396854a8a7d6028607a43648f3a9fd2cfe00b9f0f15a3d3f0fa",
+          "license_evidence": "No member-specific notice established; reference only"
+        },
+        {
+          "path": "SnarkBarker.drl",
+          "bytes": 17244,
+          "sha256": "ccd8b4e360dd1ba09200e29634689ac27fa4418cdc623e5567b09b71a129e94e",
+          "license_evidence": "No member-specific notice established; reference only"
+        },
+        {
+          "path": "SnarkBarker-B.Cu.gbr",
+          "bytes": 185452,
+          "sha256": "172d6259cbfad1ee4485ed360d57910fd6e5aa6e65d25bf57f105431fe372394",
+          "license_evidence": "No member-specific notice established; reference only"
+        },
+        {
+          "path": "SnarkBarker-B.Mask.gbr",
+          "bytes": 24232,
+          "sha256": "811e2e4c839a340f294995d577e640a5ca2c582f674a466de1170cafb673a04b",
+          "license_evidence": "No member-specific notice established; reference only"
+        },
+        {
+          "path": "SnarkBarker-B.SilkS.gbr",
+          "bytes": 116354,
+          "sha256": "62282ffe4d7c0039a9605b4b9472515c482fc03e6b36e0e4008872f765b36c63",
+          "license_evidence": "No member-specific notice established; reference only"
+        },
+        {
+          "path": "SnarkBarker-Edge.Cuts.gbr",
+          "bytes": 943,
+          "sha256": "1d2174f498d66eaad3b5f4883e3cf165ba771eb38aaa3c5551c77e17fe3b342d",
+          "license_evidence": "No member-specific notice established; reference only"
+        },
+        {
+          "path": "SnarkBarker-F.Cu.gbr",
+          "bytes": 173092,
+          "sha256": "5fedbb87408e1c1d7bd03ecc0c523e18eaa78a3fc779d5ad83f7f1f290d63a1b",
+          "license_evidence": "No member-specific notice established; reference only"
+        },
+        {
+          "path": "SnarkBarker-F.Mask.gbr",
+          "bytes": 25972,
+          "sha256": "284a3b560c8464d37629e8f6c8add83c9359d842e44c035a7cc7052cb20efc79",
+          "license_evidence": "No member-specific notice established; reference only"
+        },
+        {
+          "path": "SnarkBarker-F.SilkS.gbr",
+          "bytes": 277851,
+          "sha256": "2e682c8a75f539a2389d7155a517b2825755f1334289fbb23fa43e589bddeaf7",
+          "license_evidence": "No member-specific notice established; reference only"
+        },
+        {
+          "path": "SnarkBarker-NPTH.drl",
+          "bytes": 192,
+          "sha256": "5aa6dbc7e8110fcb7eed66ee58a54e6c4a8800d25ee670895db22e85722208a3",
+          "license_evidence": "No member-specific notice established; reference only"
+        }
+      ]
+    },
+    {
+      "path": "firmware/sb.hex",
+      "bytes": 11544,
+      "sha256": "2174ce7def44c6db44f81855e4332d05fb635b6ec55c1bad2ac688ce532ef29d",
+      "license_evidence": "No embedded license/author notice; root license insufficient to establish firmware rights",
+      "reuse_policy": "Unchanged clone; isolated local MCU simulation authorized by subsequent user fidelity request; never package/publish firmware"
+    },
+    {
+      "path": "images/SnarkBarker.png",
+      "bytes": 9442785,
+      "sha256": "2966606590468eaaa947ded9ef636b2de23a7724949092d2e25de0eab45d68ed",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "images/bodge.png",
+      "bytes": 569133,
+      "sha256": "85d22a603373d18d06c4eb2a46711f760888f455c1fdad784cd22bdf44d316fe",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "images/vol_knob.png",
+      "bytes": 122672,
+      "sha256": "ab86f7fa3392bcc21bf0670ac54a2648821760226489be23a0e6ca2432de16ad",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "mech/vol_knob.zip",
+      "bytes": 312465,
+      "sha256": "f27113227042c9366a8b85b1bb2e58cf4b9a128a8fde314f48f6892395ac09f8",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package",
+      "archive_members": [
+        {
+          "path": "vol_knob.STEP",
+          "bytes": 1830174,
+          "sha256": "473d5396dbbcadb3865e5b68dab1ff6e51a0ae59ad51cd21aa69e9237854bdc0",
+          "license_evidence": "No member-specific notice established; reference only"
+        }
+      ]
+    },
+    {
+      "path": "mech/vol_knob_fdm.zip",
+      "bytes": 254772,
+      "sha256": "f8da6ba9e239b6b5fc0cc55cb72a7605cd40872727c1af5a9520d1daa4a78186",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package",
+      "archive_members": [
+        {
+          "path": "vol_knob_fdm.STEP",
+          "bytes": 1711342,
+          "sha256": "5c6b992a6307d45e386f0b0d960c745b461ac02a60d27b52a71cf3682cf871e2",
+          "license_evidence": "No member-specific notice established; reference only"
+        }
+      ]
+    },
+    {
+      "path": "sbdiag/README.md",
+      "bytes": 7165,
+      "sha256": "d43478d85323a787359d6717ca69d556b1ca3d42f06179e5005061448baeb90d",
+      "license_evidence": "Explicit CC-BY-SA-4.0 notice in this file",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "sbdiag/SBDIAG.CPP",
+      "bytes": 44788,
+      "sha256": "35e2ea6b989d45b472023c6de719be20305d8b714f2782e9ceb9e4fe8852ed26",
+      "license_evidence": "Explicit CC-BY-SA-4.0 notice in this file",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "sbdiag/SBDIAG.EXE",
+      "bytes": 68958,
+      "sha256": "626b861c2c13b571d87bbf8ab4366bf8d85fc9372fc84b30b4b275d19fbfbacf",
+      "license_evidence": "Sibling source has CC-BY-SA-4.0; binary correspondence/dependencies not verified",
+      "reuse_policy": "Never executed; excluded from package"
+    },
+    {
+      "path": "sbdiag/SBDIAG.PRJ",
+      "bytes": 5202,
+      "sha256": "b80b3f16d847994167b53ccdcd6f461a55a05aee915df5f2d12093519c1f8bbc",
+      "license_evidence": "Root README asserts CC-BY-SA-4.0; no independent file notice verified",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    },
+    {
+      "path": "sbdiag/TADA.WAV",
+      "bytes": 27804,
+      "sha256": "e78187f27ea746aee7ceda0d8daf701d8d3dc469b24c7b25b71fa32bf773b136",
+      "license_evidence": "No asset-specific license/provenance established",
+      "reuse_policy": "Reference only; do not include in HDL/source package"
+    }
+  ]
+}

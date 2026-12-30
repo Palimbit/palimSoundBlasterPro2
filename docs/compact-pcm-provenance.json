@@ -1,0 +1,725 @@
+{
+  "schema": "soundblaster-compact-pcm-provenance-v1",
+  "repository": "https://github.com/Palimbit/OlivettiPCS86",
+  "source_paths_and_hashes": {
+    "donor_head": "67dc15c9dde9c3bbabec7798d1421cd641ebf447",
+    "import_commit": "49ba3189dc6f9819de251aaa0f8ae1b090c6faa1",
+    "donor_files": {
+      "rtl/platform/pcs86_card_audio_pcm.sv": "a192b86e8d08b8ffacb82b6fb96c060ec86d495f57d5071294ce650985f9ba21",
+      "rtl/platform/pcs86_card_pcm_output.sv": "00e0e8e3b33403fee90d7e62765366155f53d268fd9b85b67ce8e7bbb44820cf",
+      "tests/platform/pcs86_card_pcm_output_tb.sv": "7c9179ad38b1c2eea6e6d2de92d65beb81fb251c24f6f0f43f4d4cacbba124d1",
+      "tests/platform/pcs86_card_audio_compare_tb.sv": "24add45d886611ddabde1f4c34c6018ccaff2a4bd05fc86b03e06ad90763f286"
+    },
+    "evidence_sha256": "ac273cc8607e492f60be5048808b46aaf550b09a4ca479828a63299786628925",
+    "stage_tool_sha256": "e8c8e656e473db1854e6435fdbdbcd8c6a5c6f1397ad80a2eefb1bd68b165a23",
+    "stable_rbf_sha256": "f3efb0777c9b74b2ac7d502eba0bac1f2168f2826583fbe7c8f1937490df25f4"
+  },
+  "prior_evidence": {
+    "architecture": {
+      "removed": [
+        "sb_audio_output_serial passive final network",
+        "old 4 V full-scale PCM normalization",
+        "second post-clip card volume"
+      ],
+      "retained": [
+        "DSP event filter",
+        "OPL prefilter",
+        "CMS prefilter",
+        "frame joining",
+        "anti-alias FIR",
+        "independent PC Speaker and volume",
+        "saturating final mix"
+      ],
+      "added": [
+        "guarded fixed-point DC servo before PCM saturation",
+        "1 V equivalent PCM full scale",
+        "digital volume before saturation",
+        "two-flop card volume synchronization"
+      ]
+    },
+    "unit": {
+      "result": "pass",
+      "tests": {
+        "48000": "PASS CARD PCM Hz=48000 checks=74109 DC=pass volume_before_clip=pass stereo=pass reset=pass",
+        "96000": "PASS CARD PCM Hz=96000 checks=139645 DC=pass volume_before_clip=pass stereo=pass reset=pass"
+      },
+      "negative_controls_rejected": [
+        "wrong-gain",
+        "mute-ignored",
+        "positive-wrap"
+      ],
+      "sources": {
+        "rtl\\platform\\pcs86_card_pcm_output.sv": "00e0e8e3b33403fee90d7e62765366155f53d268fd9b85b67ce8e7bbb44820cf",
+        "tests\\platform\\pcs86_card_pcm_output_tb.sv": "7c9179ad38b1c2eea6e6d2de92d65beb81fb251c24f6f0f43f4d4cacbba124d1"
+      }
+    },
+    "comparison": {
+      "result": "pass",
+      "scope": "RTL tones and startup only; not physical audio",
+      "sources": {
+        "rtl\\platform\\pcs86_card_pcm_output.sv": "00e0e8e3b33403fee90d7e62765366155f53d268fd9b85b67ce8e7bbb44820cf",
+        "rtl\\platform\\pcs86_card_audio_pcm.sv": "a192b86e8d08b8ffacb82b6fb96c060ec86d495f57d5071294ce650985f9ba21",
+        "tests\\platform\\pcs86_card_audio_compare_tb.sv": "24add45d886611ddabde1f4c34c6018ccaff2a4bd05fc86b03e06ad90763f286"
+      },
+      "executable_sha256": "3a139c659f13413330bf211df2453020085d3c4e999b9ba383423258a4b7c1da",
+      "cases": [
+        {
+          "source": 0,
+          "hz": 750,
+          "volume": 3,
+          "dac_amplitude": 100,
+          "opl_amplitude": 0.1,
+          "samples": 4096,
+          "channels": {
+            "left": {
+              "old_peak_pcm": 1169.6426574228547,
+              "new_peak_pcm": 10920.347033170467,
+              "gain_dB": 19.40366482046774,
+              "minimum": -24516,
+              "maximum": 5777
+            },
+            "right": {
+              "old_peak_pcm": 1169.6426574228547,
+              "new_peak_pcm": 10920.347033170467,
+              "gain_dB": 19.40366482046774,
+              "minimum": -24516,
+              "maximum": 5777
+            }
+          },
+          "clips_all_frames": {
+            "old": 0,
+            "new": 0
+          }
+        },
+        {
+          "source": 1,
+          "hz": 750,
+          "volume": 3,
+          "dac_amplitude": 100,
+          "opl_amplitude": 0.1,
+          "samples": 4096,
+          "channels": {
+            "left": {
+              "old_peak_pcm": 180.53567169535697,
+              "new_peak_pcm": 1685.496359762588,
+              "gain_dB": 19.403295855279698,
+              "minimum": -1683,
+              "maximum": 1689
+            },
+            "right": {
+              "old_peak_pcm": 180.53567169535697,
+              "new_peak_pcm": 1685.496359762588,
+              "gain_dB": 19.403295855279698,
+              "minimum": -1683,
+              "maximum": 1689
+            }
+          },
+          "clips_all_frames": {
+            "old": 0,
+            "new": 0
+          }
+        },
+        {
+          "source": 1,
+          "hz": 18000,
+          "volume": 3,
+          "dac_amplitude": 100,
+          "opl_amplitude": 0.1,
+          "samples": 4096,
+          "channels": {
+            "left": {
+              "old_peak_pcm": 62.74818985123473,
+              "new_peak_pcm": 650.7939211765683,
+              "gain_dB": 20.316845716361748,
+              "minimum": -617,
+              "maximum": 614
+            },
+            "right": {
+              "old_peak_pcm": 62.74818985123473,
+              "new_peak_pcm": 650.7939211765683,
+              "gain_dB": 20.316845716361748,
+              "minimum": -617,
+              "maximum": 614
+            }
+          },
+          "clips_all_frames": {
+            "old": 0,
+            "new": 0
+          }
+        },
+        {
+          "source": 2,
+          "hz": 750,
+          "volume": 3,
+          "dac_amplitude": 100,
+          "opl_amplitude": 0.1,
+          "samples": 4096,
+          "channels": {
+            "left": {
+              "old_peak_pcm": 59.63098318472372,
+              "new_peak_pcm": 556.7633070408189,
+              "gain_dB": 19.403972716118304,
+              "minimum": -139,
+              "maximum": 1665
+            },
+            "right": {
+              "old_peak_pcm": 29.801068836131726,
+              "new_peak_pcm": 278.3624225916426,
+              "gain_dB": 19.40757533758911,
+              "minimum": -5,
+              "maximum": 1394
+            }
+          },
+          "clips_all_frames": {
+            "old": 0,
+            "new": 0
+          }
+        },
+        {
+          "source": 3,
+          "hz": 750,
+          "volume": 3,
+          "dac_amplitude": 100,
+          "opl_amplitude": 0.1,
+          "samples": 4096,
+          "channels": {
+            "left": {
+              "old_peak_pcm": 1407.9170671321906,
+              "new_peak_pcm": 13145.080237816082,
+              "gain_dB": 19.40372335597679,
+              "minimum": -25612,
+              "maximum": 8416
+            },
+            "right": {
+              "old_peak_pcm": 1318.6706649450553,
+              "new_peak_pcm": 12311.681012792533,
+              "gain_dB": 19.403620193722077,
+              "minimum": -24783,
+              "maximum": 7584
+            }
+          },
+          "clips_all_frames": {
+            "old": 0,
+            "new": 0
+          }
+        },
+        {
+          "source": 3,
+          "hz": 750,
+          "volume": 2,
+          "dac_amplitude": 100,
+          "opl_amplitude": 0.1,
+          "samples": 4096,
+          "channels": {
+            "left": {
+              "old_peak_pcm": 1407.9170671321906,
+              "new_peak_pcm": 6572.53783842098,
+              "gain_dB": 13.383120428936582,
+              "minimum": -12806,
+              "maximum": 4208
+            },
+            "right": {
+              "old_peak_pcm": 1318.6706649450553,
+              "new_peak_pcm": 6155.847540724646,
+              "gain_dB": 13.383030205872622,
+              "minimum": -12391,
+              "maximum": 3792
+            }
+          },
+          "clips_all_frames": {
+            "old": 0,
+            "new": 0
+          }
+        },
+        {
+          "source": 1,
+          "hz": 750,
+          "volume": 0,
+          "dac_amplitude": 100,
+          "opl_amplitude": 0.1,
+          "samples": 4096,
+          "channels": {
+            "left": {
+              "old_peak_pcm": 180.53567169535697,
+              "new_peak_pcm": 0.0,
+              "gain_dB": null,
+              "minimum": 0,
+              "maximum": 0
+            },
+            "right": {
+              "old_peak_pcm": 180.53567169535697,
+              "new_peak_pcm": 0.0,
+              "gain_dB": null,
+              "minimum": 0,
+              "maximum": 0
+            }
+          },
+          "clips_all_frames": {
+            "old": 0,
+            "new": 0
+          }
+        },
+        {
+          "source": 0,
+          "hz": 750,
+          "volume": 3,
+          "dac_amplitude": 127,
+          "opl_amplitude": 1.0,
+          "samples": 4096,
+          "channels": {
+            "left": {
+              "old_peak_pcm": 1483.308778451671,
+              "new_peak_pcm": 13848.996139788991,
+              "gain_dB": 19.403734545156983,
+              "minimum": -27445,
+              "maximum": 8720
+            },
+            "right": {
+              "old_peak_pcm": 1483.308778451671,
+              "new_peak_pcm": 13848.996139788991,
+              "gain_dB": 19.403734545156983,
+              "minimum": -27445,
+              "maximum": 8720
+            }
+          },
+          "clips_all_frames": {
+            "old": 0,
+            "new": 0
+          }
+        },
+        {
+          "source": 1,
+          "hz": 750,
+          "volume": 3,
+          "dac_amplitude": 127,
+          "opl_amplitude": 1.0,
+          "samples": 4096,
+          "channels": {
+            "left": {
+              "old_peak_pcm": 1805.2996721702684,
+              "new_peak_pcm": 16854.951227681155,
+              "gain_dB": 19.40356393750966,
+              "minimum": -16830,
+              "maximum": 16887
+            },
+            "right": {
+              "old_peak_pcm": 1805.2996721702684,
+              "new_peak_pcm": 16854.951227681155,
+              "gain_dB": 19.40356393750966,
+              "minimum": -16830,
+              "maximum": 16887
+            }
+          },
+          "clips_all_frames": {
+            "old": 0,
+            "new": 0
+          }
+        },
+        {
+          "source": 3,
+          "hz": 750,
+          "volume": 2,
+          "dac_amplitude": 127,
+          "opl_amplitude": 1.0,
+          "samples": 4096,
+          "channels": {
+            "left": {
+              "old_peak_pcm": 3339.057655672004,
+              "new_peak_pcm": 15587.61652828993,
+              "gain_dB": 13.383115900985356,
+              "minimum": -21775,
+              "maximum": 13245
+            },
+            "right": {
+              "old_peak_pcm": 3249.6128594294046,
+              "new_peak_pcm": 15170.035150567986,
+              "gain_dB": 13.383099248629124,
+              "minimum": -21359,
+              "maximum": 12827
+            }
+          },
+          "clips_all_frames": {
+            "old": 0,
+            "new": 0
+          }
+        }
+      ]
+    },
+    "retained_analog_source_sha256": {
+      "sb_audio_aperture.sv": "ca371b6b5da36e4f4b4106b1d0cc66c454bc3de5512492f7f1bb61933ecebe66",
+      "sb_audio_chain.sv": "26d558337c877882da12d6ecbebd32f160299abd6c29da870f0dee1b6875db79",
+      "sb_audio_decimator.sv": "3b3b7bc859471f6bf188e1b183c35afbacc43142a3dc8f9cd3cd99f4829e6b9f",
+      "sb_audio_decimator_serial.sv": "9d2f8096c1ade3441d64c7dacd6fd7e7bd0ea8719331f937494d978dfbad987c",
+      "sb_audio_economy.sv": "96db5b64f671b273c6eb26861f9959279e731e581eb97521a7d91eedd1288870",
+      "sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+      "sb_audio_fine_sources.sv": "9d8312f34e4f454e39e441834dc042966a6807d79de1e2a6e48c16eb5e8d7f61",
+      "sb_audio_frame_sum.sv": "8179e0ab60841630e3885e5d345daf7751b311633813128b2aed5bb8d25bea47",
+      "sb_audio_mac_pipeline.sv": "2578c15199d1b4b7d6467f590343e8b0685a7146465ab14917919baed26eca3f",
+      "sb_audio_normalize.sv": "a5a59c7ce5a15b1a85e6e6b6fa21496b341624fbf96ddcc53477dec768a7e09f",
+      "sb_audio_output.sv": "6c390a206c5bce18ba62c4921e1fd3f4f8164c83c967894e306586d12a289542",
+      "sb_audio_output_serial.sv": "bb2b61a1e4eb72c747b143432aae6285b58cea48c2601682045207650d863e69",
+      "sb_audio_pipelined_sources.sv": "6541befb92afc62e9b24d393d292f78dcf04cd24fde99b8ade7e07d4e7a8ef64",
+      "sb_cms_prefilter.sv": "40d177f24670525a4003f81e78cf3364657a991a04710b2458cadef3314720a4",
+      "sb_dac_linear.sv": "a843357908473330e2fe29f4bb5bdcb29eb49bd00610baf0f1682061009060f8",
+      "sb_dac_switched.sv": "50331c37ce5e1a898a02da13ec428f27a3909dba29592629c758d66042ddf813",
+      "sb_dac_volume.sv": "7f021ae594f2dafeae98b79f0cad2e60915f7621957bf5ef72fd375021567cd4",
+      "sb_dsp_event_filter.sv": "dd6de78f077a10668129927543302939438495b4cb98d1531623d1750ef63d96",
+      "sb_linear_biquad.sv": "52734ca6aea73aef58725cd34f8652f56fb31b4b588a243683b5c4220754b713",
+      "sb_mic_linear.sv": "602f9a5511dd2509fe214b7c5bdea04f76a47f57bf8ae2c94a513e3d47da7514",
+      "sb_mixer_equiv.sv": "0efe594a5daee5ed763a95f3295b118d65ec5857d5c98cc41c7a10715ce86379",
+      "sb_opl_prefilter.sv": "6e25e5bdc244d2921f5d8dea93db26101210a2ce306d1da2bb28d0f77d1c9d8c"
+    },
+    "measured_effect": {
+      "source": "RTL comparison, not physical audio",
+      "gain_750Hz_dB": 19.404,
+      "amplitude_ratio": 9.34,
+      "relative_18kHz_change_dB": 0.914,
+      "warning": "Removing the final passive network changes spectral response; retained source filters and FIR do not make the output identical"
+    },
+    "resources": {
+      "baseline_stage": "mister-sound-sd-bios-20261025-r3",
+      "baseline_fit_sha256": "0fa7a6d0fd8d4cb994d79c4e0adc82af4bc4267d161a4e09f330dd22f902814d",
+      "baseline_ALM": 33561,
+      "baseline_RAM_blocks": 496,
+      "baseline_DSP": 85,
+      "new_fit": {
+        "before": {
+          "stage": "mister-sound-sd-bios-20261025-r3",
+          "fit_summary_sha256": "4a86a6d5e2f986e2a0ea3fad10c8b56f9859af86b61c0997946caa91bbd148b3",
+          "ALM": 33561,
+          "registers": 38910,
+          "RAM_blocks": 496,
+          "memory_bits": 3844536,
+          "DSP": 85
+        },
+        "after": {
+          "stage": "mister-sound-pcm-20261025-r4",
+          "fit_summary_sha256": "28cc924bb98912317a8ad4368b14437988ac8a814baaf1e403fcaa0d7bfd7591",
+          "ALM": 32842,
+          "registers": 37554,
+          "RAM_blocks": 496,
+          "memory_bits": 3844536,
+          "DSP": 77
+        },
+        "saved": {
+          "ALM": 719,
+          "registers": 1356,
+          "RAM_blocks": 0,
+          "memory_bits": 0,
+          "DSP": 8
+        },
+        "saved_percent": {
+          "ALM": 2.1423676290932927,
+          "registers": 3.4849653045489593,
+          "RAM_blocks": 0.0,
+          "memory_bits": 0.0,
+          "DSP": 9.411764705882353
+        },
+        "scope": "Whole MiSTer fits, seed 2. Positive savings; packing can change other hierarchies. Not a timing or board qualification."
+      },
+      "warning": "ALMs are Cyclone V units; do not equate them with Cyclone IV logic elements",
+      "synthesis_before": {
+        "registers": 37761,
+        "DSP": 85,
+        "memory_bits": 3844536
+      },
+      "synthesis_after": {
+        "registers": 36342,
+        "DSP": 77,
+        "memory_bits": 3844536
+      },
+      "synthesis_savings": {
+        "registers": 1419,
+        "DSP": 8,
+        "memory_bits": 0
+      },
+      "synthesis_note": "Analysis and synthesis successful; register count precedes fitter replication and packing; no final ALM claim yet."
+    },
+    "portability": {
+      "output": "signed stereo PCM16 at 48/96 kHz",
+      "sound_engine_clock_Hz": 50000000,
+      "qualifications": "PCM boundary tested at both rates; full composition comparison at 48 kHz only",
+      "requirements": [
+        "board-specific DAC/I2S/SPDIF interface",
+        "requalified clock-domain crossings and timing",
+        "platform-specific fit"
+      ],
+      "note": "MiSTer audio infrastructure is not automatically provided by EP55 or SiDi; keep DC removal and saturation before any downstream DAC"
+    },
+    "limits": [
+      "Finite signal tests do not guarantee no clipping for arbitrary simultaneous full-level sources",
+      "Owner listening report covers three modes; output connector, exact volume/firmware settings and quantitative audio fidelity were not restated."
+    ],
+    "timing": {
+      "minimum_summary_slack_ns": 0.241,
+      "four_corner_timing": [
+        {
+          "corner": "0",
+          "model": "slow",
+          "check": "global-setup",
+          "slack_ns": "0.404"
+        },
+        {
+          "corner": "0",
+          "model": "slow",
+          "check": "global-hold",
+          "slack_ns": "0.241"
+        },
+        {
+          "corner": "0",
+          "model": "slow",
+          "check": "global-recovery",
+          "slack_ns": "3.867"
+        },
+        {
+          "corner": "0",
+          "model": "slow",
+          "check": "global-removal",
+          "slack_ns": "0.699"
+        },
+        {
+          "corner": "0",
+          "model": "slow",
+          "check": "sdram-input-setup",
+          "slack_ns": "1.077"
+        },
+        {
+          "corner": "0",
+          "model": "slow",
+          "check": "sdram-output-setup",
+          "slack_ns": "2.541"
+        },
+        {
+          "corner": "0",
+          "model": "slow",
+          "check": "sdram-input-hold",
+          "slack_ns": "2.992"
+        },
+        {
+          "corner": "0",
+          "model": "slow",
+          "check": "sdram-output-hold",
+          "slack_ns": "0.270"
+        },
+        {
+          "corner": "1",
+          "model": "slow",
+          "check": "global-setup",
+          "slack_ns": "0.281"
+        },
+        {
+          "corner": "1",
+          "model": "slow",
+          "check": "global-hold",
+          "slack_ns": "0.163"
+        },
+        {
+          "corner": "1",
+          "model": "slow",
+          "check": "global-recovery",
+          "slack_ns": "4.160"
+        },
+        {
+          "corner": "1",
+          "model": "slow",
+          "check": "global-removal",
+          "slack_ns": "0.651"
+        },
+        {
+          "corner": "1",
+          "model": "slow",
+          "check": "sdram-input-setup",
+          "slack_ns": "1.519"
+        },
+        {
+          "corner": "1",
+          "model": "slow",
+          "check": "sdram-output-setup",
+          "slack_ns": "2.664"
+        },
+        {
+          "corner": "1",
+          "model": "slow",
+          "check": "sdram-input-hold",
+          "slack_ns": "2.727"
+        },
+        {
+          "corner": "1",
+          "model": "slow",
+          "check": "sdram-output-hold",
+          "slack_ns": "0.400"
+        },
+        {
+          "corner": "2",
+          "model": "fast",
+          "check": "global-setup",
+          "slack_ns": "3.237"
+        },
+        {
+          "corner": "2",
+          "model": "fast",
+          "check": "global-hold",
+          "slack_ns": "0.099"
+        },
+        {
+          "corner": "2",
+          "model": "fast",
+          "check": "global-recovery",
+          "slack_ns": "5.318"
+        },
+        {
+          "corner": "2",
+          "model": "fast",
+          "check": "global-removal",
+          "slack_ns": "0.304"
+        },
+        {
+          "corner": "2",
+          "model": "fast",
+          "check": "sdram-input-setup",
+          "slack_ns": "4.514"
+        },
+        {
+          "corner": "2",
+          "model": "fast",
+          "check": "sdram-output-setup",
+          "slack_ns": "3.990"
+        },
+        {
+          "corner": "2",
+          "model": "fast",
+          "check": "sdram-input-hold",
+          "slack_ns": "1.151"
+        },
+        {
+          "corner": "2",
+          "model": "fast",
+          "check": "sdram-output-hold",
+          "slack_ns": "1.170"
+        },
+        {
+          "corner": "3",
+          "model": "fast",
+          "check": "global-setup",
+          "slack_ns": "3.708"
+        },
+        {
+          "corner": "3",
+          "model": "fast",
+          "check": "global-hold",
+          "slack_ns": "0.069"
+        },
+        {
+          "corner": "3",
+          "model": "fast",
+          "check": "global-recovery",
+          "slack_ns": "5.556"
+        },
+        {
+          "corner": "3",
+          "model": "fast",
+          "check": "global-removal",
+          "slack_ns": "0.261"
+        },
+        {
+          "corner": "3",
+          "model": "fast",
+          "check": "sdram-input-setup",
+          "slack_ns": "5.002"
+        },
+        {
+          "corner": "3",
+          "model": "fast",
+          "check": "sdram-output-setup",
+          "slack_ns": "4.144"
+        },
+        {
+          "corner": "3",
+          "model": "fast",
+          "check": "sdram-input-hold",
+          "slack_ns": "0.648"
+        },
+        {
+          "corner": "3",
+          "model": "fast",
+          "check": "sdram-output-hold",
+          "slack_ns": "1.137"
+        }
+      ],
+      "sdram_handoff_timing": [
+        {
+          "corner": "0",
+          "model": "slow",
+          "check": "handoff-setup",
+          "slack_ns": "4.720"
+        },
+        {
+          "corner": "0",
+          "model": "slow",
+          "check": "handoff-hold",
+          "slack_ns": "2.223"
+        },
+        {
+          "corner": "1",
+          "model": "slow",
+          "check": "handoff-setup",
+          "slack_ns": "4.796"
+        },
+        {
+          "corner": "1",
+          "model": "slow",
+          "check": "handoff-hold",
+          "slack_ns": "2.168"
+        },
+        {
+          "corner": "2",
+          "model": "fast",
+          "check": "handoff-setup",
+          "slack_ns": "8.214"
+        },
+        {
+          "corner": "2",
+          "model": "fast",
+          "check": "handoff-hold",
+          "slack_ns": "1.123"
+        },
+        {
+          "corner": "3",
+          "model": "fast",
+          "check": "handoff-setup",
+          "slack_ns": "8.500"
+        },
+        {
+          "corner": "3",
+          "model": "fast",
+          "check": "handoff-hold",
+          "slack_ns": "1.004"
+        }
+      ]
+    },
+    "physical_audio": {
+      "date": "2026-10-25",
+      "classification": "owner-reported physical observation",
+      "result": "pass for reported listening tests",
+      "quote": "vale, se escucha bien, tanto adlib, como sound blaster, como pc speaker no es necesaria esta ultima prueba, continuamos",
+      "modes": [
+        "AdLib",
+        "Sound Blaster",
+        "PC Speaker"
+      ],
+      "artifact_association": "Current delivered OlivettiPCS86_Snark_PCM_20261025.rbf from conversation context; filename not independently read from hardware",
+      "scope": "Owner reports satisfactory audible output in all three modes; no calibrated level/distortion measurement or exhaustive compatibility claim",
+      "firmware_and_output_connector": "Not restated in this report; do not infer physical validation of both firmware profiles or both audio outputs",
+      "additional_SBDAC_test": "Explicitly waived by owner; not executed or marked passed"
+    }
+  },
+  "prior_evidence_scope": "Historical donor build and owner listening report; not physical qualification of the renamed current commit",
+  "license": "MIT for imported RTL and tests; existing GPL compositions retain their SPDX",
+  "changes": [
+    "platform-neutral module names",
+    "origin comments",
+    "compile-time COMPACT_PCM option",
+    "explicit MiSTer volume synchronization and no second gain"
+  ],
+  "firmware_or_bios_imported": false
+}

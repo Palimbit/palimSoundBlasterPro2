@@ -1,0 +1,560 @@
+{
+  "schema": "soundblaster-submodule-validation-v1",
+  "date": "2026-10-27",
+  "result": "pass",
+  "repository": "https://github.com/Palimbit/SoundBlaster",
+  "base_commit": "4de1a803a269d5d122ffbcbc9c328ec4b6ab5c29",
+  "branch": "submodule preparation branch, from base_commit",
+  "source_hashes": {
+    "rtl/analog/sb_audio_aperture.sv": "ca371b6b5da36e4f4b4106b1d0cc66c454bc3de5512492f7f1bb61933ecebe66",
+    "rtl/analog/sb_audio_chain.sv": "26d558337c877882da12d6ecbebd32f160299abd6c29da870f0dee1b6875db79",
+    "rtl/analog/sb_audio_decimator.sv": "3b3b7bc859471f6bf188e1b183c35afbacc43142a3dc8f9cd3cd99f4829e6b9f",
+    "rtl/analog/sb_audio_decimator_serial.sv": "9d2f8096c1ade3441d64c7dacd6fd7e7bd0ea8719331f937494d978dfbad987c",
+    "rtl/analog/sb_audio_economy.sv": "96db5b64f671b273c6eb26861f9959279e731e581eb97521a7d91eedd1288870",
+    "rtl/analog/sb_audio_fast_aperture.sv": "e818825e2d15aff254150aa22df1400c7d99b6c9473641daeef4204c9d77825b",
+    "rtl/analog/sb_audio_fine_sources.sv": "9d8312f34e4f454e39e441834dc042966a6807d79de1e2a6e48c16eb5e8d7f61",
+    "rtl/analog/sb_audio_frame_sum.sv": "8179e0ab60841630e3885e5d345daf7751b311633813128b2aed5bb8d25bea47",
+    "rtl/analog/sb_audio_mac_pipeline.sv": "2578c15199d1b4b7d6467f590343e8b0685a7146465ab14917919baed26eca3f",
+    "rtl/analog/sb_audio_normalize.sv": "a5a59c7ce5a15b1a85e6e6b6fa21496b341624fbf96ddcc53477dec768a7e09f",
+    "rtl/analog/sb_audio_output.sv": "6c390a206c5bce18ba62c4921e1fd3f4f8164c83c967894e306586d12a289542",
+    "rtl/analog/sb_audio_output_serial.sv": "bb2b61a1e4eb72c747b143432aae6285b58cea48c2601682045207650d863e69",
+    "rtl/analog/sb_audio_pcm.sv": "856254a969c3643035a14a3a2e211760fbb004d83b5ddfbd59ee5a78bacf69d8",
+    "rtl/analog/sb_audio_pipelined_sources.sv": "6541befb92afc62e9b24d393d292f78dcf04cd24fde99b8ade7e07d4e7a8ef64",
+    "rtl/analog/sb_cms_prefilter.sv": "40d177f24670525a4003f81e78cf3364657a991a04710b2458cadef3314720a4",
+    "rtl/analog/sb_dac_linear.sv": "a843357908473330e2fe29f4bb5bdcb29eb49bd00610baf0f1682061009060f8",
+    "rtl/analog/sb_dac_switched.sv": "50331c37ce5e1a898a02da13ec428f27a3909dba29592629c758d66042ddf813",
+    "rtl/analog/sb_dac_volume.sv": "7f021ae594f2dafeae98b79f0cad2e60915f7621957bf5ef72fd375021567cd4",
+    "rtl/analog/sb_dsp_event_filter.sv": "dd6de78f077a10668129927543302939438495b4cb98d1531623d1750ef63d96",
+    "rtl/analog/sb_linear_biquad.sv": "52734ca6aea73aef58725cd34f8652f56fb31b4b588a243683b5c4220754b713",
+    "rtl/analog/sb_mic_linear.sv": "602f9a5511dd2509fe214b7c5bdea04f76a47f57bf8ae2c94a513e3d47da7514",
+    "rtl/analog/sb_mixer_equiv.sv": "0efe594a5daee5ed763a95f3295b118d65ec5857d5c98cc41c7a10715ce86379",
+    "rtl/analog/sb_opl_prefilter.sv": "6e25e5bdc244d2921f5d8dea93db26101210a2ce306d1da2bb28d0f77d1c9d8c",
+    "rtl/analog/sb_pcm_output.sv": "9a892b8a6f8ed1cb3391c5ee8b475d28f6d916c393fd5dfd2ecafb171e86c01d",
+    "rtl/card/sb_card.sv": "1b797ce72fc1de546835ea3988c066a6ec0e9c0f50417ab89dc278eb9f535c30",
+    "rtl/card/sb_card_audio.sv": "e54cd6fb5f5ae1136a7518965f3d36fad148125a0e7655bdc6db66b800164ded",
+    "rtl/card/sb_card_bridge.sv": "4102f508ba8e927b684078c278081efa4d0a295744d09263a39127c739688237",
+    "rtl/card/sb_card_isa.sv": "bbd9cc184c814b59dec2cfe485b054e0be73f74a0652703515d177f4746c5dfc",
+    "rtl/card/sb_card_mcu.sv": "e3a93ed9b98cbfa5836da799db04fec9bb11a7389d2063758a3935069a907669",
+    "rtl/card/sb_card_production.sv": "f26d737f141420157943a946326140bd64567cf81bccc3482093b167c97d4256",
+    "rtl/card/sb_cms_pair.sv": "ee6f3b41eeb6c133284eb2e0276bc6e4778916ed471c9d0eb271aaed63397523",
+    "rtl/card/sb_gameport.sv": "98c850834130a1a1352e4e43d8125630ba7bab9839a1a6cc4115e2033298289a",
+    "rtl/card/sb_isa_adapter.sv": "d414aada1c805b41f167f7c3495091e0f2f53fbb0bfcf27799c61fc86b782f60",
+    "rtl/mcu/sb_firmware_store.sv": "6b15202e7322d7e4c7094dab9564b458bd51bd89b45bc4e4f99b2b4c5b97b0cb",
+    "rtl/mcu/sb_mcu.sv": "4378d3edf361556cff0dde682569b41444d52766d283fd7403a2119a7524f400",
+    "rtl/mcu/sb_mcu_bridge.sv": "f062057e291497c04ce35518b42bcc374534d17126e4b53162913991a41d33a8",
+    "rtl/mcu/sb_mcu_iram.sv": "c0dc7873b3224cc425c910e48d9367f0591fe57898ac0a41cfc828c61d13e8b5",
+    "rtl/mister/sb_cdc_request.sv": "19d9915d799c0ac9bc5f77810fc7961115742d6097308d2f5cc5770a174e55a2",
+    "rtl/mister/sb_cms_scale.sv": "629d5def9a2ce97c29e9c6fe960028e7b8ba78903ba274764d0091f371fda377",
+    "rtl/mister/sb_mister_endpoint.sv": "923fb1d0b5c44b69265f53fdcb3b287123dc785b217c38c2191f4a45e1981e3d",
+    "rtl/mister/sb_mister_ioctl.sv": "614b12f29c26c8e3fd8ee1e97df1934957a7ba021836b05c1d5ff5c2e7ef0fd7",
+    "rtl/mister/sb_mister_pcs86.sv": "a5d1a12442ec6a57c6b7ec48c04c63e57af47f19a7fcaee11538f23963f16dc7",
+    "rtl/mister/sb_pcs86_bus.sv": "bb77a9bbf76d48db040d634171f42c8bb0aed9a45011d5060beb9d4ba66d7a5d",
+    "rtl/opl/sb_card_opl_isa.sv": "1df2f3bf9c6ed9365625a2a8571737b8eb8d917156f245fe6ab2409751d090e2",
+    "rtl/opl/sb_card_opl_system.sv": "4164a77194da914c70eceb03a7d6b7f641145b5727f7a11f8e87e65d4412e7dc",
+    "rtl/opl/sb_isa_wait_adapter.sv": "a701d22f9657c997aa4b98799efe988f6f028f7a52ce270fe78643b3939f266f",
+    "rtl/opl/sb_opl_request_bridge.sv": "52bcb5b4285f84fd084bc5f20dad5e2aae18eb44380a90703a722c4f4ec43ad1",
+    "rtl/sb_byte_bus.sv": "5bf3798ffb9f0378cdfbb2ce878f8aefd1fbe6a912caf443d123b9fbd25be4b1",
+    "rtl/sb_dsp.sv": "274b26a8651ebe1ce605ff5c571618b5ab1cc94e5f5f1550ac54c086f1c1cd07",
+    "rtl/sb_profiles.sv": "e7afd481341f823bb6dd3105659e685ec57a8ce68a7bd5bf68a75ecaf650b349",
+    "rtl/analog/sb_audio_decimator_coeffs.svh": "97e02cd25281660d5cdb8db2b09689a0c18bb3a74a314535c98f76e214d7b649",
+    "rtl/analog/sb_audio_output_coeffs.svh": "1e930d00fcadd49714e8028a15a821f6d44c8b90b844afb07108b247802a701f",
+    "rtl/analog/sb_cms_prefilter_coeffs.svh": "1b6b7515dc32ec798a2bf8702b783ed2178f499f5342e006773aba39a8cbea59",
+    "rtl/analog/sb_dac_switched_coeffs.svh": "35584ff91e6fa4d4ce8c1c58f7eeb917d4c51dd23bacf154ee07b236f68b9086",
+    "rtl/analog/sb_dac_volume_coeffs.svh": "332ce7d1276deba4465f3fd133f9ff9d5e64195ed126b4f0d1ea482906cb41a8",
+    "rtl/analog/sb_dsp_event_coeffs.svh": "2e1d21483c908fdbbd971d333ac782b87e7d3c8160fee1d519203bdd5b4afd6c",
+    "rtl/analog/sb_mic_linear_coeffs.svh": "516845467c2a747167652203bbf6081a1770f78c0488b26d5f7b98fbdb611bce",
+    "rtl/analog/sb_mixer_equiv_coeffs.svh": "3df714b6d7fe339667249e83eb8e90caf743df421adce15d9012fe33eea21101",
+    "rtl/analog/sb_opl_prefilter_coeffs.svh": "7744e6b689be7f43273e148be3f212edfc7665d436e743fde11586554495283b",
+    "tools/export_sources.py": "babffc522a9b43ec598cca5a85fefba22f31dfce710a6752b6a406673ef61ddf",
+    "tools/qualify_compact_pcm.py": "df3caea2e4a88b5dd58ad8c765c77f9b49360da5558197b950ecc0d099026a94",
+    "tools/qualify_mister.py": "0a58286fb47bfbde8158be73c0fbbefd688fed8558a7221786960efedbfd59d7",
+    "tools/qualify_mister_dma.py": "b7924f593863923270380ce6dbc9d92732e906629bd57d11e79ecae0b4dbf0cc",
+    "tools/synthesize_production.py": "d6026b7d790ed71bddf8cbf715e3f2626df70513d2fb868e5d9e6304f143085a",
+    "tools/check_repository.py": "1deccb2ae1ed7364ae3caef21e6c5d4ab68419da2879c4e7c7177841666ce2c6",
+    "tools/check_git_history.py": "8605dc85eb7dc46ced651cb8af4e364d70b877ed2d2b29356ae660279ab4b2e6",
+    "synth/mister_snark.sdc": "627cad2ce6d972c7614d02c15f9e75ac8423fd88f4f87854f8a6e7e7313e4b68",
+    "synth/production_area.tcl": "e9b46b56d904f8784a72144032f4fbedaf31473c020380498ebfccd829340bac",
+    "config/hdl-sources.json": "fc87011c2cea6086a743a1b9b870daba3bc8fd53b765d6c7356bb42fdf226ec5",
+    "config/jt8051-dependency.json": "9f756feeb202f37c534bc9d2f0204b7c353fbcd63902b5609bcafcbe990a3f3e"
+  },
+  "commands": [
+    "python tools/qualify_compact_pcm.py --output build/submodule-pcm-20261027-r2 --negative-controls",
+    "python tools/qualify_mister.py --stage build/submodule-mister-20261027-r1 --output build/submodule-mister-tests-20261027-r2 --negative-controls",
+    "python tools/qualify_mister_dma.py --stage build/submodule-mister-20261027-r1 --native-evidence build/submodule-mister-tests-20261027-r2 --output build/submodule-mister-dma-20261027-r1",
+    "python tools/simulate.py --output build/submodule-regression-20261027-r1 --negative-controls",
+    "python tools/synthesize_production.py --output build/submodule-area-20261027-r1 --compact-only"
+  ],
+  "private_receipts": {
+    "pcm": {
+      "path": "build/submodule-pcm-20261027-r2/result.json",
+      "sha256": "93f6711b74170143130b0a34ad54b1db14be67e847a788e50fafc3bf3d6f0e4a"
+    },
+    "mister": {
+      "path": "build/submodule-mister-tests-20261027-r2/result.json",
+      "sha256": "ed213e77ba2abc54ec9d4cf9101830883f156d954ac31b63505c8baf170f4752"
+    },
+    "dma": {
+      "path": "build/submodule-mister-dma-20261027-r1/result.json",
+      "sha256": "ac734192674067ebfad7acd8f4f37d56661d0f08a486de31c3a266d9a08abc2a"
+    },
+    "regression": {
+      "path": "build/submodule-regression-20261027-r1/result.json",
+      "sha256": "b38f3b8b9a7bb47982732f23dd548dc61ba86d7deff44eb7853d1f45d74e1fc6"
+    },
+    "synthesis": {
+      "path": "build/submodule-area-20261027-r1/result.json",
+      "sha256": "413e452f256937b916d79cea1e509ea707055de4304368a989647ae82063ca63"
+    }
+  },
+  "pcm": {
+    "boundary": [
+      {
+        "rate": 48000,
+        "summary": "PASS CARD PCM Hz=48000 checks=74109 DC=pass volume_before_clip=pass stereo=pass reset=pass"
+      },
+      {
+        "rate": 96000,
+        "summary": "PASS CARD PCM Hz=96000 checks=139645 DC=pass volume_before_clip=pass stereo=pass reset=pass"
+      }
+    ],
+    "negative_controls_rejected": [
+      "wrong-gain",
+      "mute-ignored",
+      "positive-wrap"
+    ],
+    "comparison": [
+      {
+        "source": 0,
+        "hz": 750,
+        "volume": 3,
+        "dac_amplitude": 100,
+        "opl_amplitude": 0.1,
+        "channels": {
+          "left": {
+            "old_amplitude": 1169.6426574228547,
+            "new_amplitude": 10920.347033170467,
+            "gain_db": 19.40366482046774
+          },
+          "right": {
+            "old_amplitude": 1169.6426574228547,
+            "new_amplitude": 10920.347033170467,
+            "gain_db": 19.40366482046774
+          }
+        },
+        "summary": "PASS AUDIO COMPARE source=0 Hz=750 volume=3 old=4096 new=4096",
+        "samples": 4096,
+        "peak_left": 24516,
+        "peak_right": 24516,
+        "clips": 0,
+        "csv_sha256": "1e7bc821db8b4cd0bab7cadd9daff95c71b293ebffaa9380eca40df91db53109"
+      },
+      {
+        "source": 1,
+        "hz": 750,
+        "volume": 3,
+        "dac_amplitude": 100,
+        "opl_amplitude": 0.1,
+        "channels": {
+          "left": {
+            "old_amplitude": 180.53567169535697,
+            "new_amplitude": 1685.496359762588,
+            "gain_db": 19.403295855279698
+          },
+          "right": {
+            "old_amplitude": 180.53567169535697,
+            "new_amplitude": 1685.496359762588,
+            "gain_db": 19.403295855279698
+          }
+        },
+        "summary": "PASS AUDIO COMPARE source=1 Hz=750 volume=3 old=4096 new=4096",
+        "samples": 4096,
+        "peak_left": 1689,
+        "peak_right": 1689,
+        "clips": 0,
+        "csv_sha256": "1f49ac2959ba30cc1b7747220669988ca6525ab95df3c734022e8f0ff5fc06c7"
+      },
+      {
+        "source": 2,
+        "hz": 750,
+        "volume": 3,
+        "dac_amplitude": 100,
+        "opl_amplitude": 0.1,
+        "channels": {
+          "left": {
+            "old_amplitude": 59.63098318472372,
+            "new_amplitude": 556.7633070408189,
+            "gain_db": 19.403972716118304
+          },
+          "right": {
+            "old_amplitude": 29.801068836131726,
+            "new_amplitude": 278.3624225916426,
+            "gain_db": 19.40757533758911
+          }
+        },
+        "summary": "PASS AUDIO COMPARE source=2 Hz=750 volume=3 old=4096 new=4096",
+        "samples": 4096,
+        "peak_left": 1665,
+        "peak_right": 1394,
+        "clips": 0,
+        "csv_sha256": "736a09b71768eb7e6efa5ff86238fe52fc9419f81fa7c0c354cd8ffc39163de9"
+      },
+      {
+        "source": 3,
+        "hz": 750,
+        "volume": 3,
+        "dac_amplitude": 100,
+        "opl_amplitude": 0.1,
+        "channels": {
+          "left": {
+            "old_amplitude": 1407.9170671321906,
+            "new_amplitude": 13145.080237816082,
+            "gain_db": 19.40372335597679
+          },
+          "right": {
+            "old_amplitude": 1318.6706649450553,
+            "new_amplitude": 12311.681012792533,
+            "gain_db": 19.403620193722077
+          }
+        },
+        "summary": "PASS AUDIO COMPARE source=3 Hz=750 volume=3 old=4096 new=4096",
+        "samples": 4096,
+        "peak_left": 25612,
+        "peak_right": 24783,
+        "clips": 0,
+        "csv_sha256": "8257aad7f3276994328fafc890eba2061bf68079692a65b739484c76bfb7c4d5"
+      },
+      {
+        "source": 3,
+        "hz": 750,
+        "volume": 1,
+        "dac_amplitude": 100,
+        "opl_amplitude": 0.1,
+        "channels": {
+          "left": {
+            "old_amplitude": 1407.9170671321906,
+            "new_amplitude": 3286.259574493685,
+            "gain_db": 7.362495816736611
+          },
+          "right": {
+            "old_amplitude": 1318.6706649450553,
+            "new_amplitude": 3077.9056876568297,
+            "gain_db": 7.362379263114245
+          }
+        },
+        "summary": "PASS AUDIO COMPARE source=3 Hz=750 volume=1 old=4096 new=4096",
+        "samples": 4096,
+        "peak_left": 6403,
+        "peak_right": 6196,
+        "clips": 0,
+        "csv_sha256": "8a1fb585d0d154877f2a9907db7b0181c452daaec44bd9b95888cadbbeb234a2"
+      },
+      {
+        "source": 3,
+        "hz": 750,
+        "volume": 2,
+        "dac_amplitude": 100,
+        "opl_amplitude": 0.1,
+        "channels": {
+          "left": {
+            "old_amplitude": 1407.9170671321906,
+            "new_amplitude": 6572.53783842098,
+            "gain_db": 13.383120428936582
+          },
+          "right": {
+            "old_amplitude": 1318.6706649450553,
+            "new_amplitude": 6155.847540724646,
+            "gain_db": 13.383030205872622
+          }
+        },
+        "summary": "PASS AUDIO COMPARE source=3 Hz=750 volume=2 old=4096 new=4096",
+        "samples": 4096,
+        "peak_left": 12806,
+        "peak_right": 12391,
+        "clips": 0,
+        "csv_sha256": "7fb7c50ed83cb7a9ddf9626bec092ba55b65c9e70992c6e2c793122e510f0c28"
+      },
+      {
+        "source": 1,
+        "hz": 750,
+        "volume": 0,
+        "dac_amplitude": 100,
+        "opl_amplitude": 0.1,
+        "channels": {
+          "left": {
+            "old_amplitude": 180.53567169535697,
+            "new_amplitude": 0.0,
+            "gain_db": null
+          },
+          "right": {
+            "old_amplitude": 180.53567169535697,
+            "new_amplitude": 0.0,
+            "gain_db": null
+          }
+        },
+        "summary": "PASS AUDIO COMPARE source=1 Hz=750 volume=0 old=4096 new=4096",
+        "samples": 4096,
+        "peak_left": 0,
+        "peak_right": 0,
+        "clips": 0,
+        "csv_sha256": "aae67b15d6825bdeb59529d25c945d3c4b9c324d97008f78b8ee7ae46e0fc0a0"
+      },
+      {
+        "source": 1,
+        "hz": 18000,
+        "volume": 3,
+        "dac_amplitude": 100,
+        "opl_amplitude": 0.1,
+        "channels": {
+          "left": {
+            "old_amplitude": 62.74818985123473,
+            "new_amplitude": 650.7939211765683,
+            "gain_db": 20.316845716361748
+          },
+          "right": {
+            "old_amplitude": 62.74818985123473,
+            "new_amplitude": 650.7939211765683,
+            "gain_db": 20.316845716361748
+          }
+        },
+        "summary": "PASS AUDIO COMPARE source=1 Hz=18000 volume=3 old=4096 new=4096",
+        "samples": 4096,
+        "peak_left": 617,
+        "peak_right": 617,
+        "clips": 0,
+        "csv_sha256": "d989eca8c92b3e39bc0858738c6d89c25cb30fc8e75a81f7e90dad6efb4a3f0e"
+      },
+      {
+        "source": 0,
+        "hz": 750,
+        "volume": 3,
+        "dac_amplitude": 127,
+        "opl_amplitude": 1.0,
+        "channels": {
+          "left": {
+            "old_amplitude": 1483.308778451671,
+            "new_amplitude": 13848.996139788991,
+            "gain_db": 19.403734545156983
+          },
+          "right": {
+            "old_amplitude": 1483.308778451671,
+            "new_amplitude": 13848.996139788991,
+            "gain_db": 19.403734545156983
+          }
+        },
+        "summary": "PASS AUDIO COMPARE source=0 Hz=750 volume=3 old=4096 new=4096",
+        "samples": 4096,
+        "peak_left": 27445,
+        "peak_right": 27445,
+        "clips": 0,
+        "csv_sha256": "58ef69f85a046f323ffa8767418a6b56fb66a271327a3f7b072c3df403d64082"
+      },
+      {
+        "source": 1,
+        "hz": 750,
+        "volume": 3,
+        "dac_amplitude": 127,
+        "opl_amplitude": 1.0,
+        "channels": {
+          "left": {
+            "old_amplitude": 1805.2996721702684,
+            "new_amplitude": 16854.951227681155,
+            "gain_db": 19.40356393750966
+          },
+          "right": {
+            "old_amplitude": 1805.2996721702684,
+            "new_amplitude": 16854.951227681155,
+            "gain_db": 19.40356393750966
+          }
+        },
+        "summary": "PASS AUDIO COMPARE source=1 Hz=750 volume=3 old=4096 new=4096",
+        "samples": 4096,
+        "peak_left": 16887,
+        "peak_right": 16887,
+        "clips": 0,
+        "csv_sha256": "146bc00dd24c4047471d701e7493a403ce4e99928ca5928a2e66f1f72c14e715"
+      },
+      {
+        "source": 3,
+        "hz": 750,
+        "volume": 2,
+        "dac_amplitude": 127,
+        "opl_amplitude": 1.0,
+        "channels": {
+          "left": {
+            "old_amplitude": 3339.057655672004,
+            "new_amplitude": 15587.61652828993,
+            "gain_db": 13.383115900985356
+          },
+          "right": {
+            "old_amplitude": 3249.6128594294046,
+            "new_amplitude": 15170.035150567986,
+            "gain_db": 13.383099248629124
+          }
+        },
+        "summary": "PASS AUDIO COMPARE source=3 Hz=750 volume=2 old=4096 new=4096",
+        "samples": 4096,
+        "peak_left": 21775,
+        "peak_right": 21359,
+        "clips": 0,
+        "csv_sha256": "f2f69c742ba16eb10ca494b4087a1d4c8047de0df68675f4cc9767dc39878a7a"
+      }
+    ],
+    "scope": "PCM boundary at 48/96 kHz; complete audio chain at 48 kHz; no physical measurement"
+  },
+  "mister": {
+    "native_summary": "PASS MISTER checks=133393 firmware_profiles=2 malformed=4 dma_duplex=1 speaker_nonzero=9859",
+    "negative_controls": [
+      {
+        "name": "wrong-crc",
+        "result": "rejected",
+        "sha256": "4ef340dc026400bf80581e331d9e4b20488350f226b9278bf6e79dcf13d10f4d"
+      },
+      {
+        "name": "linked-volumes",
+        "result": "rejected",
+        "sha256": "06bdc61553ddb0000a98d047e1a33982f67a1d7a877c55bf454ef23468653b87"
+      },
+      {
+        "name": "duplicate-attenuation",
+        "result": "rejected",
+        "sha256": "6dd198b549fcb5499b21ec745a2ee9ffdc18876f5b105e5ba1c72363f2c0bb15"
+      },
+      {
+        "name": "volume-stuck-muted",
+        "result": "rejected",
+        "sha256": "873066417d009b5aa5c37233e4d81decfceac3dae504f05b459c8cccebd740db"
+      }
+    ],
+    "unit": "1200 CDC responses, cancelled request and all 511 CMS sums",
+    "board_test": false,
+    "full_machine_simulation": false,
+    "firmware_distributed": false
+  },
+  "dma": {
+    "summary": "PASS MISTER DMA real_8237=1 profiles=2 playback_bytes=32 capture_bytes=32 checks=177150",
+    "real_controller": "PCS86 pcs86_dma_xta_byte + existing Kitune-san KF8237",
+    "scope": "DMA1, 16-byte playback/capture blocks for both real firmwares, memory backend model; CPU/PIC/whole-machine simulation excluded",
+    "board_test": false
+  },
+  "regression": [
+    {
+      "name": "dsp-50000000",
+      "clock_hz": 50000000,
+      "result": "pass",
+      "summary": "PASS DSP clock=50000000 checks=196734 samples=65549"
+    },
+    {
+      "name": "dsp-28125000",
+      "clock_hz": 28125000,
+      "result": "pass",
+      "summary": "PASS DSP clock=28125000 checks=196734 samples=65549"
+    },
+    {
+      "name": "dsp-12000000",
+      "clock_hz": 12000000,
+      "result": "pass",
+      "summary": "PASS DSP clock=12000000 checks=196734 samples=65549"
+    },
+    {
+      "name": "bus",
+      "clock_hz": null,
+      "result": "pass",
+      "summary": "PASS BYTE BUS: reset, response, stalls, absent card, OPL passthrough, aliases"
+    },
+    {
+      "name": "negative-length",
+      "clock_hz": 50000000,
+      "result": "rejected",
+      "summary": "REJECTED negative-length: middle DMA byte"
+    },
+    {
+      "name": "negative-irq",
+      "clock_hz": 50000000,
+      "result": "rejected",
+      "summary": "REJECTED negative-irq: reading data does not acknowledge IRQ"
+    }
+  ],
+  "synthesis": {
+    "runs": [
+      {
+        "target": "cv",
+        "top": "sb_audio_pcm",
+        "economy": 1,
+        "summary": "Analysis & Synthesis Status : Successful - Tue Oct 27 18:20:24 2026\nQuartus Prime Version : 21.1.0 Build 842 10/21/2021 SJ Lite Edition\nRevision Name : sb_production_area\nTop-level Entity Name : sb_audio_pcm\nFamily : Cyclone V\nLogic utilization (in ALMs) : N/A\nTotal registers : 4315\nTotal pins : 210\nTotal virtual pins : 0\nTotal block memory bits : 32,768\nTotal DSP Blocks : 19\nTotal HSSI RX PCSs : 0\nTotal HSSI PMA RX Deserializers : 0\nTotal HSSI TX PCSs : 0\nTotal HSSI PMA TX Serializers : 0\nTotal PLLs : 0\nTotal DLLs : 0\n",
+        "report_sha256": "84c86682d6c358134d5b4220dc158f3476d172852ef348b974119beeb0fc838a"
+      },
+      {
+        "target": "cv",
+        "top": "sb_card_production",
+        "economy": 1,
+        "summary": "Analysis & Synthesis Status : Successful - Tue Oct 27 18:23:05 2026\nQuartus Prime Version : 21.1.0 Build 842 10/21/2021 SJ Lite Edition\nRevision Name : sb_production_area\nTop-level Entity Name : sb_card_production\nFamily : Cyclone V\nLogic utilization (in ALMs) : N/A\nTotal registers : 5934\nTotal pins : 502\nTotal virtual pins : 0\nTotal block memory bits : 98,304\nTotal DSP Blocks : 20\nTotal HSSI RX PCSs : 0\nTotal HSSI PMA RX Deserializers : 0\nTotal HSSI TX PCSs : 0\nTotal HSSI PMA TX Serializers : 0\nTotal PLLs : 0\nTotal DLLs : 0\n",
+        "report_sha256": "ec91c9422f9d0e1f9f23b9d1fb38fac9ec2463cb07fd70db0e8558ddc34e2d63"
+      },
+      {
+        "target": "civ",
+        "top": "sb_audio_pcm",
+        "economy": 1,
+        "summary": "Analysis & Synthesis Status : Successful - Tue Oct 27 18:24:28 2026\nQuartus Prime Version : 21.1.0 Build 842 10/21/2021 SJ Lite Edition\nRevision Name : sb_production_area\nTop-level Entity Name : sb_audio_pcm\nFamily : Cyclone IV E\nTotal logic elements : 11,685\n    Total combinational functions : 11,187\n    Dedicated logic registers : 4,306\nTotal registers : 4306\nTotal pins : 210\nTotal virtual pins : 0\nTotal memory bits : 32,768\nEmbedded Multiplier 9-bit elements : 48\nTotal PLLs : 0\n",
+        "report_sha256": "b16de967ac38249a596cfab9a03f45ff787a06dd88c74ed785d6b1c600042031"
+      },
+      {
+        "target": "civ",
+        "top": "sb_card_production",
+        "economy": 1,
+        "summary": "Analysis & Synthesis Status : Successful - Tue Oct 27 18:29:13 2026\nQuartus Prime Version : 21.1.0 Build 842 10/21/2021 SJ Lite Edition\nRevision Name : sb_production_area\nTop-level Entity Name : sb_card_production\nFamily : Cyclone IV E\nTotal logic elements : 19,636\n    Total combinational functions : 18,007\n    Dedicated logic registers : 5,925\nTotal registers : 5925\nTotal pins : 502\nTotal virtual pins : 0\nTotal memory bits : 98,304\nEmbedded Multiplier 9-bit elements : 49\nTotal PLLs : 0\n",
+        "report_sha256": "cc2e9edda457c5027b52577ec8b43ff0a89e7d03736dcf5830c64f3f4b326a3e"
+      }
+    ],
+    "compact_pcm": true,
+    "fitter_run": false,
+    "timing_closed": false,
+    "board_test": false
+  },
+  "donor_intake": {
+    "donor_head": "67dc15c9dde9c3bbabec7798d1421cd641ebf447",
+    "import_commit": "49ba3189dc6f9819de251aaa0f8ae1b090c6faa1",
+    "donor_files": {
+      "rtl/platform/pcs86_card_audio_pcm.sv": "a192b86e8d08b8ffacb82b6fb96c060ec86d495f57d5071294ce650985f9ba21",
+      "rtl/platform/pcs86_card_pcm_output.sv": "00e0e8e3b33403fee90d7e62765366155f53d268fd9b85b67ce8e7bbb44820cf",
+      "tests/platform/pcs86_card_pcm_output_tb.sv": "7c9179ad38b1c2eea6e6d2de92d65beb81fb251c24f6f0f43f4d4cacbba124d1",
+      "tests/platform/pcs86_card_audio_compare_tb.sv": "24add45d886611ddabde1f4c34c6018ccaff2a4bd05fc86b03e06ad90763f286"
+    },
+    "evidence_sha256": "ac273cc8607e492f60be5048808b46aaf550b09a4ca479828a63299786628925",
+    "stage_tool_sha256": "e8c8e656e473db1854e6435fdbdbcd8c6a5c6f1397ad80a2eefb1bd68b165a23",
+    "stable_rbf_sha256": "f3efb0777c9b74b2ac7d502eba0bac1f2168f2826583fbe7c8f1937490df25f4",
+    "tone_measurement_tool": {
+      "path": "tools/compare-card-audio.py",
+      "commit": "49ba3189dc6f9819de251aaa0f8ae1b090c6faa1",
+      "sha256": "218edfd18007d692ac5e5432bd886a0e6f9fd68568fa1ba34a10266f92041f13"
+    }
+  },
+  "firmware_in_git": false,
+  "bios_in_git": false,
+  "bitstreams_in_git": false,
+  "limits": [
+    "New isolated synthesis is not a new full-core fit or board qualification.",
+    "Prior MiSTer fitting, timing and owner listening evidence belongs to the donor build.",
+    "No changes made to donor checkout, stable core or existing bitstreams."
+  ],
+  "clean_payload_export": {
+    "result": "pass",
+    "basis": "clean payload extracted from staged Git index, without private directories",
+    "profiles": {
+      "card": 26,
+      "mister-pcs86": 35
+    },
+    "generic_elaboration_compact_pcm": [
+      0,
+      1
+    ],
+    "pcm_boundary_hz": [
+      48000,
+      96000
+    ],
+    "quartus_qip_tcl": "pass including output paths with spaces",
+    "bios_required": false,
+    "dsp_firmware_required": false,
+    "external_dependencies": "explicit pinned JT8051, generated open microcode; SAA1099 for MiSTer profile",
+    "private_receipt_sha256": "ef22532a0086eae43ab48b1e658e8e0dfa42596288a094fdaec46b30e635fb2b"
+  }
+}

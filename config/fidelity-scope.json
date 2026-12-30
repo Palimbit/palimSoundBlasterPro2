@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "status": "production peripheral composition implemented; host adapters and board integration pending",
+  "project": "standalone Sound Blaster clone peripheral for an FPGA PC XT",
+  "intent": "preserve software-visible behavior and the relevant audio response using an efficient equivalent model",
+  "target_policy": {
+    "portable_runtime": "digital sample stream, calibrated relative levels, filters, mute state and appropriate resampling",
+    "original_connector_reference": "S1 OUT after TEA2025B, coupling caps and ferrite beads, with an explicitly specified external load",
+    "internal_tap_reference": "pre-TEA node for diagnosis; not an original line-output connector",
+    "power_stage": "separate characterization and eventual optional equivalent response; not mandatory transistor-by-transistor RTL",
+    "platform_audio": "external backend owns physical conversion and output hardware; no platform integration in this stage",
+    "microphone_reference": "SPICE and isolated T2-open RTL are research references; not mandatory runtime dependencies",
+    "digital_capture": "existing adc_sample comparator interface; external backend supplies synchronous samples; preserve firmware SAR and DMA semantics",
+    "original_analog_capture": "optional fidelity configuration; equivalent preamp/AGC needs declared calibration and limits before claiming original input behavior"
+  },
+  "required_behavior": [
+    "ISA IO decoding, mailbox semantics, IRQ, DMA and timing as observed by the emulated PC",
+    "DSP firmware alternatives and cold-reset selection contract",
+    "OPL2 and optional installed CMS devices, with their correct clocks and relative levels",
+    "DAC scale and filter response, mixing, mute evolution and relevant coupling effects",
+    "ADC commands and comparator/firmware timing, even when external input is replaced by an explicit test source",
+    "gameport register timing and MIDI protocol when those card functions are enabled"
+  ],
+  "physical_components_not_required_as_separate_runtime_models": [
+    "ISA connector and 5V bus drivers inside an entirely FPGA-hosted PC",
+    "power regulator, decoupling network and PCB geometry under the ideal supply assumption",
+    "speaker power delivery and thermal protection for a digital audio output",
+    "physical potentiometer, joystick RC network, MIDI connector or microphone preamp when the corresponding external hardware is absent"
+  ],
+  "effects_requiring_evidence_before_simplification": [
+    "frequency response and load-dependent output coupling",
+    "relative source gains and clipping within the intended operating range",
+    "mute and control transients with stored capacitor state",
+    "input path response, AGC and noise if original analog input fidelity is claimed",
+    "gameport RC behavior as converted to software-visible time"
+  ],
+  "avoid_duplicate_processing": [
+    "do not repeat card-specific filters in both peripheral and platform backend",
+    "keep platform master volume separate from original card volume",
+    "do not implement analog speaker gain as an uncalibrated multiplier before integer PCM clipping"
+  ],
+  "priority": [
+    "retain existing detailed models as numerical references",
+    "complete source levels and card mixing",
+    "define equivalent response and output normalization",
+    "validate resampling and export interface in isolation",
+    "offer original amplifier/load behavior only with declared evidence and limits"
+  ],
+  "mister_sources": [
+    "https://mister-devel.github.io/MkDocs_MiSTer/developer/emu/#audio",
+    "https://mister-devel.github.io/MkDocs_MiSTer/advanced/audio/"
+  ],
+  "continuation_priority": [
+    "exclude development-only duplicated engines from the XT composition",
+    "estimate complete XT and card resource budget on MiSTer and EP4CE55 with DeMiSTify",
+    "derive and validate an economical equivalent audio path against existing references",
+    "close software-visible peripheral and capture coverage",
+    "resume detailed analog models only to resolve a relevant discrepancy"
+  ],
+  "deployment_targets": [
+    {
+      "name": "MiSTer / DE10-Nano",
+      "family": "Cyclone V",
+      "device_reference": "5CSEBA6U23I7",
+      "fit_verified": true,
+      "timing_closed": true,
+      "board_test": false,
+      "evidence": "docs/mister-timing-validation.json"
+    },
+    {
+      "name": "EP4CE55 / DeMiSTify",
+      "family": "Cyclone IV E",
+      "device_reference": "EP4CE55F23C8",
+      "board_revision_and_pinout": "to be selected; synthesis part is a reference",
+      "fit_verified": false
+    }
+  ],
+  "fidelity_requirement": "preserve full configured SB functionality, software-visible timing and relevant audio behavior; optimize implementation and share host infrastructure without silently reducing functionality",
+  "host_ownership": [
+    "XT CPU, memory, SDRAM controller, 8237 and 8259 remain host-owned",
+    "one OPL2 owner and one gameport owner; route accesses and aliases without parallel responders",
+    "platform output and capture transport are backend-owned; card transfer function remains card-owned"
+  ],
+  "production_composition": [
+    "one JT8051 with cold-reset ROM selection",
+    "command prototype separate from production MCU configuration",
+    "one CMS pair, selected internal or external",
+    "choose one card audio path and coordinate each sample-rate conversion with platform backend",
+    "detailed SPICE and power models stay outside runtime"
+  ],
+  "compile_policy": {
+    "selection_time": "synthesis / compilation, not runtime menu",
+    "targets": [
+      "mister",
+      "ep4ce55-demistify"
+    ],
+    "audio_implementation": {
+      "choices": [
+        "equivalent",
+        "reference"
+      ],
+      "independent_of_target": true,
+      "same_fidelity_contract": true,
+      "equivalent_status": "pipelined full-precision source/output/FIR arithmetic; zero-bit error against unchanged reference at 50 MHz",
+      "reference_status": "native MiSTer integration simulated; full board fitting not run"
+    },
+    "optional_blocks": [
+      "original output response where qualified",
+      "microphone frontend where qualified",
+      "development command prototype in diagnostic builds"
+    ],
+    "constant_elaboration": "unselected implementations must not be instantiated or occupy FPGA resources",
+    "firmware_choice": "Creative/Anchor may still share one JT8051 and use the existing cold-reset menu contract",
+    "mister_policy": "allow selecting detailed or economical audio independently of target; no return to SiDi resource constraints",
+    "implementation_status": "MiSTer equivalent audio: full fitting and constrained-path timing pass; reference simulated; physical board and DeMiSTify pending",
+    "validation": "measure each chosen implementation on each target; equivalent paths must pass declared fidelity criteria; no board fit is assumed",
+    "production_clock_hz": 50000000
+  },
+  "target_decision_date": "2026-10-24",
+  "previous_targets": [
+    {
+      "name": "SiDi original",
+      "active": false,
+      "reason": "removed from current integration scope by user due to resource budget"
+    },
+    {
+      "name": "MiST",
+      "active": false,
+      "reason": "current scope is MiSTer and EP4CE55 with DeMiSTify"
+    }
+  ],
+  "firmware_loading": {
+    "peripheral": "sb_firmware_store: host byte stream and 4/8 KiB RAM; no firmware initialization",
+    "intel_memory": "explicit altsyncram SINGLE_PORT; local vendor-model qualification required",
+    "platform_adapters": "MiSTer HPS ioctl/SD/OSD adapter simulated; physical SD untested; DeMiSTify pending",
+    "verification": "strict 4096 bytes and CRC32; firmware SHA-256 identity verified by host",
+    "reset": "loader reset invalidates images; whole-machine cold reset preserves images and applies profile; DSP port reset preserves ROM and IRAM",
+    "composition": "connected to the single MCU in sb_card_production"
+  },
+  "production_top": "sb_card_production",
+  "production_menu": "config/production-menu.json"
+}
